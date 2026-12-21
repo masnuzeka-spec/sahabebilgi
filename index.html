@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAHABEYİ TANI — Instagram Test Stüdyosu</title>
+  <meta name="description" content="82 İl 82 Sahabî serisi için Instagram Hikâye Test (Quiz) paylaşım stüdyosu." />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" class="btn btn-sm mobile-menu-btn" id="mobileMenuBtn" aria-label="Sahabî Listesi">
+        ☰ Sahabîler
+      </button>
+      <div class="brand-mark">82</div>
+      <div class="brand-text">
+        <h1 class="brand-title">SAHABEYİ TANI</h1>
+        <p class="brand-sub">Instagram Test Stüdyosu • ≤63 / ≤34 Karakter</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" class="btn btn-sm" id="themeToggleBtn">Koyu Tema</button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Sahabî, şehir veya plaka ara..."
+          autocomplete="off"
+        />
+        <div class="filter-tabs">
+          <button type="button" class="filter-tab active" data-filter="ready" id="tabReady">Hazır (12)</button>
+          <button type="button" class="filter-tab" data-filter="all" id="tabAll">Tümü (82)</button>
+          <button type="button" class="filter-tab" data-filter="pending" id="tabPending">Sıradaki (70)</button>
+        </div>
+      </div>
+      <div class="sidebar-list" id="episodeList"></div>
+    </aside>
+
+    <main class="main" id="mainContent"></main>
+  </div>
+
+  <!-- Instagram Story Quiz Preview Modal -->
+  <div class="modal-backdrop" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3 id="modalTitle">Instagram Hikâye Önizleme</h3>
+        <button type="button" class="btn btn-sm" id="closePreviewBtn">Kapat</button>
+      </div>
+      <div class="ig-phone-frame">
+        <span class="ig-story-tag" id="igStoryTag"></span>
+        <div class="ig-sticker">
+          <div class="ig-sticker-q" id="igStickerQ"></div>
+          <div class="ig-sticker-opts" id="igStickerOpts"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

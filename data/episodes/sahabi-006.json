@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-006",
+  "episodeNumber": 6,
+  "plateCode": "31",
+  "city": "Hatay",
+  "sahabiName": "Hz. Ebû Ubeyde b. Cerrâh (r.a)",
+  "title": "Ümmetin Emini",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-006-ig-01",
+      "question": "Hz. Ebû Ubeyde’nin (r.a) hayatını özetleyen iki kavram nedir?",
+      "options": [
+        "Uzlet ve Halvet",
+        "Hitabet ve Şiir",
+        "Emniyet ve Teslimiyet",
+        "Zenginlik ve Saltanat"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Emniyet ve Teslimiyet"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-006-ig-02",
+      "question": "Hz. Ebû Ubeyde b. Cerrâh’ın (r.a) asıl adı ve babası kimdir?",
+      "options": [
+        "Ümeyr b. Sinân",
+        "Âmir b. Abdullah",
+        "Hâlid b. Zeyd",
+        "Abdüavf b. Avf"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Âmir b. Abdullah"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-006-ig-03",
+      "question": "Hz. Ebû Ubeyde’nin (r.a) kızının adı nedir?",
+      "options": [
+        "Ümmü Gülsüm",
+        "Rukıyye",
+        "Safiyye",
+        "Fürey‘a"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Safiyye"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-006-ig-04",
+      "question": "Hz. Ebû Ubeyde b. Cerrâh (r.a) kimin davetiyle iman etti?",
+      "options": [
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Ebû Bekir (r.a)"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-006-ig-05",
+      "question": "Hz. Ebû Ubeyde (r.a) Habeşistan hicretinde kaç yıl kaldı?",
+      "options": [
+        "7 yıl",
+        "15 yıl",
+        "3 ay",
+        "1 yıl"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "7 yıl"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-006-ig-06",
+      "question": "Medine’de Hz. Ebû Ubeyde (r.a) kiminle kardeş kılındı?",
+      "options": [
+        "Hz. Muhammed b. Mesleme (r.a)",
+        "Hz. Sa‘d b. Rebî‘ (r.a)",
+        "Hz. Hâris b. Sımme (r.a)",
+        "Hz. Ebû Eyyûb (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Muhammed b. Mesleme (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-006-ig-07",
+      "question": "Bedir’de babasıyla yaşadığı imtihan üzerine hangi ayet indi?",
+      "options": [
+        "Tâhâ Sûresi 1-5. ayetler",
+        "En‘âm Sûresi 52. ayet",
+        "Bakara Sûresi 207. ayet",
+        "Mücâdele Sûresi 22. ayet"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Mücâdele Sûresi 22. ayet"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-006-ig-08",
+      "question": "Hz. Ebû Ubeyde (r.a) Uhud’da miğfer halkası çıkarırken ne oldu?",
+      "options": [
+        "Sağ elini kaybetti",
+        "Ayağından okla vuruldu",
+        "Bir gözünü kaybetti",
+        "İki ön dişi kırıldı"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "İki ön dişi kırıldı"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-006-ig-09",
+      "question": "Hudeybiye’de üzülen Hz. Ömer’i (r.a) teskin eden sahabî kimdir?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Mikdâd b. Amr (r.a)",
+        "Hz. Ebû Ubeyde (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Ebû Ubeyde (r.a)"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-006-ig-10",
+      "question": "Zâtü’s-Selâsil’de Hz. Ebû Ubeyde’ye (r.a) hangi unvan verildi?",
+      "options": [
+        "Seyfullah (Allah’ın Kılıcı)",
+        "Mihmandâr-ı Nebî",
+        "Emîrü’l-Ümerâ (Emirlerin Emiri)",
+        "Tercümânü’l-Kur’ân"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Emîrü’l-Ümerâ (Emirlerin Emiri)"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-006-ig-11",
+      "question": "Hz. Ebû Ubeyde (r.a) Zâtü’s-Selâsil’de komutayı kime bıraktı?",
+      "options": [
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkas (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Amr b. Âs (r.a)"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-006-ig-12",
+      "question": "Habat (Yaprak) seriyyesinde sahile vuran rızık neydi?",
+      "options": [
+        "Yüzlerce hurma ağacı",
+        "Şam’dan buğday kervanı",
+        "Medine’den erzak kafilesi",
+        "Dev bir amber balığı (balina)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Dev bir amber balığı (balina)"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-006-ig-13",
+      "question": "Necran Hristiyanları emin hakem isteyince kim gönderildi?",
+      "options": [
+        "Hz. Osman (r.a)",
+        "Hz. Ebû Ubeyde (r.a)",
+        "Hz. Sa‘d b. Ubâde (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Ebû Ubeyde (r.a)"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-006-ig-14",
+      "question": "Hz. Ebû Ubeyde’nin (r.a) Hz. Ebû Bekir dönemi görevi neydi?",
+      "options": [
+        "Yemen valisi",
+        "Medine kadısı",
+        "Beytülmâl (Hazine) sorumlusu",
+        "Vahiy kâtibi"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Beytülmâl (Hazine) sorumlusu"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-006-ig-15",
+      "question": "Hz. Ebû Ubeyde (r.a) Antakya’yı (Hatay) hangi yılda fethetti?",
+      "options": [
+        "Hicri 17 (Miladi 638)",
+        "Hicri 38 (Miladi 658)",
+        "Hicri 52 (Miladi 672)",
+        "Hicri 8 (Miladi 630)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hicri 17 (Miladi 638)"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-006-ig-16",
+      "question": "Hz. Ömer (r.a) Hz. Ebû Ubeyde’nin (r.a) çadırında ne dedi?",
+      "options": [
+        "Büyük kütüphaneni tebrik ederim",
+        "Zırhları askerlere dağıt",
+        "Ganimetleri hazineye gönder",
+        "Dünya bir tek seni değiştiremedi"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Dünya bir tek seni değiştiremedi"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-006-ig-17",
+      "question": "Hz. Ömer (r.a) “Oda dolusu olsaydı” diye kimleri temenni etti?",
+      "options": [
+        "Medine’ye gelen kervanlar",
+        "Ebû Ubeyde, Muâz, Sâlim (r.a)",
+        "Cihad atları ve develer",
+        "Altın ve gümüş keseleri"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Ebû Ubeyde, Muâz, Sâlim (r.a)"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-006-ig-18",
+      "question": "Hz. Ebû Ubeyde (r.a) Humus’tan çekilirken halka ne yaptı?",
+      "options": [
+        "Toplanan cizyeyi geri dağıttı",
+        "Halkı Medine’ye göç ettirdi",
+        "Vergileri iki katına çıkardı",
+        "Şehir anahtarlarını nehre attı"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Toplanan cizyeyi geri dağıttı"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-006-ig-19",
+      "question": "Hz. Ebû Ubeyde (r.a) Hicri 18’de 58 yaşında neden vefat etti?",
+      "options": [
+        "Mescid-i Nebevî’de secdede",
+        "Amvâs tâunu (veba salgını)",
+        "Kıbrıs deniz seferinde",
+        "Yermük’te kılıç yarası"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Amvâs tâunu (veba salgını)"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-006-ig-20",
+      "question": "Hz. Ebû Ubeyde (r.a) vasiyetinde hangi tehlikeye karşı uyardı?",
+      "options": [
+        "Yöneticilere dalkavukluk etmek",
+        "Şam’dan Hicaz’a dönmek",
+        "Deniz seferine çıkmak",
+        "Kabile dışıyla ticaret yapmak"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Yöneticilere dalkavukluk etmek"
+    }
+  ]
+}

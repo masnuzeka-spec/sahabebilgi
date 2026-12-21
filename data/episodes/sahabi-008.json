@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-008",
+  "episodeNumber": 8,
+  "plateCode": "47",
+  "city": "Mardin",
+  "sahabiName": "Hz. Selmân-ı Fârisî (r.a)",
+  "title": "Hakikat Yolcusu",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-008-ig-01",
+      "question": "Mardin Kalesi Hicri 19’da kimin komutasında fethedildi?",
+      "options": [
+        "Hz. İyâd b. Ganem (r.a)",
+        "Hz. Yezîd b. Ebû Süfyân (r.a)",
+        "Hz. Muâviye (r.a)",
+        "Hz. Amr b. Âs (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. İyâd b. Ganem (r.a)"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-008-ig-02",
+      "question": "Sahih rivayete göre Hz. Selmân (r.a) kaç yaşında vefat etti?",
+      "options": [
+        "80 yaşlarında",
+        "35 yaşlarında",
+        "45 yaşlarında",
+        "110 yaşlarında"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "80 yaşlarında"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-008-ig-03",
+      "question": "Hz. Selmân-ı Fârisî’nin (r.a) İran’daki asıl adı ve köyü nedir?",
+      "options": [
+        "Fîrûz / Nihâvend",
+        "Ümeyr / Musul Ninova",
+        "Sâlim / İstağr",
+        "Mâbeh / İsfahan Cây köyü"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Mâbeh / İsfahan Cây köyü"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-008-ig-04",
+      "question": "Hz. Selmân (r.a) nübüvvet için hangi üç alameti test etti?",
+      "options": [
+        "Sadaka, hediye, nübüvvet mührü",
+        "Beyaz deve, kılıç ve şiir",
+        "Mescit, oruç ve sancak",
+        "Kâbe anahtarı, yazı, ticaret"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Sadaka, hediye, nübüvvet mührü"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-008-ig-05",
+      "question": "Hz. Selmân (r.a) Mardin’in hangi ilçesinde 3-4 yıl kaldı?",
+      "options": [
+        "Kızıltepe",
+        "Midyat",
+        "Nusaybin (Nasîbîn)",
+        "Savur"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Nusaybin (Nasîbîn)"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-008-ig-06",
+      "question": "Hz. Muhammed (s.a.v) Nusaybin (Nasîbîn) için nasıl dua etti?",
+      "options": [
+        "Kaleleri yıkılmaz olsun",
+        "Dağları altınla dolsun",
+        "Nehirleri hiç kurumasın",
+        "Rüzgârı ve yağmuru bereketli olsun"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Rüzgârı, yağmuru, bereketi bol"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-008-ig-07",
+      "question": "Hz. Selmân (r.a) Anadolu’da 12 yıl hangi antik şehirde kaldı?",
+      "options": [
+        "Antakya",
+        "Sardes",
+        "Ammûriye (Afyon/Emirdağ)",
+        "Efes"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Ammûriye (Afyon/Emirdağ)"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-008-ig-08",
+      "question": "Hz. Selmân (r.a) Hicaz yolunda nerede köle olarak satıldı?",
+      "options": [
+        "Mekke panayırında",
+        "Taif çarşısında",
+        "Vâdi’l-Kurâ’da",
+        "Yemen limanında"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Vâdi’l-Kurâ’da"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-008-ig-09",
+      "question": "Hz. Selmân (r.a) Bedir ve Uhud’a neden katılamadı?",
+      "options": [
+        "Habeşistan hicretinde olması",
+        "Ağır yaralı olması",
+        "Henüz köle statüsünde olması",
+        "Yemen’de muallimlik yapması"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Henüz köle statüsünde olması"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-008-ig-10",
+      "question": "Hz. Selmân’ın (r.a) özgürlük (mükâtebe) bedeli neydi?",
+      "options": [
+        "Şam’dan 10 kervan buğday",
+        "100 deve ve 1.000 koyun",
+        "Medine dışında kale inşası",
+        "300 hurma fidanı, 40 ukiyye altın"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "300 hurma fidanı, 40 ukiyye altın"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-008-ig-11",
+      "question": "Hendek Gazvesi’nde önerdiği hendeğin yaklaşık uzunluğu neydi?",
+      "options": [
+        "20 kilometre",
+        "5,5 kilometre",
+        "1 kilometre",
+        "500 metre"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "5,5 kilometre"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-008-ig-12",
+      "question": "Hz. Muhammed (s.a.v) Hendek’te Hz. Selmân’a (r.a) ne dedi?",
+      "options": [
+        "Selmân Medine’nin kadısıdır",
+        "Selmân ordunun başkomutanıdır",
+        "Selmân İran’ın sultanıdır",
+        "Selmân bizdendir, Ehl-i Beytten"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Selmân bizdendir, Ehl-i Beytten"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-008-ig-13",
+      "question": "Hendek’te kıvılcımlarla hangi yerlerin fethi müjdelendi?",
+      "options": [
+        "Yemen, Bizans ve İran sarayları",
+        "Endülüs, Sicilya ve Girit",
+        "Habeşistan ve Sudan",
+        "Çin, Hindistan ve Semerkant"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Yemen, Bizans ve İran sarayları"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-008-ig-14",
+      "question": "Herkes soyunu sayarken Hz. Selmân (r.a) kendini nasıl tanıttı?",
+      "options": [
+        "Kureyş’in müttefikiyim",
+        "Selmân İbnü’l-İslâm’ım",
+        "İsfahan melikinin oğluyum",
+        "Fars diyarının elçisiyim"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Selmân İbnü’l-İslâm’ım"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-008-ig-15",
+      "question": "Medâin fethinde İslam ordusu hangi nehri atlarıyla geçti?",
+      "options": [
+        "Dicle Nehri",
+        "Meriç Nehri",
+        "Nil Nehri",
+        "Ceyhan Nehri"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Dicle Nehri"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-008-ig-16",
+      "question": "Medâin’de Hz. Selmân (r.a) İranlılara nasıl hitap etti?",
+      "options": [
+        "İbranice tercüman kullandı",
+        "Rumca mektup gönderdi",
+        "Ana dili Farsça ile davet etti",
+        "Konuşmadan hücum etti"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Ana dili Farsça ile davet etti"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-008-ig-17",
+      "question": "Medâin’de sel olunca tek bohçasıyla taşa çıkıp ne dedi?",
+      "options": [
+        "Sarayı sağlam olan kurtuldu!",
+        "Yükü az olan kurtuldu!",
+        "Altını çok olan kurtuldu!",
+        "Atı hızlı olan kurtuldu!"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Yükü az olan kurtuldu!"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-008-ig-18",
+      "question": "Hz. Selmân (r.a) vefatında misk isteyip kapıyı neden açtırdı?",
+      "options": [
+        "Tüccarlara ziyafet vermek",
+        "Güzel koku seven melekler için",
+        "Sıcaklığı düşürmek",
+        "Atları avluya almak"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Güzel koku seven melekler için"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-008-ig-19",
+      "question": "Hz. Ali (r.a) hikmetiyle Hz. Selmân’ı (r.a) kime benzetti?",
+      "options": [
+        "Hz. Dâvûd’a (a.s)",
+        "Lokmân Hakîm’e",
+        "Hz. Süleyman’a (a.s)",
+        "Hz. Yûsuf’a (a.s)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Lokmân Hakîm’e"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-008-ig-20",
+      "question": "Hangisi Hz. Selmân-ı Fârisî’nin (r.a) özel unvanlarındandır?",
+      "options": [
+        "Zünnûreyn ve Zâtü’r-Rikâb",
+        "Seyfullah ve Esedullah",
+        "Mihmandâr ve Tercüman",
+        "Selmân-ı Hayr ve Selmân-ı Pâk"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Selmân-ı Hayr ve Selmân-ı Pâk"
+    }
+  ]
+}

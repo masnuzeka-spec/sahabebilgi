@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-009",
+  "episodeNumber": 9,
+  "plateCode": "70",
+  "city": "Karaman",
+  "sahabiName": "Hz. Berâ b. Mâlik (r.a)",
+  "title": "Şehadet Sevdalısı",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-009-ig-01",
+      "question": "Karaman’ın Hz. Berâ b. Mâlik (r.a) ile şemâil bağı nedir?",
+      "options": [
+        "Esmer, zayıf ve yağız delikanlı",
+        "Kervanlarının Lârende’den geçmesi",
+        "Adına yapılan medrese",
+        "Karaman Kalesi’ni kuşatması"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Esmer, zayıf ve yağız delikanlı"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-009-ig-02",
+      "question": "Hz. Berâ b. Mâlik’in (r.a) annesi ve öz kardeşi kimlerdir?",
+      "options": [
+        "Hz. Esmâ ve Hz. Abdullah (r.a)",
+        "Hz. Ümmü Süleym ve Hz. Enes (r.a)",
+        "Hz. Sümeyye ve Hz. Ammâr (r.a)",
+        "Hz. Nesîbe ve Hz. Habîb (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Ümmü Süleym ve Hz. Enes (r.a)"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-009-ig-03",
+      "question": "Hicrette Hz. Enes (r.a) ve Hz. Berâ (r.a) kaç yaşlarındaydı?",
+      "options": [
+        "Enes 5, Berâ 15 yaşındaydı",
+        "İkisi de 30 yaşındaydı",
+        "Enes 10, Berâ 12 yaşındaydı",
+        "Enes 20, Berâ 25 yaşındaydı"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Enes 10, Berâ 12 yaşındaydı"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-009-ig-04",
+      "question": "Hz. Muhammed (s.a.v) Hz. Enes (r.a) için nasıl dua etti?",
+      "options": [
+        "Orduların başkomutanı olması",
+        "Mekke’nin büyük şairi olması",
+        "Yemen valisi olması",
+        "Mal, evlat ve ömür bereketi"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Mal, evlat ve ömür bereketi"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-009-ig-05",
+      "question": "Annesi evlenince genç Hz. Berâ (r.a) nereye katılmıştır?",
+      "options": [
+        "Şam kervanına katıldı",
+        "Suffe Mektebi’ne katıldı",
+        "Yemen’e hicret etti",
+        "Taif’e yerleşti"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Suffe Mektebi’ne katıldı"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-009-ig-06",
+      "question": "Hz. Berâ’nın (r.a) Bi’r-i Maûne’de şehit iki dayısı kimdir?",
+      "options": [
+        "Hz. Âsım ve Hz. Hubeyb (r.a)",
+        "Hz. Harâm ve Hz. Süleym (r.a)",
+        "Hz. Hamza ve Hz. Mus‘ab (r.a)",
+        "Hz. Zeyd ve Hz. Ca‘fer (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Harâm ve Hz. Süleym (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-009-ig-07",
+      "question": "Hz. Berâ b. Mâlik’in (r.a) katıldığı ilk gazve hangisidir?",
+      "options": [
+        "Hendek Gazvesi",
+        "Bedir Gazvesi",
+        "Tebük Seferi",
+        "Uhud Gazvesi"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hendek Gazvesi"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-009-ig-08",
+      "question": "Seferde hanımların develerini yürüten sahabî kimdir?",
+      "options": [
+        "Hz. Habbâb b. Eret (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Enceşe (r.a)",
+        "Hz. İbn Ümmü Mektûm (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Enceşe (r.a)"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-009-ig-09",
+      "question": "Hz. Ömer (r.a) neden Hz. Berâ’ya (r.a) komutanlık vermedi?",
+      "options": [
+        "Silah bilmediği için",
+        "Askerlik tecrübesi olmadığı için",
+        "Yolları tanımadığı için",
+        "Şehadet aşkıyla risk aldığı için"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Şehadet aşkıyla risk aldığı için"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-009-ig-10",
+      "question": "Yemâme’de sarsılan askerlere Hz. Berâ (r.a) nasıl seslendi?",
+      "options": [
+        "Medine surlarına çekilelim!",
+        "Ganimet alıp karargâha dönün!",
+        "Bugün Medine yok, Allah ve cennet!",
+        "Takviye gelene kadar bekleyin!"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Bugün Medine yok, Allah ve cennet!"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-009-ig-11",
+      "question": "Yemâme’de Ölüm Bahçesi’nin kapısını Hz. Berâ (r.a) nasıl açtı?",
+      "options": [
+        "Kale duvarını patlatarak",
+        "Muhafızlara altın vererek",
+        "Kalkanla surdan içeri atılarak",
+        "Su kanalından yüzerek"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Kalkanla surdan içeri atılarak"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-009-ig-12",
+      "question": "Ölüm Bahçesi’nde Hz. Berâ (r.a) kaç yara aldı?",
+      "options": [
+        "12 yara",
+        "Hiç yara almadı",
+        "3 yara",
+        "80 küsur yara"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "80 küsur yara"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-009-ig-13",
+      "question": "Yemâme sonrası Hz. Berâ’nın (r.a) ağlama sebebi neydi?",
+      "options": [
+        "Ganimetten pay alamaması",
+        "Yine şehit olamaması",
+        "Medine’yi özlemesi",
+        "Yaralarının çok ağrıması"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Yine şehit olamaması"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-009-ig-14",
+      "question": "Hz. Berâ (r.a) Tüster’de Hz. Enes’i (r.a) nasıl kurtardı?",
+      "options": [
+        "Kızgın demiri çıplak elle tutarak",
+        "Kancanın ipini okla kopararak",
+        "Demire su dökerek",
+        "Kaleden ipi kestirerek"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Kızgın demiri çıplak elle tutarak"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-009-ig-15",
+      "question": "Tüster’de gizli su geçidinden giren diğer genç sahabî kimdi?",
+      "options": [
+        "Hz. Meczâ‘a b. Sevr (r.a)",
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Üsâme b. Zeyd (r.a)",
+        "Hz. Hasan b. Ali (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Meczâ‘a b. Sevr (r.a)"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-009-ig-16",
+      "question": "Hz. Muhammed (s.a.v) Hz. Berâ (r.a) hakkında ne müjdeledi?",
+      "options": [
+        "Şam’a vali olacak",
+        "Yüz yaşına kadar yaşayacak",
+        "Medine’nin en zengini olacak",
+        "Yemin etse Allah onu boşa çıkarmaz"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Yemin etse Allah onu boşa çıkarmaz"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-009-ig-17",
+      "question": "Tüster’de dua etmeden önce arkadaşlarına hangi şartı koştu?",
+      "options": [
+        "Zafer ve şehadetime âmin deyin",
+        "Ganimeti yetimlere verin",
+        "Komutanlığı bana devredin",
+        "Beni Medine’ye götürün"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Zafer ve şehadetime âmin deyin"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-009-ig-18",
+      "question": "Hz. Berâ b. Mâlik (r.a) Hicri 20’de kaç yaşında şehit oldu?",
+      "options": [
+        "18 yaşında",
+        "73 yaşında",
+        "58 yaşında",
+        "31 yaşında"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "31 yaşında"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-009-ig-19",
+      "question": "Hz. Berâ’nın (r.a) naklettiği hadiste hangi günah yasaklandı?",
+      "options": [
+        "Gece yalnız yola çıkmak",
+        "Çarşıda yüksek sesle konuşmak",
+        "Müslümanların ayıbını araştırmak",
+        "Hurma ağacı budamak"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Müslümanların ayıbını araştırmak"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-009-ig-20",
+      "question": "Hâlid Muhammed Hâlid eserinde Hz. Berâ’yı (r.a) nasıl özetledi?",
+      "options": [
+        "Sabır ve Sükût",
+        "Allah ve Cennet",
+        "İlim ve Kalem",
+        "Kılıç ve Kalkan"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Allah ve Cennet"
+    }
+  ]
+}

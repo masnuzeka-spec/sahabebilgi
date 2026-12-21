@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-001",
+  "episodeNumber": 1,
+  "plateCode": "01",
+  "city": "Adana",
+  "sahabiName": "Hz. Ebû Bekir (r.a)",
+  "title": "Sadık Dost",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-001-ig-01",
+      "question": "Hz. Ebû Bekir (r.a) kaç yılında dünyaya geldi?",
+      "options": [
+        "565",
+        "573",
+        "580",
+        "571"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "573"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-001-ig-02",
+      "question": "Hz. Ebû Bekir (r.a) kimin evinde Hilfü’l-Fudûl’e katıldı?",
+      "options": [
+        "Abdullah b. Cüd‘ân",
+        "Ebû Tâlib",
+        "Hz. Abbâs (r.a)",
+        "Hz. Erkam (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Abdullah b. Cüd‘ân"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-001-ig-03",
+      "question": "Hz. Ebû Bekir’in (r.a) Dârünnedve’deki görevi neydi?",
+      "options": [
+        "Eşnâk (Diyet işleri)",
+        "Livâ (Sancaktarlık)",
+        "Rifâde (Yemek ikramı)",
+        "Sikâye (Su dağıtımı)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Eşnâk (Diyet işleri)"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-001-ig-04",
+      "question": "Hz. Ebû Bekir’in (r.a) İslam öncesi sermayesi ne kadardı?",
+      "options": [
+        "40.000 dirhem",
+        "10.000 dirhem",
+        "4.000 dirhem",
+        "100.000 dirhem"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "40.000 dirhem"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-001-ig-05",
+      "question": "Hz. Ebû Bekir’in (r.a) hilafet dönemi ne kadar sürdü?",
+      "options": [
+        "13 yıl",
+        "10 yıl",
+        "2,5 yıl",
+        "4,5 yıl"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "2,5 yıl"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-001-ig-06",
+      "question": "Kâbe’de Hz. Ebû Bekir’i (r.a) yüzüne vurarak bayıltan kimdi?",
+      "options": [
+        "Ukbe b. Ebî Muayt",
+        "Ümeyye b. Halef",
+        "Velîd b. Muğîre",
+        "Ebû Cehil"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Ukbe b. Ebî Muayt"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-001-ig-07",
+      "question": "Hz. Ebû Bekir (r.a) Kâbe saldırısı sonrası ilk ne sordu?",
+      "options": [
+        "Kervanımız döndü mü?",
+        "Dârünnedve karar aldı mı?",
+        "Hz. Muhammed (s.a.v) nasıl?",
+        "Kabilemiz toplandı mı?"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Muhammed (s.a.v) nasıl?"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-001-ig-08",
+      "question": "Dârülerkam’da Hz. Muhammed’in (s.a.v) duasıyla kim iman etti?",
+      "options": [
+        "Hz. Abdurrahman (r.a)",
+        "Ümmü’l-Hayr Selmâ (r.a)",
+        "Hz. Ebû Kuhâfe (r.a)",
+        "Abdullah b. Cüd‘ân"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Ümmü’l-Hayr Selmâ (r.a)"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-001-ig-09",
+      "question": "Hicret yol arkadaşlığını duyan Hz. Ebû Bekir (r.a) ne yaptı?",
+      "options": [
+        "Üç hafta süre istedi",
+        "Habeşistan’ı önerdi",
+        "Yalnız çıkmayı önerdi",
+        "Sevincinden ağladı"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Sevincinden ağladı"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-001-ig-10",
+      "question": "Hz. Ebû Bekir (r.a) Sevr Mağarası’nda kaç gün kaldı?",
+      "options": [
+        "7 gün",
+        "3 gün",
+        "5 gün",
+        "1 gün"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "3 gün"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-001-ig-11",
+      "question": "Babası iman edince Hz. Ebû Bekir (r.a) neden ağlamıştır?",
+      "options": [
+        "Mekke’deki mallarını yitirmesi",
+        "Ebû Tâlib’in iman edememesi",
+        "Medine’den uzak kalması",
+        "Ordunun yorgun düşmesi"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Ebû Tâlib’in iman edememesi"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-001-ig-12",
+      "question": "Hz. Ebû Bekir’e (r.a) “es-Sıddîk” lakabı hangi olayla verildi?",
+      "options": [
+        "Veda Haccı’nda hitabı",
+        "Hudeybiye’yi yazması",
+        "İsrâ ve Mi‘râc’ı tasdiki",
+        "Bedir’de sancak taşıması"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "İsrâ ve Mi‘râc’ı tasdiki"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-001-ig-13",
+      "question": "Hicrette Hz. Ebû Bekir (r.a) yolda soranlara ne cevap verdi?",
+      "options": [
+        "Kabilemizin hekimidir",
+        "Bana yolu gösteren rehberdir",
+        "Medineli elçimizdir",
+        "Şam’dan ticaret ortağımdır"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Bana yolu gösteren rehberdir"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-001-ig-14",
+      "question": "Rûm Sûresi müjdesinde Hz. Ebû Bekir (r.a) kimle iddiaya girdi?",
+      "options": [
+        "Ebû Süfyân",
+        "Âs b. Vâil",
+        "Velîd b. Muğîre",
+        "Ümeyye b. Halef"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Ümeyye b. Halef"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-001-ig-15",
+      "question": "Hz. Ebû Bekir (r.a) son hastalıkta kaç vakit namaz kıldırdı?",
+      "options": [
+        "40 vakit",
+        "3 vakit",
+        "17 vakit",
+        "5 vakit"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "17 vakit"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-001-ig-16",
+      "question": "Hz. Muhammed’in (s.a.v) vefatında Hz. Ebû Bekir (r.a) ne okudu?",
+      "options": [
+        "Bakara Sûresi 207. ayet",
+        "Tevbe Sûresi 40. ayet",
+        "Fetih Sûresi 29. ayet",
+        "Âl-i İmrân Sûresi 144. ayet"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Âl-i İmrân Sûresi 144. ayet"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-001-ig-17",
+      "question": "Hz. Ebû Bekir (r.a) halife olunca kimin ordusunu gönderdi?",
+      "options": [
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Üsâme b. Zeyd (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Üsâme b. Zeyd (r.a)"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-001-ig-18",
+      "question": "Mescid-i Nebevî arsa bedelini (10 dinar) kim ödedi?",
+      "options": [
+        "Hz. Osman (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Ebû Bekir (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Ebû Bekir (r.a)"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-001-ig-19",
+      "question": "Tebük infakında Hz. Ebû Bekir (r.a) ailesine ne bıraktı?",
+      "options": [
+        "Mekke kervanımı bıraktım",
+        "Yüz deve bıraktım",
+        "Allah ve Resûlünü bıraktım",
+        "Hurma bahçemi bıraktım"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Allah ve Resûlünü bıraktım"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-001-ig-20",
+      "question": "Hz. Ebû Bekir’in (r.a) babası ve annesinin adları nedir?",
+      "options": [
+        "Ebû Kuhâfe ve Ümmü’l-Hayr",
+        "Hattâb ve Hanteme",
+        "Cerrâh ve Ümeyme",
+        "Avf ve Şifâ"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Ebû Kuhâfe ve Ümmü’l-Hayr"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-002",
+  "episodeNumber": 2,
+  "plateCode": "55",
+  "city": "Samsun",
+  "sahabiName": "Hz. Esmâ bint Ebû Bekir (r.anhâ) (r.a)",
+  "title": "Mücadele ve Vakar Örneği",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-002-ig-01",
+      "question": "Hz. Esmâ (r.a) şahsiyetini özetleyen iki anahtar kavram nedir?",
+      "options": [
+        "Ticaret ve Zenginlik",
+        "Mücadele ve Vakar",
+        "Uzlet ve Sükût",
+        "Şiir ve Hitabet"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Mücadele ve Vakar"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-002-ig-02",
+      "question": "İslam daveti başladığında Hz. Esmâ (r.a) kaç yaşındaydı?",
+      "options": [
+        "5 yaşında",
+        "25 yaşında",
+        "35 yaşında",
+        "15 yaşında"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "15 yaşında"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-002-ig-03",
+      "question": "Hz. Esmâ bint Ebû Bekir’in (r.a) öz annesinin adı nedir?",
+      "options": [
+        "Kuteyle bint Abdüluzzâ",
+        "Ümmü Rûmân",
+        "Hz. Ümmü Süleym (r.a)",
+        "Hz. Safiyye (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Kuteyle bint Abdüluzzâ"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-002-ig-04",
+      "question": "Hz. Esmâ (r.a) Aşere-i Mübeşşere’den hangi sahabî ile evlendi?",
+      "options": [
+        "Hz. Talha b. Ubeydullah (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkas (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Zübeyr b. Avvâm (r.a)"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-002-ig-05",
+      "question": "Hz. Esmâ (r.a) ile Hz. Zübeyr’in (r.a) kaç çocuğu oldu?",
+      "options": [
+        "3 çocuk (2 erkek, 1 kız)",
+        "5 çocuk (1 erkek, 4 kız)",
+        "8 çocuk (5 erkek, 3 kız)",
+        "12 çocuk (6 erkek, 6 kız)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "8 çocuk (5 erkek, 3 kız)"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-002-ig-06",
+      "question": "Hz. Esmâ’nın (r.a) kayınvalidesi olan sahabî hanım kimdir?",
+      "options": [
+        "Hz. Safiyye (r.a)",
+        "Hz. Ümmü Eymen (r.a)",
+        "Hz. Ümmü Harâm (r.a)",
+        "Hz. Fâtıma bint Esed (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Safiyye (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-002-ig-07",
+      "question": "Hz. Esmâ (r.a) ilk Müslümanlar arasında kaçıncı sıradadır?",
+      "options": [
+        "Mekke fethinden sonra",
+        "İlk 15-18 kişi arasında",
+        "70. Müslüman olarak",
+        "40. Müslüman olarak"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "İlk 15-18 kişi arasında"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-002-ig-08",
+      "question": "Hz. Muhammed (s.a.v) Hz. Esmâ’ya (r.a) infakta ne tavsiye etti?",
+      "options": [
+        "Yalnız akrabana sadaka ver",
+        "Malının onda birini ver",
+        "Bir yıl biriktirip dağıt",
+        "Sayarak verme, Allah da sayar"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Sayarak verme, Allah da sayar"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-002-ig-09",
+      "question": "Hicrette haber taşıyan Hz. Esmâ’nın (r.a) öz kardeşi kimdi?",
+      "options": [
+        "Hz. Zeyd b. Sâbit (r.a)",
+        "Hz. Abdullah b. Ebû Bekir (r.a)",
+        "Hz. Üsâme b. Zeyd (r.a)",
+        "Hz. Enes b. Mâlik (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Abdullah b. Ebû Bekir (r.a)"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-002-ig-10",
+      "question": "Hicret gecesi Hz. Esmâ’ya (r.a) tokat atan müşrik kimdir?",
+      "options": [
+        "Ebû Cehil",
+        "Ebû Leheb",
+        "Ukbe b. Ebî Muayt",
+        "Velîd b. Muğîre"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Ebû Cehil"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-002-ig-11",
+      "question": "Hz. Esmâ’ya (r.a) “Zâtü’n-Nitâkayn” denmesinin sebebi nedir?",
+      "options": [
+        "Yermük’te sancak taşıması",
+        "İki mescit yaptırması",
+        "Kuşağını ikiye bölmesi",
+        "Kâbe örtüsünü bağlaması"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Kuşağını ikiye bölmesi"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-002-ig-12",
+      "question": "Hz. Esmâ’nın (r.a) Medine’de muhacirlerden ilk doğan oğlu kim?",
+      "options": [
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Abdullah b. Zübeyr (r.a)",
+        "Mus‘ab b. Zübeyr",
+        "Urve b. Zübeyr"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Abdullah b. Zübeyr (r.a)"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-002-ig-13",
+      "question": "Hz. Muhammed’in (s.a.v) bebeğin damağına hurma sürmesi nedir?",
+      "options": [
+        "Akîka",
+        "Hitan",
+        "Tahnik",
+        "Tesmiye"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Tahnik"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-002-ig-14",
+      "question": "Hz. Esmâ (r.a) Hz. Muhammed’den (s.a.v) kaç hadis rivayet etti?",
+      "options": [
+        "12 hadis",
+        "100 hadis",
+        "23 hadis",
+        "58 hadis"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "58 hadis"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-002-ig-15",
+      "question": "Tesettür hadisinde Hz. Esmâ’ya (r.a) hangi uzuvlar gösterildi?",
+      "options": [
+        "Kolları ve bilekleri",
+        "Yalnızca gözleri",
+        "Yüzü ve elleri",
+        "Omuzları ve saçları"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Yüzü ve elleri"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-002-ig-16",
+      "question": "Hz. Esmâ (r.a) eşi Hz. Zübeyr (r.a) ile hangi savaşa katıldı?",
+      "options": [
+        "Yermük Savaşı",
+        "Kâdisiye Savaşı",
+        "Celûlâ Savaşı",
+        "Nihâvend Savaşı"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Yermük Savaşı"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-002-ig-17",
+      "question": "Mekke kuşatmasında Hz. Esmâ (r.a) oğluna ne tavsiye etti?",
+      "options": [
+        "Silah bırakıp Medine’ye dön",
+        "Zilletle değil izzetle şehit ol",
+        "Şam’a gidip eman dile",
+        "Yemen dağlarına çekil"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Zilletle değil izzetle şehit ol"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-002-ig-18",
+      "question": "Oğlunun üzerindeki zırhı fark eden Hz. Esmâ (r.a) ne dedi?",
+      "options": [
+        "Şehadete yürüyen zırh giymez",
+        "İkinci bir zırh daha giy",
+        "Miğferini sıkıca bağla",
+        "Kalkanını yanından ayırma"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Şehadete yürüyen zırh giymez"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-002-ig-19",
+      "question": "Şehit oğlunun naaşı önünde Hz. Esmâ (r.a) hangi sözü söyledi?",
+      "options": [
+        "Bu savaş ne zaman unutulur?",
+        "Mekke kapıları ne zaman kapanır?",
+        "Kervanlar ne zaman yola çıkar?",
+        "Bu hatip minberden ne zaman iner?"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Bu hatip minberden ne zaman iner?"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-002-ig-20",
+      "question": "Hz. Esmâ bint Ebû Bekir (r.a) kaç yaşında vefat etmiştir?",
+      "options": [
+        "63 yaşında",
+        "82 yaşında",
+        "75 yaşında",
+        "Hicri 100 (Miladi 97) yaşında"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hicri 100 (Miladi 97) yaşında"
+    }
+  ]
+}

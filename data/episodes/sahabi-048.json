@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-048",
+  "episodeNumber": 48,
+  "plateCode": "56",
+  "city": "Siirt",
+  "sahabiName": "Hz. Abdurrahman b. Avf (r.a)",
+  "title": "Rahmân’ın Tüccarı",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-048-ig-01",
+      "question": "Hz. Abdurrahman b. Avf’ın (r.a) gerçek kabri nerededir?",
+      "options": [
+        "Mekke Cennetü’l-Muallâ’da",
+        "Medine Cennetü’l-Bakî‘de",
+        "Şam Bâbüssağîr’de",
+        "Siirt Pervari’de"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Medine Cennetü’l-Bakî‘de"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-048-ig-02",
+      "question": "Annesi Hz. Şifâ bint Avf’ın (r.a) İslam tarihindeki yeri nedir?",
+      "options": [
+        "Kâbe’nin anahtar muhafızı",
+        "Hz. Muhammed’in (s.a.v) ebesi",
+        "Hz. Muhammed’in (s.a.v) sütannesi",
+        "Necâşî’nin akrabası"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Muhammed’in (s.a.v) ebesi"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-048-ig-03",
+      "question": "Hz. Abdurrahman b. Avf’ın (r.a) İslam öncesi adı neydi?",
+      "options": [
+        "Abdüluzzâ",
+        "Abdüavf (veya Abdülkâbe)",
+        "Abdumenâf",
+        "Abdüşşems"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Abdüavf (veya Abdülkâbe)"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-048-ig-04",
+      "question": "Hz. Abdurrahman (r.a) eski adıyla seslenen Ümeyye’ye ne dedi?",
+      "options": [
+        "Adım Abdurrahman, yoksa konuşmam",
+        "Çarşıda Abdüavf diyebilirsin",
+        "İki ismi de kullanabilirsin",
+        "Ortaklık için ses çıkarmam"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Adım Abdurrahman, yoksa konuşmam"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-048-ig-05",
+      "question": "Hz. Abdurrahman b. Avf (r.a) Mekke’de kimin kızıyla evliydi?",
+      "options": [
+        "Velîd b. Muğîre’nin kızıyla",
+        "Ebû Cehil’in kızıyla",
+        "Utbe b. Rebîa’nın kızıyla",
+        "Ebû Leheb’in kızıyla"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Utbe b. Rebîa’nın kızıyla"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-048-ig-06",
+      "question": "Medine kardeşliğinde Hz. Abdurrahman (r.a) kiminle kardeş oldu?",
+      "options": [
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Sa‘d b. Rebî‘ (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Ebû Eyyûb (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Sa‘d b. Rebî‘ (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-048-ig-07",
+      "question": "Hz. Abdurrahman (r.a) mal teklif eden Hz. Sa‘d’a (r.a) ne dedi?",
+      "options": [
+        "Malının üçte birini alırım",
+        "Yüz altın borç ver yeter",
+        "Bahçe gelirini paylaşalım",
+        "Bana pazarın yolunu ve bir ip ver"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Bana pazarın yolunu ve bir ip ver"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-048-ig-08",
+      "question": "Hz. Abdurrahman (r.a) Medine çarşısında ilk ne iş yaptı?",
+      "options": [
+        "Kılıç tamirciliği yaptı",
+        "Hamallık yapıp yağ-peynir sattı",
+        "Faizsiz kredi aldı",
+        "Mekke’den gizlice altın getirtti"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hamallık yapıp yağ-peynir sattı"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-048-ig-09",
+      "question": "Bir haftada evlenen Hz. Abdurrahman’a (r.a) nasıl dua edildi?",
+      "options": [
+        "Malı ve ticareti bereketli olsun",
+        "Orduların sancaktarı olması",
+        "Yemen’e vali olması",
+        "Yüz erkek evlat sahibi olması"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Malı, işi ve ticareti bereketli"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-048-ig-10",
+      "question": "Hz. Abdurrahman b. Avf (r.a) Uhud’da hangi izi taşıdı?",
+      "options": [
+        "Ayağı yaralandı, aksayarak yürüdü",
+        "İki gözünü kaybetti",
+        "Konuşma yetisini yitirdi",
+        "Sağ kolunu kaybetti"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Ayağı yaralandı, aksayarak yürüdü"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-048-ig-11",
+      "question": "Dûmetü’l-Cendel öncesi Hz. Abdurrahman’a (r.a) ne yapıldı?",
+      "options": [
+        "Kusvâ devesini hediye etti",
+        "Yanına yüz okçu ekledi",
+        "Seferi iptal ettirdi",
+        "Sarığını kendi elleriyle sardı"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Sarığını kendi elleriyle sardı"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-048-ig-12",
+      "question": "Hz. Abdurrahman’ın (r.a) büyük fakih olan oğlunun adı nedir?",
+      "options": [
+        "Ebû Seleme b. Abdurrahman",
+        "Saîd b. Müseyyeb",
+        "Kâsım b. Muhammed",
+        "Urve b. Zübeyr"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Ebû Seleme b. Abdurrahman"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-048-ig-13",
+      "question": "Hz. Abdurrahman (r.a) Tebük sabah namazında ne şeref kazandı?",
+      "options": [
+        "Bizans elçileriyle anlaştı",
+        "Tebük anahtarlarını teslim aldı",
+        "Hz. Muhammed (s.a.v) ardında kıldı",
+        "Tüm ganimeti tek taşıdı"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Muhammed (s.a.v) ardında kıldı"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-048-ig-14",
+      "question": "Müminlerin annelerinin 21 yıl nafakasını kim üstlendi?",
+      "options": [
+        "Hz. Muâviye (r.a)",
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Abdurrahman b. Avf (r.a)"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-048-ig-15",
+      "question": "700 develik kervanı gelince Hz. Abdurrahman (r.a) ne yaptı?",
+      "options": [
+        "Tamamını yüküyle infak etti",
+        "Onda birini hazineye verdi",
+        "Çocuklarına paylaştırdı",
+        "Malları Şam’a geri yolladı"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Tamamını yüküyle infak etti"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-048-ig-16",
+      "question": "İftar sofrasında Hz. Abdurrahman’ın (r.a) ağlama sebebi neydi?",
+      "options": [
+        "Kervanların gecikmesi",
+        "Mekke’deki evini özlemesi",
+        "Sevabının dünyada peşin verilmesi",
+        "Uhud yarasının ağrıması"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Sevabının dünyada peşin verilmesi"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-048-ig-17",
+      "question": "Hz. Abdurrahman (r.a) Hücre-i Saadet teklifini neden reddetti?",
+      "options": [
+        "Mekke’ye gömülmek istemesi",
+        "Uhud şehitliğini istemesi",
+        "Kuba Mescidi yanını istemesi",
+        "Hz. Osman b. Maz‘ûn’a (r.a) sözü"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Osman b. Maz‘ûn’a (r.a) sözü"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-048-ig-18",
+      "question": "Hz. Abdurrahman (r.a) 100 Bedir gazisine ne vasiyet etti?",
+      "options": [
+        "Birer kılıç",
+        "Birer hurma ağacı",
+        "10 dirhem gümüş",
+        "400 dinar altın"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "400 dinar altın"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-048-ig-19",
+      "question": "Hz. Abdurrahman’ın (r.a) ticaret bereketi sırrı hangisidir?",
+      "options": [
+        "Yılda sadece iki sefer yapmak",
+        "Fiyatları yüksek tutmak",
+        "Sabah erken inmek ve az kâr",
+        "Yalnızca toptan satış yapmak"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Sabah erken inmek ve az kâr"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-048-ig-20",
+      "question": "Hz. Abdurrahman b. Avf (r.a) kaç yaşında İslam’a girdi?",
+      "options": [
+        "45 yaşında",
+        "60 yaşında",
+        "15 yaşında",
+        "29 yaşında"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "29 yaşında"
+    }
+  ]
+}

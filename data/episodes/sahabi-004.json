@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-004",
+  "episodeNumber": 4,
+  "plateCode": "27",
+  "city": "Gaziantep",
+  "sahabiName": "Hz. Cerîr b. Abdullah (r.a)",
+  "title": "Antep’in Sakini",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-004-ig-01",
+      "question": "Hz. Cerîr b. Abdullah (r.a) Gaziantep’in neresinde vefat etti?",
+      "options": [
+        "Oğuzeli",
+        "Nizip",
+        "İslahiye",
+        "Karkamış (Karkısiya)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Karkamış (Karkısiya)"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-004-ig-02",
+      "question": "Hz. Cerîr (r.a) ile Karkamış’ta vefat eden diğer sahabîler kim?",
+      "options": [
+        "Hz. Safvân ve Hz. Habîb (r.a)",
+        "Hz. Hanzala ve Hz. Hâris (r.a)",
+        "Hz. Adî ve Hz. Ziyâd (r.a)",
+        "Hz. Amr ve Hz. Ukbe (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Hanzala ve Hz. Hâris (r.a)"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-004-ig-03",
+      "question": "Hz. Cerîr b. Abdullah (r.a) Yemen’in hangi kabilesindendir?",
+      "options": [
+        "Becîle kabilesi",
+        "Eş‘ar kabilesi",
+        "Devs kabilesi",
+        "Sakîf kabilesi"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Becîle kabilesi"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-004-ig-04",
+      "question": "Hz. Muhammed (s.a.v) Hz. Cerîr’i (r.a) ashabına nasıl tanıttı?",
+      "options": [
+        "Mekke’nin en zengin tüccarıdır",
+        "Yüzünde meleğin alameti vardır",
+        "Habeşistan’dan dönen elçidir",
+        "Rumların en mahir okçusudur"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Yüzünde meleğin alameti vardır"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-004-ig-05",
+      "question": "Hz. Ömer’in (r.a) Hz. Cerîr’e (r.a) verdiği unvan nedir?",
+      "options": [
+        "Bu ümmetin Emini",
+        "Bu ümmetin Lokmân’ı",
+        "Bu ümmetin Hz. Yûsuf’u (a.s)",
+        "Bu ümmetin Havarisi"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Bu ümmetin Hz. Yûsuf’u (a.s)"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-004-ig-06",
+      "question": "Hz. Cerîr (r.a) Yemen’deki hangi putu yıkmakla görevlendirildi?",
+      "options": [
+        "Lât",
+        "Suvâ‘",
+        "Zülhalasa",
+        "Menât"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Zülhalasa"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-004-ig-07",
+      "question": "Hz. Muhammed (s.a.v) at süren Hz. Cerîr’e (r.a) nasıl dua etti?",
+      "options": [
+        "Rüzgârı ordusuna yardımcı kıl",
+        "Kılıcını keskin ve sağlam kıl",
+        "Atında sabit, hâdî ve mehdî kıl",
+        "Yolculuğunu kısa, ganimeti bol kıl"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Atında sabit, hâdî ve mehdî kıl"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-004-ig-08",
+      "question": "Veda Hutbesi sırasında Hz. Cerîr’e (r.a) hangi görev verildi?",
+      "options": [
+        "Halkı susturup sükûnet sağlamak",
+        "Su kuyularını korumak",
+        "Kurbanlık develeri dağıtmak",
+        "Gece nöbetçilerini denetlemek"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Halkı susturup sükûnet sağlamak"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-004-ig-09",
+      "question": "Hz. Muhammed (s.a.v) Hz. Cerîr’i (r.a) nereye elçi gönderdi?",
+      "options": [
+        "Habeşistan Necâşîsi’ne",
+        "Yemen’deki Himyer krallarına",
+        "Umman emirlerine",
+        "Mısır Mukavkısı’na"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Yemen’deki Himyer krallarına"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-004-ig-10",
+      "question": "Hz. Cerîr b. Abdullah (r.a) hangi savaşta bir gözünü kaybetti?",
+      "options": [
+        "Huneyn Savaşı",
+        "Bedir Savaşı",
+        "Hemedan Savaşı",
+        "Mute Savaşı"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hemedan Savaşı"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-004-ig-11",
+      "question": "Hz. Muhammed (s.a.v) hangi iki sahabîye Ehl-i Beytten dedi?",
+      "options": [
+        "Hz. Selmân ve Hz. Cerîr (r.a)",
+        "Hz. Ebû Zer ve Hz. Ammâr (r.a)",
+        "Hz. Muâz ve Hz. Ebû Mûsâ (r.a)",
+        "Hz. Suheyb ve Hz. Bilâl (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Selmân ve Hz. Cerîr (r.a)"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-004-ig-12",
+      "question": "Hz. Cerîr (r.a) iç çatışmalarda neden Karkamış’a çekildi?",
+      "options": [
+        "Ağır hastalığa yakalanması",
+        "Fitneye karışmama hadisine uyması",
+        "Kervanları korumak istemesi",
+        "Sınır valisi atanması"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Fitneye karışmama hadisine uyması"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-004-ig-13",
+      "question": "Hz. Cerîr (r.a) Hz. Ali’nin (r.a) hangi görevini kabul etti?",
+      "options": [
+        "Kûfe süvari komutanı olmak",
+        "Şam tarafına barış elçisi olmak",
+        "Medine kadılığı yapmak",
+        "Basra hazinesini yönetmek"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Şam tarafına barış elçisi olmak"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-004-ig-14",
+      "question": "Hadis kaynaklarında Hz. Cerîr’in (r.a) kaç rivayeti vardır?",
+      "options": [
+        "100 hadis",
+        "58 hadis",
+        "23 hadis",
+        "12 hadis"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "100 hadis"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-004-ig-15",
+      "question": "Hz. Cerîr’in (r.a) aktardığı Benî Mudar hadisi neyi bildirir?",
+      "options": [
+        "Komşusu açken tok yatılmaz",
+        "Veren el alan elden üstündür",
+        "Sadaka malı eksiltmez",
+        "Güzel çığır açana ortak sevap"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Güzel çığır açana ortak sevap"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-004-ig-16",
+      "question": "Biat edip deveden düşerek vefat eden sahabî için ne buyuruldu?",
+      "options": [
+        "Kabilesine sancak gönderilsin",
+        "Mekke’ye götürülüp defnedilsin",
+        "Az amel edip çok kazandı",
+        "Borçları hazineden ödensin"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Az amel edip çok kazandı"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-004-ig-17",
+      "question": "Hz. Cerîr (r.a) genç Hz. Enes’e (r.a) neden bizzat hizmet etti?",
+      "options": [
+        "Yolculukta yaralandığı için",
+        "Ordunun komutanı olduğu için",
+        "Özel emir aldığı için",
+        "Ensar’a hizmet sözü verdiği için"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Ensar’a hizmet etmeye söz verdiği"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-004-ig-18",
+      "question": "Hz. Cerîr (r.a) mecliste birinin ayıbını örtmek için ne dedi?",
+      "options": [
+        "Meclisi hemen dağıtalım",
+        "Namazı bir saat erteleyelim",
+        "Mescidin pencerelerini açalım",
+        "Hepimiz kalkıp abdest alalım"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hepimiz kalkıp abdest alalım"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-004-ig-19",
+      "question": "Hz. Cerîr (r.a) ticarette hangi ilkeden asla taviz vermedi?",
+      "options": [
+        "Yalnız peşin altınla satmak",
+        "Pazarlıksız sabit fiyatla satmak",
+        "Sadece öğleden önce satmak",
+        "Malın kusurlarını tek tek söylemek"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Malın kusurlarını tek tek söylemek"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-004-ig-20",
+      "question": "Sahabî vefat ettiği beldede kıyamet günü nasıl diriltilir?",
+      "options": [
+        "O beldeye nur saçan rehber olarak",
+        "Bedir şehitlerinin safında",
+        "Mekke ve Medine şahidi olarak",
+        "Yalnız kabilesinin sancaktarı"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "O beldeye nur saçan rehber olarak"
+    }
+  ]
+}

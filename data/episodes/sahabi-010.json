@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-010",
+  "episodeNumber": 10,
+  "plateCode": "42",
+  "city": "Konya",
+  "sahabiName": "Hz. Ömer b. Hattâb (r.a)",
+  "title": "Adalet Timsali",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-010-ig-01",
+      "question": "Hz. Ömer’in (r.a) 607’de doğan en büyük kızı kimdir?",
+      "options": [
+        "Hz. Âişe (r.a)",
+        "Hz. Ümmü Gülsüm (r.a)",
+        "Hz. Fâtıma (r.a)",
+        "Hz. Hafsa (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Hafsa (r.a)"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-010-ig-02",
+      "question": "Cahiliyede helvadan put yeme sorusuna Hz. Ömer (r.a) ne dedi?",
+      "options": [
+        "Aklımız vardı, hidayetimiz yoktu",
+        "Okuma yazma bilmiyorduk",
+        "Atalarımız zorla götürüyordu",
+        "Mekke’de başka yiyecek yoktu"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Aklımız vardı, hidayetimiz yoktu"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-010-ig-03",
+      "question": "40 yaş altındayken Dârünnedve’ye giren iki kişiden biri kimdir?",
+      "options": [
+        "Hz. Ömer b. Hattâb (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Erkam (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Ömer b. Hattâb (r.a)"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-010-ig-04",
+      "question": "Hz. Ömer (r.a) Dârülerkam’ın 40., toplamda kaçıncı Müslümandı?",
+      "options": [
+        "129. Müslüman",
+        "18. Müslüman",
+        "500. Müslüman",
+        "4. Müslüman"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "129. Müslüman"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-010-ig-05",
+      "question": "Hz. Ömer’in (r.a) hicrette dua ettiği hanım muhacir kimdi?",
+      "options": [
+        "Hz. Esmâ bint Umeys (r.a)",
+        "Hz. Leylâ bint Ebî Hasme (r.a)",
+        "Hz. Ümmü Seleme (r.a)",
+        "Hz. Rukıyye (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Leylâ bint Ebî Hasme (r.a)"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-010-ig-06",
+      "question": "Hz. Ömer’in (r.a) Kâbe’de gizlice dinlediği sûre hangisidir?",
+      "options": [
+        "Fîl Sûresi",
+        "Hâkka Sûresi (41-46. ayetler)",
+        "Kureyş Sûresi",
+        "Tebbet Sûresi"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hâkka Sûresi (41-46. ayetler)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-010-ig-07",
+      "question": "Hz. Ömer’e (r.a) kız kardeşinin imanını haber veren sahabî kim?",
+      "options": [
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Ammâr b. Yâsir (r.a)",
+        "Hz. Nuaym b. Abdullah (r.a)",
+        "Hz. Selmân-ı Fârisî (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Nuaym b. Abdullah (r.a)"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-010-ig-08",
+      "question": "Hz. Ömer’in (r.a) kız kardeşine Tâhâ Sûresi’ni kim okutuyordu?",
+      "options": [
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Übey b. Ka‘b (r.a)",
+        "Hz. Habbâb b. Eret (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Habbâb b. Eret (r.a)"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-010-ig-09",
+      "question": "Kâbe’de imanı haykırınca Hz. Ömer’e (r.a) hangi lakap verildi?",
+      "options": [
+        "es-Sıddîk",
+        "Zünnûreyn",
+        "Esedullah",
+        "el-Fârûk (Hakla bâtılı ayıran)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "el-Fârûk (Hakla bâtılı ayıran)"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-010-ig-10",
+      "question": "Kûfe ve Basra’da merkez cami yerini Hz. Ömer (r.a) nasıl seçti?",
+      "options": [
+        "Uç noktalardan ok attırarak",
+        "En yüksek tepeyi seçerek",
+        "Nehrin en dar yerine kurarak",
+        "Kervan kapısına kurarak"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Uç noktalardan ok attırarak"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-010-ig-11",
+      "question": "Hz. Ömer (r.a) hastane yerini temiz havaya göre nasıl seçti?",
+      "options": [
+        "Koyun eti en geç bozulan yere",
+        "Su kuyularının yanına",
+        "En rüzgârlı dağ başına",
+        "Çarşının tam ortasına"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Koyun eti en geç bozulan yere"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-010-ig-12",
+      "question": "Mehir sınırına itiraz eden hanım sahabî hangi ayeti okudu?",
+      "options": [
+        "Bakara Sûresi 282. ayet",
+        "Nisâ Sûresi 20. ayet",
+        "Nûr Sûresi 31. ayet",
+        "Talâk Sûresi 1. ayet"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Nisâ Sûresi 20. ayet"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-010-ig-13",
+      "question": "Hz. Ömer (r.a) parmak diyeti içtihadından neden vazgeçti?",
+      "options": [
+        "Hazinede deve kalmayınca",
+        "Her parmak 10 deve hadisini duydu",
+        "Kabile reisleri itiraz edince",
+        "Kadılar farklı görüş bildirince"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Her parmak 10 deve hadisini duydu"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-010-ig-14",
+      "question": "Hz. Muhammed (s.a.v) Hakem b. Keysân hakkında ne buyurdu?",
+      "options": [
+        "Onu Medine’ye sürgün edelim",
+        "Onunla bir daha konuşmayalım",
+        "Maharet cennete adam kazanmaktır",
+        "Kervanlarına ambargo koyalım"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Maharet cennete adam kazanmaktır"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-010-ig-15",
+      "question": "Hz. Ömer’in (r.a) adalet terazisindeki iki temel kavram nedir?",
+      "options": [
+        "Servet ve Şöhret",
+        "Siyaset ve Ticaret",
+        "Uzlet ve Sükût",
+        "Kuvvet ve Rahmet"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Kuvvet ve Rahmet"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-010-ig-16",
+      "question": "Hz. Ömer (r.a) Hicri 23’te Arafat’ta nasıl dua etmiştir?",
+      "options": [
+        "Yüz yıllık ömür istemek",
+        "Deniz seferinde şehit olmak",
+        "Medine’de şehadetle vefat",
+        "Kudüs’te vefat etmek"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Medine’de şehadetle vefat"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-010-ig-17",
+      "question": "Suç işlenmeden tutuklama önerisine Hz. Ömer (r.a) ne dedi?",
+      "options": [
+        "Sadece geceleri hapsedelim",
+        "Hepsini Şam’a sürgün edelim",
+        "Kefalet akçesi alalım",
+        "Suç işlenmeden ceza verilmez"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Suç işlenmeden ceza verilmez"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-010-ig-18",
+      "question": "Hz. Ömer (r.a) halife seçimi için kaç kişilik şûra kurdu?",
+      "options": [
+        "Valiler arası kura",
+        "12 kişilik kabile meclisi",
+        "6 kişilik şûra",
+        "Oğlunu doğrudan atadı"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "6 kişilik şûra"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-010-ig-19",
+      "question": "Hz. Ömer (r.a) oğlunu şûra dışı bırakırken hangi sözü söyledi?",
+      "options": [
+        "Yaşı henüz küçüktür",
+        "Bir evden bir kurban yeter",
+        "Şam’da görevlidir",
+        "Kendi istemedi"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Bir evden bir kurban yeter"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-010-ig-20",
+      "question": "Hz. Ömer (r.a) Anadolu ve Konya’ya kaç irşad ekibi yolladı?",
+      "options": [
+        "Hiç göndermemiştir",
+        "50 ekip",
+        "10-12 irşad ekibi",
+        "Sadece 1 ekip"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "10-12 irşad ekibi"
+    }
+  ]
+}

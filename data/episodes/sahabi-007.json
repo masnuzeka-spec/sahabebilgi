@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-007",
+  "episodeNumber": 7,
+  "plateCode": "63",
+  "city": "Şanlıurfa",
+  "sahabiName": "Hz. İyâd b. Ganem (r.a)",
+  "title": "Anadolu’nun Fatihi",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-007-ig-01",
+      "question": "Hicri 40’ta Urfa’da (Ruha) vefat eden sahabî kimdir?",
+      "options": [
+        "Hz. Külsûm b. Hidm (r.a)",
+        "Hz. Adî b. Âmire (r.a)",
+        "Hz. Ebu’l-Heysem (r.a)",
+        "Hz. Cerîr b. Abdullah (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Adî b. Âmire (r.a)"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-007-ig-02",
+      "question": "Urfa surları önünde İslam adına ilk at koşturan sahabî kimdir?",
+      "options": [
+        "Hz. Ka‘b b. Mâlik (r.a)",
+        "Hz. Hassân b. Sâbit (r.a)",
+        "Hz. Nuaymân b. Amr (r.a)",
+        "Hz. Ziyâd b. Hanzala (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Ziyâd b. Hanzala (r.a)"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-007-ig-03",
+      "question": "Hz. İyâd b. Ganem (r.a) ömrünün kaç yılını fetihlerde geçirdi?",
+      "options": [
+        "20 yılını (40-59 yaş arası)",
+        "2 yılını",
+        "5 yılını",
+        "50 yılını"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "20 yılını (40-59 yaş arası)"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-007-ig-04",
+      "question": "Hz. İyâd’ın (r.a) Anadolu fetihlerindeki iki komutanı kimdi?",
+      "options": [
+        "Hz. Bilâl ve Hz. Ammâr (r.a)",
+        "Hz. Ebû Hüreyre ve İbn Abbâs",
+        "Hz. Enes ve Hz. Câbir (r.a)",
+        "Hz. Safvân ve Hz. Habîb (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Safvân ve Hz. Habîb (r.a)"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-007-ig-05",
+      "question": "Hz. İyâd (r.a) şahsiyetinde hangi dört sahabîyle özdeşleşir?",
+      "options": [
+        "Ömer, Selmân, Ebû Ubeyde, Hâlid",
+        "Üsâme, Sa‘d, Ebû Zer, Muâz",
+        "Sabit, Hassân, Osman, Zeyd",
+        "Bilâl, Nuaymân, Hâris, Enes"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Ömer, Selmân, Ebû Ubeyde, Hâlid"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-007-ig-06",
+      "question": "Hz. İyâd b. Ganem (r.a) hangi büyük sahabînin amcaoğludur?",
+      "options": [
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Ebû Ubeyde (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Ebû Ubeyde (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-007-ig-07",
+      "question": "Bakara 221. ayet inince Hz. İyâd (r.a) ne fedakârlık yaptı?",
+      "options": [
+        "Ticaret ortaklığını bitirdi",
+        "Müşrik eşinden ayrıldı",
+        "Evini mescide bağışladı",
+        "Hurma bahçelerini sattı"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Müşrik eşinden ayrıldı"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-007-ig-08",
+      "question": "Hz. İyâd b. Ganem (r.a) hangi meşhur biatta yer almıştır?",
+      "options": [
+        "Rıdvan Biatı (Hudeybiye)",
+        "Birinci Akabe Biatı",
+        "Mekke Fethi biatı",
+        "Veda Haccı biatı"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Rıdvan Biatı (Hudeybiye)"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-007-ig-09",
+      "question": "Yermük sonrası Hz. İyâd (r.a) Bizans’ı nereye kadar takip etti?",
+      "options": [
+        "İskenderiye’ye kadar",
+        "Malatya’ya kadar",
+        "İsfahan’a kadar",
+        "Aden limanına kadar"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Malatya’ya kadar"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-007-ig-10",
+      "question": "El-Cezîre komutanlığı için Hz. Sa‘d (r.a) neden onu seçti?",
+      "options": [
+        "Kura çekiminde adı çıktı",
+        "Askerler oylamayla seçti",
+        "Hz. Ömer (r.a) onu tercih etmişti",
+        "Diğer iki komutan hastaydı"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Ömer’in (r.a) asıl tercihi"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-007-ig-11",
+      "question": "Hz. İyâd (r.a) Urfa’yı (Ruha) Hicri 17/18’de nasıl fethetti?",
+      "options": [
+        "4-8 bin orduyla sulh yoluyla",
+        "300 kişilik gece baskınıyla",
+        "100 bin ordu ve mancınıkla",
+        "Nehir donanması kuşatmasıyla"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "4-8 bin orduyla sulh yoluyla"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-007-ig-12",
+      "question": "Hz. İyâd (r.a) Urfa’yı fetihlerde nasıl konumlandırdı?",
+      "options": [
+        "Merkezî askerî üs ve karargâh",
+        "Yalnızca su ikmal noktası",
+        "Küçük bir sınır köyü",
+        "Boşaltılmış tampon bölge"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Merkezî askerî üs ve karargâh"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-007-ig-13",
+      "question": "Hz. İyâd’ın (r.a) fethettiği şehirlerdeki eğitim ilkesi nedir?",
+      "options": [
+        "Altın sikke bastırmak",
+        "Zorunlu asker toplamak",
+        "10 âlim sahabî muallim bırakmak",
+        "Meydana zafer kulesi dikmek"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "10 âlim sahabî muallim bırakmak"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-007-ig-14",
+      "question": "Cömertliği sebebiyle Hz. İyâd’a (r.a) verilen lakap nedir?",
+      "options": [
+        "Zünnûreyn",
+        "Zâtu’r-Rikâb",
+        "Zâtü’n-Nitâkayn",
+        "Ebû Türâb"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Zâtu’r-Rikâb"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-007-ig-15",
+      "question": "Hz. İyâd (r.a) gelen beş amcaoğluna kendi malından ne verdi?",
+      "options": [
+        "Hazineden 500 dinar borç aldı",
+        "Halktan ek vergi topladı",
+        "Beşine vilayet valiliği verdi",
+        "Kölesini satıp 10’ar dinar verdi"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Kölesini satıp 10’ar dinar verdi"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-007-ig-16",
+      "question": "Beytülmâlden pay isteyen akrabalarına Hz. İyâd (r.a) ne dedi?",
+      "options": [
+        "Sizi vergi tahsildarı yaparım",
+        "Doğransam da tek iğne vermem",
+        "Halifeden gizli maaş bağlarım",
+        "Gelecek ay iki katını veririm"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Doğransam da tek iğne vermem"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-007-ig-17",
+      "question": "Yermük öncesi Bizans casusu sahabîleri nasıl tarif etti?",
+      "options": [
+        "Gece gündüz uyuyan topluluk",
+        "Ganimet arayan paralı askerler",
+        "Zırhı güçlü imparatorluk ordusu",
+        "Gündüz atlı, gece ibadet ehli"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Gündüz atlı, gece ibadet ehli"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-007-ig-18",
+      "question": "Hz. İyâd b. Ganem (r.a) ailesini hangi şehirde bıraktı?",
+      "options": [
+        "Mekke’de",
+        "Kahire’de",
+        "Diyarbakır’da (Amed)",
+        "Yemen’de"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Diyarbakır’da (Amed)"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-007-ig-19",
+      "question": "Hz. İyâd (r.a) 59 yaşında vefat edince geride ne miras bıraktı?",
+      "options": [
+        "Yüzlerce kese altın ve gümüş",
+        "Büyük ticaret kervanları",
+        "Yalnızca iki atı ve iki devesi",
+        "Şam ve Urfa’da geniş araziler"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Yalnızca iki atı ve iki devesi"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-007-ig-20",
+      "question": "Hz. İyâd (r.a) nerede ve kiminle yan yana defnedilmiştir?",
+      "options": [
+        "Mekke’de Cennetü’l-Muallâ’da",
+        "Medine’de Cennetü’l-Bakî‘de",
+        "Humus’ta Hz. Hâlid (r.a) ile",
+        "Kûfe mescidi yanında"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Humus’ta Hz. Hâlid (r.a) ile"
+    }
+  ]
+}

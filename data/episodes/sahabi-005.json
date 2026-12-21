@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-005",
+  "episodeNumber": 5,
+  "plateCode": "22",
+  "city": "Edirne",
+  "sahabiName": "Hz. Es‘ad b. Zürâre (r.a)",
+  "title": "Saadetli Sahabî",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-005-ig-01",
+      "question": "Edirne ile Hz. Es‘ad (r.a) arasındaki temel anlam bağı nedir?",
+      "options": [
+        "Der-i Saadet ve En Saadetli adı",
+        "Edirne’deki kervansarayı",
+        "Meriç Nehri ve Akabe Vadisi",
+        "Trakya seferine katılması"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Der-i Saadet ve En Saadetli adı"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-005-ig-02",
+      "question": "Hz. Es‘ad b. Zürâre (r.a) kimin öz teyzesinin oğludur?",
+      "options": [
+        "Hz. Ebû Zer (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Urve b. Mes‘ûd (r.a)",
+        "Hz. Üseyd b. Hudayr (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Sa‘d b. Muâz (r.a)"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-005-ig-03",
+      "question": "Hz. Es‘ad (r.a) cahiliyede kiminle birlikte hanif yaşadı?",
+      "options": [
+        "Amr b. Luhay",
+        "Velîd b. Muğîre",
+        "Ümeyye b. Halef",
+        "Hz. Ebu’l-Heysem b. Teyyihân (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Ebu’l-Heysem b. Teyyihân (r.a)"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-005-ig-04",
+      "question": "Hz. Muhammed (s.a.v) Akabe’de çadırları kimlerle dolaştı?",
+      "options": [
+        "Hz. Ömer ve Hz. Hamza (r.a)",
+        "Hz. Osman ve Hz. Zübeyr (r.a)",
+        "Hz. Ebû Bekir ve Hz. Ali (r.a)",
+        "Hz. Bilâl ve Hz. Suheyb (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Ebû Bekir ve Hz. Ali (r.a)"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-005-ig-05",
+      "question": "Hz. Muhammed (s.a.v) Akabe’de 6 gence hangi sûreyi okudu?",
+      "options": [
+        "Bakara Sûresi (1-16. ayetler)",
+        "İbrâhim Sûresi (37-52. ayetler)",
+        "Fâtiha ve İhlâs Sûreleri",
+        "Yâsîn Sûresi (1-16. ayetler)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "İbrâhim Sûresi (37-52. ayetler)"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-005-ig-06",
+      "question": "Akabe’deki 6 gençten Hz. Sümeyrâ’nın (r.a) oğlu kimdir?",
+      "options": [
+        "Hz. Avf b. Hâris (r.a)",
+        "Hz. Habîb b. Mesleme (r.a)",
+        "Hz. Berâ b. Mâlik (r.a)",
+        "Hz. İyâd b. Ganem (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Avf b. Hâris (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-005-ig-07",
+      "question": "Hz. Es‘ad (r.a) Yesrib’e dönünce tebliğe nereden başladı?",
+      "options": [
+        "Mekke panayırlarından",
+        "Şam ticaret kervanlarından",
+        "Kendi eşi ve üç kızından",
+        "Yahudi kabile kalelerinden"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Kendi eşi ve üç kızından"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-005-ig-08",
+      "question": "Medine’de hicretten önce 40 kişiyle ilk cumayı kim kıldırdı?",
+      "options": [
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Übey b. Ka‘b (r.a)",
+        "Hz. Sa‘d b. Rebî‘ (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Es‘ad b. Zürâre (r.a)"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-005-ig-09",
+      "question": "Her cuma ezanında Hz. Es‘ad’a (r.a) dua eden sahabî kimdir?",
+      "options": [
+        "Hz. Abdullah b. Revâha (r.a)",
+        "Hz. Ka‘b b. Mâlik (r.a)",
+        "Hz. Berâ b. Âzib (r.a)",
+        "Hz. Hassân b. Sâbit (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Ka‘b b. Mâlik (r.a)"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-005-ig-10",
+      "question": "Hz. Es‘ad’ın (r.a) evinde ağırlanan Kur’an muallimi kimdir?",
+      "options": [
+        "Hz. Abdullah b. Mes‘ûd (r.a)",
+        "Hz. Ebû Ubeyde (r.a)",
+        "Hz. Sâlim (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Mus‘ab b. Umeyr (r.a)"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-005-ig-11",
+      "question": "İkinci Büyük Akabe Biatı’na Medine’den kaç kişi katıldı?",
+      "options": [
+        "75 kişi (73 erkek, 2 hanım)",
+        "313 kişi",
+        "12 kişi",
+        "40 kişi"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "75 kişi (73 erkek, 2 hanım)"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-005-ig-12",
+      "question": "Hz. Es‘ad (r.a) Kuba’ya neden gündüz değil gece gizlice gitti?",
+      "options": [
+        "Mekke’de esir tutulduğu için",
+        "Şam’da ticarette olduğu için",
+        "Buâs harbi kan davası yüzünden",
+        "Habeşistan’dan dönmediği için"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Buâs harbindeki kan davası sebebi"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-005-ig-13",
+      "question": "Sehl ve Süheyl adlı yetimlere kendi tarlasını kim bağışladı?",
+      "options": [
+        "Hz. Osman (r.a)",
+        "Hz. Sa‘d b. Ubâde (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Es‘ad b. Zürâre (r.a)"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-005-ig-14",
+      "question": "Hz. Muhammed’e (s.a.v) Medine’de demir sedirini kim verdi?",
+      "options": [
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Berâ b. Mâlik (r.a)",
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Enes b. Mâlik (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Es‘ad b. Zürâre (r.a)"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-005-ig-15",
+      "question": "Hz. Es‘ad b. Zürâre (r.a) hicretten ne kadar sonra vefat etti?",
+      "options": [
+        "Hicretin 5. yılında",
+        "Hicretin 11. yılında",
+        "Hicretin 9. ayında",
+        "Hicretin 8. yılında"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hicretin 9. ayında"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-005-ig-16",
+      "question": "Hz. Muhammed (s.a.v) vefatında Hz. Es‘ad’a (r.a) ne buyurdu?",
+      "options": [
+        "Malını fakirlere dağıtacağım",
+        "Ey Es‘ad, sen yapacağını yaptın",
+        "Seni Yemen’e vali yapacağım",
+        "Bedir’de sancağı taşıyacaksın"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Ey Es‘ad, sen yapacağını yaptın"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-005-ig-17",
+      "question": "Medine’de Cennetü’l-Bakî‘ye defnedilen ilk sahabî kimdir?",
+      "options": [
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Osman b. Maz‘ûn (r.a)",
+        "Hz. Rukıyye (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Es‘ad b. Zürâre (r.a)"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-005-ig-18",
+      "question": "Hz. Es‘ad’ın (r.a) emanet ettiği üç kızının isimleri nedir?",
+      "options": [
+        "Rümeysâ, Ümmü Harâm, Sümeyrâ",
+        "Esmâ, Âişe ve Hafsa",
+        "Habîbe, Fürey‘a ve Kebşe",
+        "Fâtıma, Zeyneb, Ümmü Gülsüm"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Habîbe, Fürey‘a ve Kebşe"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-005-ig-19",
+      "question": "Hz. Es‘ad’ın (r.a) büyük kızı Habîbe kiminle evlendirildi?",
+      "options": [
+        "Hz. Zeyd b. Sâbit (r.a)",
+        "Hz. Câbir b. Abdullah (r.a)",
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Sehl b. Huneyf (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Sehl b. Huneyf (r.a)"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-005-ig-20",
+      "question": "Neccâroğulları nakip isteyince Hz. Muhammed (s.a.v) ne dedi?",
+      "options": [
+        "Nakibiniz Hz. Übey’dir (r.a)",
+        "Kura ile aranızdan seçin",
+        "Nakibiniz Hz. Sa‘d’dır (r.a)",
+        "Sizin nakibiniz bizzat benim"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Sizin nakibiniz bizzat benim"
+    }
+  ]
+}

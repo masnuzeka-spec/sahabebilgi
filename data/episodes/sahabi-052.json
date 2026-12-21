@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-052",
+  "episodeNumber": 52,
+  "plateCode": "34",
+  "city": "İstanbul",
+  "sahabiName": "Hz. Ebû Eyyûb el-Ensârî (r.a)",
+  "title": "İstanbul’un Fatihi",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-052-ig-01",
+      "question": "Hz. Ebû Eyyûb el-Ensârî’nin (r.a) asıl adı nedir?",
+      "options": [
+        "Âmir b. Abdullah",
+        "Ümeyr b. Sinân",
+        "Mâbeh b. Büzehân",
+        "Hâlid b. Zeyd"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hâlid b. Zeyd"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-052-ig-02",
+      "question": "Hz. Ebû Eyyûb (r.a) İstanbul’da vefat ettiğinde kaç yaşındaydı?",
+      "options": [
+        "58 yaşında",
+        "Yaklaşık 92 yaşında",
+        "40 yaşında",
+        "73 yaşında"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Yaklaşık 92 yaşında"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-052-ig-03",
+      "question": "Hicretten 7 asır önce Yesrib’de ev bırakan Yemen meliki kimdir?",
+      "options": [
+        "Es‘ad el-Himyerî (Tübba‘)",
+        "Ebrehe el-Eşrem",
+        "Bâzân el-Fârisî",
+        "Mukavkıs"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Es‘ad el-Himyerî (Tübba‘)"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-052-ig-04",
+      "question": "Hz. Ebû Eyyûb (r.a) Hz. Muhammed’i (s.a.v) nasıl karşıladı?",
+      "options": [
+        "Eşyalarını hemen evine taşıdı",
+        "Yüz deve kesip ziyafet verdi",
+        "Mescit arsasını satın aldı",
+        "Kuba’dan yeni yol açtı"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Eşyalarını hemen evine taşıdı"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-052-ig-05",
+      "question": "Üst katta su testisi kırılınca Hz. Ebû Eyyûb (r.a) ne yaptı?",
+      "options": [
+        "Sabaha kadar bahçede bekledi",
+        "Tek yorganıyla suyu kuruladı",
+        "Kurumasını bekledi",
+        "Komşulardan yardım istedi"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Tek yorganıyla suyu kuruladı"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-052-ig-06",
+      "question": "Hz. Ümmü Eyyûb (r.a) hangi müminlerin annesiyle kardeş oldu?",
+      "options": [
+        "Hz. Hatice (r.a)",
+        "Hz. Cüveyriye (r.a)",
+        "Hz. Âişe (r.a)",
+        "Hz. Mâriye (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Âişe (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-052-ig-07",
+      "question": "Hz. Muhammed’in (s.a.v) yemediği yemekte hangi malzeme vardı?",
+      "options": [
+        "Kurutulmuş balık eti",
+        "Arpa ekmeği ve sirke",
+        "Soğan ve sarımsak",
+        "Zeytinyağı ve hurma"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Soğan ve sarımsak"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-052-ig-08",
+      "question": "Hz. Ebû Eyyûb (r.a) ömrü boyunca hangi sünneti hiç terk etmedi?",
+      "options": [
+        "Her yıl cihad seferine çıkmak",
+        "Her ay Şam’a kervan yollamak",
+        "Sadece Medine’de itikâf etmek",
+        "Sadece kılıç imal etmek"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Her yıl cihad seferine çıkmak"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-052-ig-09",
+      "question": "Hz. Ebû Eyyûb (r.a) namazı geciktiren valileri neden uyardı?",
+      "options": [
+        "Sünnetin terk edilmemesi için",
+        "Hava soğuduğu için",
+        "Yolcular kervana yetişsin diye",
+        "Çarşı erken kapanmasın diye"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Sünnetin terk edilmemesi için"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-052-ig-10",
+      "question": "İfk Hadisesi’nde Hz. Ebû Eyyûb (r.a) hangi ölçüyü koydu?",
+      "options": [
+        "Şahitlerin sayısını soralım",
+        "Kervanların dönüşünü bekleyelim",
+        "Âişe senden, Safvân benden hayırlı",
+        "Mahkeme kurulana kadar araştıralım"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Âişe senden, Safvân benden hayırlı"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-052-ig-11",
+      "question": "Hz. Ebû Eyyûb (r.a) münafık reisini kiminle dışarı çıkardı?",
+      "options": [
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Selmân-ı Fârisî (r.a)",
+        "Hz. Ubâde b. Sâmit (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Ubâde b. Sâmit (r.a)"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-052-ig-12",
+      "question": "Hz. Ebû Eyyûb (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "23 hadis",
+        "12 hadis",
+        "58 hadis",
+        "155 hadis"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "155 hadis"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-052-ig-13",
+      "question": "Hz. Ebû Eyyûb (r.a) Bakara 195. ayeti nasıl açıklamıştır?",
+      "options": [
+        "Yalnız deniz yolculuğu hakkında",
+        "Zekât vermeyen tüccarlar hakkında",
+        "Gece yürüyenler hakkında",
+        "Cihadı bırakıp mala dalmak tehlike"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Cihadı bırakıp mala dalmak tehlike"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-052-ig-14",
+      "question": "Hz. Ebû Eyyûb (r.a) hadis için Mısır’da kimin yanına gitti?",
+      "options": [
+        "Hz. Ukbe b. Âmir (r.a)",
+        "Hz. Cerîr b. Abdullah (r.a)",
+        "Hz. Selmân-ı Fârisî (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Ukbe b. Âmir (r.a)"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-052-ig-15",
+      "question": "Hz. Ebû Eyyûb (r.a) İstanbul seferine katılma gayesi neydi?",
+      "options": [
+        "İstanbul’da ticaret yapmak",
+        "İstanbul müjdesine nail olmak",
+        "Zorla askere alınmak",
+        "Şam’da akrabaları görmek"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "İstanbul müjdesine nail olmak"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-052-ig-16",
+      "question": "Hicri 51/52 İstanbul seferinde öncü birliğin komutanı kimdi?",
+      "options": [
+        "Kuteybe b. Müslim",
+        "Süfyân b. Avf",
+        "Haccâc b. Yûsuf",
+        "Mûsâ b. Nusayr"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Süfyân b. Avf"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-052-ig-17",
+      "question": "Hz. Ebû Eyyûb (r.a) İstanbul’da vefat öncesi ne vasiyet etti?",
+      "options": [
+        "Şam kabristanına defnedin",
+        "Yüksek bir dağa gömün",
+        "Surlara en yakın yere defnedin",
+        "Gemiyle Medine’ye götürün"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Surlara en yakın yere defnedin"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-052-ig-18",
+      "question": "Hz. Ebû Eyyûb (r.a) kabir başında neden ağladığını söyledi?",
+      "options": [
+        "Mescit taşlarını onarıyorum",
+        "Din işleri ehilsiz kalınca ağlayın",
+        "Burada uyumak için duruyorum",
+        "Yolculuktan yeni döndüm"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Din işleri ehilsiz kalınca ağlayın"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-052-ig-19",
+      "question": "Hz. Ebû Eyyûb (r.a) İstanbul müjdesiyle kaç yıl yaşadı?",
+      "options": [
+        "10 yıl",
+        "15 yıl",
+        "Yaklaşık 43-47 yıl",
+        "3 yıl"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Yaklaşık 43-47 yıl"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-052-ig-20",
+      "question": "Hicri 48-52 İstanbul seferlerine toplam kaç sahabî katıldı?",
+      "options": [
+        "120 sahabî",
+        "10 sahabî",
+        "313 sahabî",
+        "63 sahabî"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "63 sahabî"
+    }
+  ]
+}

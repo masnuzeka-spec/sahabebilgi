@@ -1,0 +1,271 @@
+{
+  "id": "sahabi-003",
+  "episodeNumber": 3,
+  "plateCode": "44",
+  "city": "Malatya",
+  "sahabiName": "Hz. Suheyb-i Rûmî (r.a)",
+  "title": "Allah ile Ticaret Yapan Sahabî",
+  "videoUrl": "",
+  "questions": [
+    {
+      "num": 1,
+      "id": "sahabi-003-ig-01",
+      "question": "Hz. Suheyb-i Rûmî (r.a) 586 yılında hangi şehirde doğdu?",
+      "options": [
+        "Şam (Gûta)",
+        "Yemen (San‘a)",
+        "İsfahan (Cây)",
+        "Musul (Ninova)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Musul (Ninova)"
+    },
+    {
+      "num": 2,
+      "id": "sahabi-003-ig-02",
+      "question": "Hz. Suheyb-i Rûmî’nin (r.a) doğumundaki asıl adı nedir?",
+      "options": [
+        "Mâbeh b. Büzehân",
+        "Âmir b. Abdullah",
+        "Ümeyr b. Sinân",
+        "Hâlid b. Zeyd"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Ümeyr b. Sinân"
+    },
+    {
+      "num": 3,
+      "id": "sahabi-003-ig-03",
+      "question": "Esir düşen Hz. Suheyb (r.a) 10-15 yıl Anadolu’da nerede kaldı?",
+      "options": [
+        "Edirne ve Trakya boyları",
+        "Sinop limanı çevresi",
+        "Malatya (Aslantepe) çevresi",
+        "Antalya yarımadası"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Malatya (Aslantepe) çevresi"
+    },
+    {
+      "num": 4,
+      "id": "sahabi-003-ig-04",
+      "question": "Hz. Suheyb (r.a) Mekke’de kimin ticaret ortağı oldu?",
+      "options": [
+        "Utbe b. Rebîa",
+        "Ümeyye b. Halef",
+        "Abdullah b. Cüd‘ân",
+        "Ebû Süfyân"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Abdullah b. Cüd‘ân"
+    },
+    {
+      "num": 5,
+      "id": "sahabi-003-ig-05",
+      "question": "Hz. Suheyb’e (r.a) bu ismin verilmesinin sebebi nedir?",
+      "options": [
+        "Yemen kumaşı satması",
+        "Kızıl çehreli ve saçlı olması",
+        "Gece yolculuğunu sevmesi",
+        "Çok hızlı ok atması"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Kızıl çehreli ve saçlı olması"
+    },
+    {
+      "num": 6,
+      "id": "sahabi-003-ig-06",
+      "question": "Hz. Suheyb (r.a) Dârülerkam kapısında kiminle iman etti?",
+      "options": [
+        "Hz. Ammâr b. Yâsir (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Selmân-ı Fârisî (r.a)",
+        "Hz. Habbâb b. Eret (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Ammâr b. Yâsir (r.a)"
+    },
+    {
+      "num": 7,
+      "id": "sahabi-003-ig-07",
+      "question": "Bürûc Sûresi’ndeki Ashâbü’l-Uhdûd kıssasını kim rivayet etti?",
+      "options": [
+        "Hz. Berâ b. Mâlik (r.a)",
+        "Hz. Cerîr b. Abdullah (r.a)",
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. İyâd b. Ganem (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Suheyb-i Rûmî (r.a)"
+    },
+    {
+      "num": 8,
+      "id": "sahabi-003-ig-08",
+      "question": "Hz. Suheyb (r.a) hicrette nöbetçileri nasıl atlattı?",
+      "options": [
+        "Müşriklere yüz deve verdi",
+        "Karnı ağrıyormuş gibi çıkıp girdi",
+        "Arka duvardan tünel kazdı",
+        "Deniz yoluyla gemiye bindi"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Karnı ağrıyormuş gibi çıkıp girdi"
+    },
+    {
+      "num": 9,
+      "id": "sahabi-003-ig-09",
+      "question": "Hz. Suheyb’in (r.a) malını hicrette vermesiyle ne nazil oldu?",
+      "options": [
+        "Bakara Sûresi 207. ayet",
+        "Tevbe Sûresi 100. ayet",
+        "Mücâdele Sûresi 22. ayet",
+        "Ahzâb Sûresi 23. ayet"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Bakara Sûresi 207. ayet"
+    },
+    {
+      "num": 10,
+      "id": "sahabi-003-ig-10",
+      "question": "Hz. Muhammed (s.a.v) Kuba’da Hz. Suheyb’e (r.a) ne buyurdu?",
+      "options": [
+        "Ebû Yahyâ’nın ticareti kâr etti!",
+        "Rumların komutanı hoş geldi!",
+        "Mekke’nin zengini kurtuldu!",
+        "Okçuların efendisi ulaştı!"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Ebû Yahyâ’nın ticareti kâr etti!"
+    },
+    {
+      "num": 11,
+      "id": "sahabi-003-ig-11",
+      "question": "Gözü ağrırken hurma yiyen Hz. Suheyb (r.a) ne cevap verdi?",
+      "options": [
+        "Hekimler hurma tavsiye etti",
+        "Ağrımayan göz tarafıyla yiyorum",
+        "Üç gündür yemek yemedim",
+        "Kuba hurması göze şifadır"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Ağrımayan göz tarafıyla yiyorum"
+    },
+    {
+      "num": 12,
+      "id": "sahabi-003-ig-12",
+      "question": "Medine kardeşliğinde Hz. Suheyb (r.a) kiminle kardeş kılındı?",
+      "options": [
+        "Hz. Muhammed b. Mesleme (r.a)",
+        "Hz. Sa‘d b. Rebî‘ (r.a)",
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Hâris b. Sımme (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Hâris b. Sımme (r.a)"
+    },
+    {
+      "num": 13,
+      "id": "sahabi-003-ig-13",
+      "question": "Hz. Muhammed (s.a.v) Medine’de hediye iki evi kimlere verdi?",
+      "options": [
+        "Hz. Bilâl ve Hz. Selmân (r.a)",
+        "Hz. Erkam ve Hz. Suheyb (r.a)",
+        "Hz. Osman ve Hz. Talha (r.a)",
+        "Hz. Ebû Bekir ve Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Hz. Erkam ve Hz. Suheyb (r.a)"
+    },
+    {
+      "num": 14,
+      "id": "sahabi-003-ig-14",
+      "question": "Hz. Suheyb (r.a) kimin kız kardeşi Rayta ile evlendi?",
+      "options": [
+        "Hz. Âişe (r.a)",
+        "Hz. Hafsa (r.a)",
+        "Hz. Zeyneb bint Cahş (r.a)",
+        "Hz. Ümmü Seleme (r.a)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Hz. Ümmü Seleme (r.a)"
+    },
+    {
+      "num": 15,
+      "id": "sahabi-003-ig-15",
+      "question": "“Öncüler dörttür” hadisinde Hz. Suheyb (r.a) kimin öncüsüdür?",
+      "options": [
+        "Yemenlilerin öncüsü",
+        "Farsların öncüsü",
+        "Habeşlilerin öncüsü",
+        "Rumların öncüsü"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Rumların öncüsü"
+    },
+    {
+      "num": 16,
+      "id": "sahabi-003-ig-16",
+      "question": "Hz. Ömer (r.a) yaralanınca 3 gün imamlık görevini kime verdi?",
+      "options": [
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Ebû Mûsâ el-Eş‘arî (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Suheyb-i Rûmî (r.a)"
+    },
+    {
+      "num": 17,
+      "id": "sahabi-003-ig-17",
+      "question": "Hz. Ömer’in (r.a) cenaze namazını kim kıldırmıştır?",
+      "options": [
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Ebû Ubeyde (r.a)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Hz. Suheyb-i Rûmî (r.a)"
+    },
+    {
+      "num": 18,
+      "id": "sahabi-003-ig-18",
+      "question": "Hz. Suheyb-i Rûmî (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "2.286 hadis",
+        "1.200 hadis",
+        "500 hadis",
+        "30 (tekrarsız 23) hadis"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "30 (tekrarsız 23) hadis"
+    },
+    {
+      "num": 19,
+      "id": "sahabi-003-ig-19",
+      "question": "Hz. Suheyb’in (r.a) naklettiği hadiste müminin iki hâli nedir?",
+      "options": [
+        "Seferde ganimet, evde kitap",
+        "Sevinince şükür, darlıkta sabır",
+        "Sözde hikmet, sükûtta tefekkür",
+        "Zenginlikte borç, fakirlikte uzlet"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Sevinince şükür, darlıkta sabır"
+    },
+    {
+      "num": 20,
+      "id": "sahabi-003-ig-20",
+      "question": "Hz. Suheyb-i Rûmî’nin (r.a) cenaze namazını kim kıldırdı?",
+      "options": [
+        "Hz. Sa‘d b. Ebî Vakkas (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Ebû Ubeyde (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Hz. Sa‘d b. Ebî Vakkas (r.a)"
+    }
+  ]
+}
