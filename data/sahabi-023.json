@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-023",
+  "episodeNumber": 23,
+  "plateCode": "25",
+  "city": "Erzurum",
+  "sahabiName": "Hz. Habîb b. Mesleme (r.a)",
+  "title": "Erzurum’un Fatihi",
+  "videoUrl": "https://www.youtube.com/watch?v=ZYxJyA4zVHM",
+  "questions": [
+    {
+      "question": "Hz. Habîb b. Mesleme (r.a) Erzurum tarihinde nasıl anılır?",
+      "options": [
+        "Erzurum’un fatihi",
+        "Erzurum’un ilk kadısı",
+        "Erzurum’un ilk valisi",
+        "Erzurum’da metfun sahabî"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bölge halkı Hz. Habîb b. Mesleme’ye (r.a) ne lakap vermiştir?",
+      "options": [
+        "Seyfullah",
+        "Habîb-i Rûm (Rumların sevgilisi)",
+        "Emîrü’l-Cünd",
+        "Fâtih-i Şam"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Habîb b. Mesleme (r.a) Kureyş’in hangi koluna mensuptur?",
+      "options": [
+        "Benî Hâşim koluna",
+        "Benî Mahzûm koluna",
+        "Benî Fihr koluna",
+        "Benî Teym koluna"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Habîb b. Mesleme (r.a) hangi yılda ve nerede doğmuştur?",
+      "options": [
+        "585’te Medine’de",
+        "595’te Taif’te",
+        "600’de Şam’da",
+        "610’da Mekke’de"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Habîb b. Mesleme (r.a) ne zaman Müslüman olmuştur?",
+      "options": [
+        "Hicri 8’de Mekke Fethi sonrası",
+        "Nübüvvetin 1. yılında",
+        "Bedir Savaşı öncesi",
+        "Hicri 10’da Veda Haccı’nda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Habîb (r.a) Hz. Muhammed (s.a.v) ile hangi gazveye katıldı?",
+      "options": [
+        "Bedir Gazvesi’ne",
+        "Tebük Gazvesi’ne",
+        "Uhud Gazvesi’ne",
+        "Hendek Gazvesi’ne"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Habîb b. Mesleme (r.a) doğrudan kaç hadis rivayet etmiştir?",
+      "options": [
+        "18 hadis",
+        "70 hadis",
+        "1 hadis",
+        "179 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Habîb (r.a) 23 yaşından 52 yaşına kadar nasıl yaşamıştır?",
+      "options": [
+        "Medine’de ticaret yaparak",
+        "Mekke’de kadılık yaparak",
+        "Şam’da tarımla uğraşarak",
+        "29 yıl at sırtında cihat ederek"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ömer (r.a) Kâbe avlusunda onu görünce ne söylemiştir?",
+      "options": [
+        "Kahramanlık ve yakışıklılık övgüsü",
+        "Hemen Medine’ye dön",
+        "Bir yıl ticaret yap",
+        "Kûfe’ye kadı ol"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) ganimet teklif edince Hz. Habîb (r.a) ne dedi?",
+      "options": [
+        "Yalnızca bir at yeter",
+        "Ben ganimet için savaşmadım",
+        "Yarısını alabilirim",
+        "Ailem için biraz alayım"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ömer (r.a) Hz. Habîb b. Mesleme’yi (r.a) nereye vali atadı?",
+      "options": [
+        "Mısır’a",
+        "Yemen’e",
+        "El-Cezîre’ye",
+        "Kûfe’ye"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Habîb (r.a) Hicri 24’te fethettiği Erzurum’un eski adı ne?",
+      "options": [
+        "Ruhâ",
+        "Âmid",
+        "Dımaşk",
+        "Kâlîkalâ"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Habîb (r.a) Rumlarla savaşta askerlerine hangi 3 sözü dedi?",
+      "options": [
+        "Sabır, sebat, şehadet",
+        "Ganimet, zafer, dönüş",
+        "Kılıç, kalkan, at",
+        "Hicret, ticaret, ilim"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Seferde atından inip yayan yürümesinin sebebi neydi?",
+      "options": [
+        "Atı yorulduğu için",
+        "Ayakları Allah yolunda tozlansın",
+        "Yol çok dar olduğu için",
+        "Askerlere ceza vermek için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) 300 dirhemi iade edince ne yapmıştır?",
+      "options": [
+        "Kendisi için sakladı",
+        "Hz. Ebû Zer’e (r.a) kırıldı",
+        "Sadaka olarak dağıttı",
+        "Beytülmal’e teslim etti"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Humus’ta görkemli bir saraya girince Hz. Habîb (r.a) ne dedi?",
+      "options": [
+        "Burayı karargâh yapalım",
+        "Halifeye hediye edelim",
+        "Burada bir ay dinlenelim",
+        "Bir saat kalsam helak olurum"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Şam’a her dönüşünde ilk ziyaret edip nasihat aldığı sahabî kim?",
+      "options": [
+        "Hz. Ebü’d-Derdâ (r.a)",
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Ebû Ubeyde (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ (r.a) vefat döşeğinde ona hangi nasihati verdi?",
+      "options": [
+        "Her zaman vali kal",
+        "Mazlumun bedduasından sakın",
+        "Şam’dan hiç ayrılma",
+        "Ticaretle meşgul ol"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Habîb b. Mesleme (r.a) duaları yönüyle nasıl bilinir?",
+      "options": [
+        "Yalnızca gece dua ederdi",
+        "Sadece Kâbe’de dua ederdi",
+        "Duası kabul olunan (müstecâb)",
+        "Arapça şiirle dua ederdi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Habîb b. Mesleme (r.a) Hicri 41’de nerede vefat etmiştir?",
+      "options": [
+        "Erzurum’da",
+        "Medine’de",
+        "Mekke’de",
+        "Ermenistan topraklarında, 52 yaş"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

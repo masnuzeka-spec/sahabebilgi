@@ -275,8 +275,8 @@
       "title": "Kabul Olunmuş Dua",
       "videoUrl": "https://www.youtube.com/watch?v=nLYK8DEpZfs",
       "duration": "00:53:12",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-021.json"
     },
     {
@@ -288,8 +288,8 @@
       "title": "Risalet Davasının Annesi",
       "videoUrl": "https://www.youtube.com/watch?v=Wb6wGC3Tbv8",
       "duration": "00:52:46",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-022.json"
     },
     {
@@ -301,8 +301,8 @@
       "title": "Erzurum’un Fatihi",
       "videoUrl": "https://www.youtube.com/watch?v=ZYxJyA4zVHM",
       "duration": "01:05:31",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-023.json"
     },
     {
@@ -314,8 +314,8 @@
       "title": "Teslimiyet Kahramanı",
       "videoUrl": "https://www.youtube.com/watch?v=XTFdnyituFw",
       "duration": "01:22:07",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-024.json"
     },
     {
@@ -327,8 +327,8 @@
       "title": "Sahabîce Sevda",
       "videoUrl": "https://www.youtube.com/watch?v=V1Q3SBVYM34",
       "duration": "01:16:36",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-025.json"
     },
     {
@@ -340,8 +340,8 @@
       "title": "Tevhid Kalesi",
       "videoUrl": "https://www.youtube.com/watch?v=vxWAl-nNAnw",
       "duration": "01:06:21",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-026.json"
     },
     {
@@ -353,8 +353,8 @@
       "title": "Kur’ân Muallimi",
       "videoUrl": "https://www.youtube.com/watch?v=QhlFVasjxW8",
       "duration": "01:08:37",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-027.json"
     },
     {
@@ -366,8 +366,8 @@
       "title": "Babasının Kızı",
       "videoUrl": "https://www.youtube.com/watch?v=8_ngNKqF2c4",
       "duration": "01:03:09",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-028.json"
     },
     {
@@ -379,8 +379,8 @@
       "title": "Zor İşlerin Adamı",
       "videoUrl": "https://www.youtube.com/watch?v=XdY01oxkVrY",
       "duration": "01:05:45",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-029.json"
     },
     {
@@ -392,8 +392,8 @@
       "title": "Dedesine Benzeyen Torun",
       "videoUrl": "https://www.youtube.com/watch?v=gqg2CsL7Vr4",
       "duration": "01:14:18",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-030.json"
     },
     {
