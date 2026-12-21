@@ -405,8 +405,8 @@
       "title": "İslam’ın Süvarisi",
       "videoUrl": "https://www.youtube.com/watch?v=seG8S1DdYTg",
       "duration": "01:15:32",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-031.json"
     },
     {
@@ -418,8 +418,8 @@
       "title": "Ömerce Bir Yiğitlik",
       "videoUrl": "https://www.youtube.com/watch?v=r3jhK8K7W5c",
       "duration": "01:17:54",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-032.json"
     },
     {
@@ -431,8 +431,8 @@
       "title": "Şehitlerin Hanımı",
       "videoUrl": "https://www.youtube.com/watch?v=sLtxf4x1CBI",
       "duration": "01:23:00",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-033.json"
     },
     {
@@ -444,8 +444,8 @@
       "title": "Resûlullah’ın Sırdaşı",
       "videoUrl": "https://www.youtube.com/watch?v=m5EWI9Sv31s",
       "duration": "01:23:37",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-034.json"
     },
     {
@@ -457,8 +457,8 @@
       "title": "İslam’ın Kalesi",
       "videoUrl": "https://www.youtube.com/watch?v=5M_GuFh7QRY",
       "duration": "01:16:00",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-035.json"
     },
     {
@@ -470,8 +470,8 @@
       "title": "Peygamber’in Nazlı Gülü",
       "videoUrl": "https://www.youtube.com/watch?v=7a8APUyUWjw",
       "duration": "01:31:41",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-036.json"
     },
     {
@@ -483,8 +483,8 @@
       "title": "Medine’nin Yiğidi",
       "videoUrl": "https://www.youtube.com/watch?v=fHEu_V_XqHU",
       "duration": "01:23:40",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-037.json"
     },
     {
@@ -496,8 +496,8 @@
       "title": "Peygamber’in Şairi",
       "videoUrl": "https://www.youtube.com/watch?v=mTVBD5cxw5Q",
       "duration": "01:19:37",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-038.json"
     },
     {
@@ -509,8 +509,8 @@
       "title": "Bin Kişiye Bedel Asker",
       "videoUrl": "https://www.youtube.com/watch?v=0m_Z8eWmEV4",
       "duration": "01:16:30",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-039.json"
     },
     {
@@ -522,8 +522,8 @@
       "title": "Arşı Titreten Adam",
       "videoUrl": "https://www.youtube.com/watch?v=BCLyMumzs5M",
       "duration": "01:13:46",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-040.json"
     },
     {
