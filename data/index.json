@@ -665,8 +665,8 @@
       "title": "Allah’ın Kılıcı",
       "videoUrl": "https://www.youtube.com/watch?v=iBy31K3GXGI",
       "duration": "01:15:00",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-051.json"
     },
     {
@@ -691,8 +691,8 @@
       "title": "Bir Ahlak Kahramanı",
       "videoUrl": "https://www.youtube.com/watch?v=Z_TNesX0EQY",
       "duration": "01:10:59",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-053.json"
     },
     {
@@ -704,8 +704,8 @@
       "title": "Aslanların Aslanı",
       "videoUrl": "https://www.youtube.com/watch?v=xtq9JZx3AVA",
       "duration": "01:04:37",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-054.json"
     },
     {
@@ -717,8 +717,8 @@
       "title": "Cennetin Çiçeği",
       "videoUrl": "https://www.youtube.com/watch?v=nLWzEOhHCqQ",
       "duration": "01:14:52",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-055.json"
     },
     {
@@ -730,8 +730,8 @@
       "title": "Küçük Hizmetkâr",
       "videoUrl": "https://www.youtube.com/watch?v=Ek83xKac4ws",
       "duration": "01:15:40",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-056.json"
     },
     {
@@ -743,8 +743,8 @@
       "title": "Önden Gidenler",
       "videoUrl": "https://www.youtube.com/watch?v=lmRfZrpFuUg",
       "duration": "01:04:24",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-057.json"
     },
     {
@@ -756,8 +756,8 @@
       "title": "Cennetin Arkadaşı",
       "videoUrl": "https://www.youtube.com/watch?v=VmLdr7W07PA",
       "duration": "01:23:46",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-058.json"
     },
     {
@@ -769,8 +769,8 @@
       "title": "Sahabîce Mizah",
       "videoUrl": "https://www.youtube.com/watch?v=A_UChDvJKkk",
       "duration": "01:12:16",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-059.json"
     },
     {
@@ -782,8 +782,8 @@
       "title": "Büyük Komutan",
       "videoUrl": "https://www.youtube.com/watch?v=bd_rjJQQc1w",
       "duration": "01:05:33",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-060.json"
     },
     {
