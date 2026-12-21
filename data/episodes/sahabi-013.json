@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-013",
+  "episodeNumber": 13,
+  "plateCode": "67",
+  "city": "Zonguldak",
+  "sahabiName": "Hz. Câbir b. Abdullah (r.a)",
+  "title": "Helal Kazanç Örneği",
+  "videoUrl": "https://www.youtube.com/watch?v=412s5Jo7MNc",
+  "questions": [
+    {
+      "question": "Zonguldak’ın Hz. Câbir b. Abdullah (r.a) ile bağı nedir?",
+      "options": [
+        "Alın teri ve helal kazanç örneği",
+        "Şehirde kabrinin bulunması",
+        "Karadeniz seferine katılması",
+        "Adına cami yaptırılması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Câbir b. Abdullah (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "281 hadis",
+        "1.540 hadis",
+        "500 hadis",
+        "155 hadis"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Câbir (r.a) çok hadis rivayet edenlerde kaçıncı sıradadır?",
+      "options": [
+        "1. sıradadır",
+        "3. sıradadır",
+        "8. sıradadır",
+        "12. sıradadır"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Câbir’in (r.a) aktardığı olayda kimin nasırlı eli öpüldü?",
+      "options": [
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Ebû Zer (r.a)",
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Câbir (r.a) Medine’de hangi mahallede ikamet ediyordu?",
+      "options": [
+        "Selemeoğulları Mahallesi",
+        "Neccâroğulları Mahallesi",
+        "Kuba Mahallesi",
+        "Avf Mahallesi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mescide yakın ev istemesine Hz. Muhammed (s.a.v) ne dedi?",
+      "options": [
+        "Hemen mescit yanına taşın",
+        "Her adımda sevap vardır",
+        "Komşularınla istişare et",
+        "Yalnız cuma günleri gel"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Câbir b. Abdullah (r.a) kaç kız kardeşin tek ağabeyiydi?",
+      "options": [
+        "2 kız kardeş",
+        "4 kız kardeş",
+        "9 (veya 7) kız kardeş",
+        "12 kız kardeş"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Câbir b. Abdullah (r.a) kaç yaşında ve kiminle iman etti?",
+      "options": [
+        "25 yaşında, Hz. Ömer (r.a) ile",
+        "10 yaşında, Hz. Ali (r.a) ile",
+        "30 yaşında, Hz. Ebû Bekir ile",
+        "15 yaşında, Hz. Mus‘ab (r.a) ile"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Câbir (r.a) Bedir ve Uhud’a neden katılamamıştır?",
+      "options": [
+        "Sırasını babasına bıraktığı için",
+        "Hasta olduğu için",
+        "Şam’da ticarette olduğu için",
+        "Habeşistan’da olduğu için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Câbir’in (r.a) babası hangi savaşta şehit olmuştur?",
+      "options": [
+        "Bedir Savaşı’nda",
+        "Uhud Savaşı’nda",
+        "Hendek Savaşı’nda",
+        "Mute Savaşı’nda"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Uhud’da babası kiminle aynı kabre defnedilmiştir?",
+      "options": [
+        "Hz. Hamza (r.a) ile",
+        "Hz. Mus‘ab b. Umeyr (r.a) ile",
+        "Hz. Amr b. Cemûh (r.a) ile",
+        "Hz. Enes b. Nadr (r.a) ile"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Babasının şehadeti üzerine hangi ayet nazil olmuştur?",
+      "options": [
+        "Bakara Sûresi 207. ayet",
+        "Tevbe Sûresi 40. ayet",
+        "Enfâl Sûresi 17. ayet",
+        "Âl-i İmrân Sûresi 169. ayet"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Babasının borçlarını ödemek için nasıl bir bereket yaşandı?",
+      "options": [
+        "Hurma mahsulü tüm borcu ödedi",
+        "Kervan hediye edildi",
+        "Altın kesesi bulundu",
+        "Alacaklılar borcu sildi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Câbir (r.a) Hz. Muhammed (s.a.v) ile kaç gazveye katıldı?",
+      "options": [
+        "5 gazveye",
+        "19 gazveye",
+        "10 gazveye",
+        "27 gazveye"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hendek’te bir oğlak yemeğiyle ne kadar kişi doymuştur?",
+      "options": [
+        "Yalnızca 10 sahabî",
+        "Yalnızca 40 kişi",
+        "Tüm hendek ordusu",
+        "Sadece 3 aile"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Câbir (r.a) neden dul bir hanımla evlenmeyi seçmiştir?",
+      "options": [
+        "Ticarette ortak olsun diye",
+        "Babasının vasiyeti olduğu için",
+        "Akrabası olduğu için",
+        "Kız kardeşlerine analık etsin"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Deve Gecesi’nde Hz. Muhammed (s.a.v) ona kaç kez istiğfar etti?",
+      "options": [
+        "25 kez",
+        "3 kez",
+        "7 kez",
+        "10 kez"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Şam seferinde Hz. Câbir (r.a) atından inip neden yürüdü?",
+      "options": [
+        "Atı yaralandığı için",
+        "Ayakları Allah yolunda tozlansın",
+        "Komutan emrettiği için",
+        "Yol çok dik olduğu için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Tek bir hadisi doğrulamak için bir ay yolculukla nereye gitti?",
+      "options": [
+        "Mısır’a, Hz. Ukbe’ye (r.a)",
+        "Yemen’e, Hz. Muâz’a (r.a)",
+        "Şam’a, Abdullah b. Üneys’e",
+        "Kûfe’ye, Hz. Ali’ye (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Câbir b. Abdullah (r.a) kaç yaşında Medine’de vefat etti?",
+      "options": [
+        "58 yaşlarında",
+        "63 yaşlarında",
+        "75 yaşlarında",
+        "Hicri 78’de, 90 yaşlarında"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

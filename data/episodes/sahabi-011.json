@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-011",
+  "episodeNumber": 11,
+  "plateCode": "26",
+  "city": "Eskişehir",
+  "sahabiName": "Hz. Abdullah b. Cahş (r.a)",
+  "title": "Şehadet Aşığı",
+  "videoUrl": "https://www.youtube.com/watch?v=bIJv4Sy-Gk0",
+  "questions": [
+    {
+      "question": "Hz. Abdullah b. Cahş (r.a) hangi yılda dünyaya gelmiştir?",
+      "options": [
+        "585 yılında",
+        "571 yılında",
+        "607 yılında",
+        "595 yılında"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Cahş’ın (r.a) annesi Ümeyme kimdir?",
+      "options": [
+        "Hz. Ebû Bekir’in (r.a) kız kardeşi",
+        "Hz. Muhammed’in (s.a.v) halası",
+        "Hz. Ömer’in (r.a) teyzesi",
+        "Hz. Osman’ın (r.a) halası"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Cahş (r.a) kaç yaşında İslam’a girmiştir?",
+      "options": [
+        "15 yaşında",
+        "35 yaşında",
+        "25 yaşında",
+        "40 yaşında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah b. Cahş’ın (r.a) müminlerin annesi kardeşi kim?",
+      "options": [
+        "Hz. Hafsa (r.a)",
+        "Hz. Âişe (r.a)",
+        "Hz. Ümmü Seleme (r.a)",
+        "Hz. Zeyneb bint Cahş (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kız kardeşi Hz. Hamne (r.a) ilk hangi sahabî ile evlendi?",
+      "options": [
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Ebû Ubeyde (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kız kardeşi Hz. Ümmü Habîbe (r.a) kiminle evlenmiştir?",
+      "options": [
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Mekke’deki evine Ebû Cehil el koyunca hangi müjdeyi aldı?",
+      "options": [
+        "Mekke valiliği müjdesi",
+        "Yüz deve verileceği müjdesi",
+        "Cennette daha güzel ev müjdesi",
+        "Evini geri alacağı müjdesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Medine kardeşliğinde Hz. Abdullah (r.a) kiminle kardeş oldu?",
+      "options": [
+        "Hz. Sa‘d b. Rebî‘ (r.a)",
+        "Hz. Ebû Eyyûb (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Âsım b. Sâbit (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "İslam tarihinde ilk sancağı taşıma şerefi kime verilmiştir?",
+      "options": [
+        "Hz. Abdullah b. Cahş (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Üsâme b. Zeyd (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onu hangi vasfıyla komutan seçti?",
+      "options": [
+        "En zengin tüccar olmasıyla",
+        "Açlığa ve susuzluğa dayanıklı",
+        "En yaşlı sahabî olmasıyla",
+        "Şam yollarını iyi bilmesiyle"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Cahş (r.a) kapalı mektubu kaç gün sonra açtı?",
+      "options": [
+        "7 gün sonra",
+        "5 gün sonra",
+        "2 gün yürüdükten sonra",
+        "10 gün sonra"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Kapalı mektupta hangi vadiye gidip gözetleme emri vardı?",
+      "options": [
+        "Bedir Vadisi",
+        "Huneyn Vadisi",
+        "Akîk Vadisi",
+        "Nahle Vadisi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Ganimetin beşte birini ayırma önerisini ilk kim yaptı?",
+      "options": [
+        "Hz. Abdullah b. Cahş (r.a)",
+        "Hz. Ebû Ubeyde (r.a)",
+        "Hz. Talha b. Ubeydullah (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Tarihte ilk kez “Emîrü’l-Mü’minîn” unvanı kime söylendi?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Abdullah b. Cahş (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Nahle Seriyyesi üzerine hangi ayet nazil olmuştur?",
+      "options": [
+        "Tevbe Sûresi 40. ayet",
+        "Enfâl Sûresi 1. ayet",
+        "Bakara Sûresi 217. ayet",
+        "Fetih Sûresi 29. ayet"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir’de kılıcı kırılınca eline verilen hurma dalı ne oldu?",
+      "options": [
+        "Mızrağa dönüştü",
+        "Kalkana dönüştü",
+        "Yaya dönüştü",
+        "Kılıca dönüştü"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Uhud öncesi kiminle karşılıklı duaya âmin demişlerdir?",
+      "options": [
+        "Hz. Sa‘d b. Ebî Vakkas (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Selmân-ı Fârisî (r.a)",
+        "Hz. Suheyb-i Rûmî (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Cahş (r.a) Uhud öncesi ne için dua etti?",
+      "options": [
+        "Mekke’ye vali olmak",
+        "Uzuvları kesilerek şehit olmak",
+        "Yüz yaşına kadar yaşamak",
+        "Büyük ganimetle dönmek"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Uhud’da Hz. Abdullah b. Cahş (r.a) kiminle aynı kabre kondu?",
+      "options": [
+        "Hz. Mus‘ab b. Umeyr (r.a) ile",
+        "Hz. Sa‘d b. Muâz (r.a) ile",
+        "Dayısı Hz. Hamza (r.a) ile",
+        "Hz. Es‘ad b. Zürâre (r.a) ile"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Eskişehir ile Hz. Abdullah b. Cahş (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Eskişehir’de kabri bulunması",
+        "Orada ticaret kervanı kurması",
+        "Bizans kuşatmasına katılması",
+        "Eski şehirde eskimeyen kulluk"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

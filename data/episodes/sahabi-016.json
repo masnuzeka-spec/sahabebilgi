@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-016",
+  "episodeNumber": 16,
+  "plateCode": "48",
+  "city": "Muğla",
+  "sahabiName": "Hz. Ebû Talha b. Sehl (r.a)",
+  "title": "İnfak Kahramanı",
+  "videoUrl": "https://www.youtube.com/watch?v=Cd_DyNzkxuE",
+  "questions": [
+    {
+      "question": "Muğla ile Hz. Ebû Talha (r.a) arasındaki tarihî bağ nedir?",
+      "options": [
+        "Hicri 34 seferinde adaya defni",
+        "Muğla’da mescit yaptırması",
+        "Muğla valiliği yapması",
+        "Kervanlarının oradan geçmesi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Talha’nın (r.a) doğumundaki asıl adı nedir?",
+      "options": [
+        "Âmir b. Abdullah",
+        "Zeyd b. Sehl",
+        "Hâlid b. Zeyd",
+        "Ümeyr b. Sinân"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "“Talha” isminin anlamı ve cömertlik bağı nedir?",
+      "options": [
+        "Hurma dalı",
+        "Zeytin bahçesi",
+        "Akasya ağacı (her şeyini veren)",
+        "Büyük kervan"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Talha (r.a) hangi yılda ve hangi kabilede doğdu?",
+      "options": [
+        "607, Evs kabilesi",
+        "571, Kureyş kabilesi",
+        "595, Sakîf kabilesi",
+        "585, Neccâroğulları"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) ona neden “Dayıcığım” diye hitap ederdi?",
+      "options": [
+        "Neccâroğulları akrabalık bağı",
+        "Aynı mahallede oturması",
+        "Yaşça çok büyük olması",
+        "Annesinin süt kardeşi olması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ümmü Süleym (r.a) evlilik için hangi mehri istemiştir?",
+      "options": [
+        "Yüz dinar altın",
+        "Müslüman olması (İslam’ı)",
+        "Bir hurma bahçesi",
+        "İki beyaz deve"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Talha (r.a) kimin önünde Müslüman olmuştur?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Ali (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Medine kardeşliğinde Hz. Ebû Talha (r.a) kiminle kardeş oldu?",
+      "options": [
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Ammâr b. Yâsir (r.a)",
+        "Hz. Erkam b. Ebi’l-Erkam (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ebû Talha (r.a) Uhud’da nasıl savunma yapmıştır?",
+      "options": [
+        "Ok atarak göğsünü siper etti",
+        "Atıyla çember oluşturdu",
+        "Tepede nöbet tuttu",
+        "Su taşıyarak destek verdi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Âl-i İmrân 92. ayet inince Hz. Ebû Talha (r.a) neyi infak etti?",
+      "options": [
+        "Tüm ticaret kervanını",
+        "Beyruhâ bahçesi ve kuyusunu",
+        "Medine’deki evini",
+        "Binek atlarını"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Namazda kuşa dalınca Hz. Ebû Talha (r.a) ne yapmıştır?",
+      "options": [
+        "Kuşu serbest bıraktı",
+        "Bahçeye duvar ördürdü",
+        "O hurma bahçesini de infak etti",
+        "Namazını evde kılmaya başladı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Misafiri doyurup ışığı söndürünce hangi ayet nazil olmuştur?",
+      "options": [
+        "Bakara Sûresi 217. ayet",
+        "Nahl Sûresi 106. ayet",
+        "Tevbe Sûresi 41. ayet",
+        "Haşr Sûresi 9. ayet"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Küçük oğlu Ebû Umeyr’in ölen kuşunun adı neydi?",
+      "options": [
+        "Nugayr",
+        "Hüdhüd",
+        "Sebel",
+        "Kusvâ"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Oğlunun vefatına sabır sonrası doğan oğluna ne ad verildi?",
+      "options": [
+        "Talha",
+        "Abdullah",
+        "Enes",
+        "Sehl"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Oğlu Abdullah’ın ilim ehli kaç erkek çocuğu olmuştur?",
+      "options": [
+        "3 erkek çocuk",
+        "5 erkek çocuk",
+        "10 erkek çocuk",
+        "2 erkek çocuk"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Veda Haccı’nda Hz. Muhammed (s.a.v) ona ne emanet etmiştir?",
+      "options": [
+        "Kılıcını",
+        "Sancağını",
+        "Devesini",
+        "Sol tarafının saç tellerini"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed’in (s.a.v) mübarek kabrini kim kazmıştır?",
+      "options": [
+        "Hz. Ebû Talha (r.a)",
+        "Hz. Ebû Ubeyde (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkas (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) 6 kişilik şûra seçiminde ona hangi görevi verdi?",
+      "options": [
+        "Şûra başkanı olmak",
+        "3 günde seçimi denetleme",
+        "Halifeyi doğrudan seçmek",
+        "Mescidi korumak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "70 yaşında sefere çıkarken hangi ayeti delil göstermiştir?",
+      "options": [
+        "Haşr Sûresi 9. ayet",
+        "Âl-i İmrân 92. ayet",
+        "Tevbe Sûresi 41. ayet",
+        "Enfâl Sûresi 60. ayet"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Talha (r.a) tekrarsız kaç hadis rivayet etmiştir?",
+      "options": [
+        "100 hadis",
+        "281 hadis",
+        "62 hadis",
+        "25 (tekrarlarla 92) hadis"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

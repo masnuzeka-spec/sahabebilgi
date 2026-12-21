@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-012",
+  "episodeNumber": 12,
+  "plateCode": "03",
+  "city": "Afyonkarahisar",
+  "sahabiName": "Hz. Ebû Zer el-Gıfârî (r.a)",
+  "title": "İslam’ın Mesihi",
+  "videoUrl": "https://www.youtube.com/watch?v=HOSEzXObrbw",
+  "questions": [
+    {
+      "question": "Hz. Ebû Zer (r.a) hangi peygamberin zühdüyle anılmıştır?",
+      "options": [
+        "Hz. Îsâ b. Meryem (a.s)",
+        "Hz. Mûsâ (a.s)",
+        "Hz. Dâvûd (a.s)",
+        "Hz. Süleyman (a.s)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) Afyon’un fethine kaç yaşında katıldı?",
+      "options": [
+        "45 yaşında",
+        "74 yaşında",
+        "58 yaşında",
+        "30 yaşında"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) hangi kabileye mensup bir sahabîdir?",
+      "options": [
+        "Sakîf kabilesi",
+        "Devs kabilesi",
+        "Gıfâr kabilesi",
+        "Becîle kabilesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) hangi puta taş atarak şirki terk etti?",
+      "options": [
+        "Lât putuna",
+        "Uzzâ putuna",
+        "Hübel putuna",
+        "Menât putuna"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) Mekke’ye araştırma için kimi gönderdi?",
+      "options": [
+        "Şair kardeşi Üneys’i",
+        "Amcası Ebû Tâlib’i",
+        "Kabile reisini",
+        "Oğlu Zer’i"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mekke’de bir ay Kâbe’de beklerken Hz. Ebû Zer (r.a) ne içti?",
+      "options": [
+        "Hurma şırası",
+        "Yalnızca Zemzem suyu",
+        "Süt ve bal",
+        "Yağmur suyu"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Zer’i (r.a) Dârülerkam’a kim götürmüştür?",
+      "options": [
+        "Hz. Osman (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Zübeyr (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) Dârülerkam’da ilk hangi selamı verdi?",
+      "options": [
+        "Merhaba ey Kureyş",
+        "Hayırlı sabahlar",
+        "Allah’ın bereketi olsun",
+        "Esselâmü aleyküm"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kâbe’de dövülen Hz. Ebû Zer’i (r.a) müşriklerden kim kurtardı?",
+      "options": [
+        "Hz. Abbâs (r.a)",
+        "Hz. Hamza (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Erkam (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) kavminde kaç yıl kaldıktan sonra hicret etti?",
+      "options": [
+        "3 yıl sonra",
+        "15 yıl sonra",
+        "1 yıl sonra",
+        "7 yıl sonra"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) hangi iki kabileyle Medine’ye gelmiştir?",
+      "options": [
+        "Evs ve Hazrec",
+        "Sakîf ve Hevâzin",
+        "Gıfâr ve Eslem kabileleri",
+        "Becîle ve Eş‘ar"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) Hz. Bilâl’den (r.a) nasıl özür diledi?",
+      "options": [
+        "Yüz dirhem vererek",
+        "Mektup göndererek",
+        "Şiir okuyarak",
+        "Başını eşiğe koyarak"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Gâbe Seriyyesi’nde Hz. Ebû Zer’in (r.a) kimi şehit oldu?",
+      "options": [
+        "Oğlu Zer",
+        "Kardeşi Üneys",
+        "Babası",
+        "Amcası"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) 65 yaşında Tebük’e nasıl yetişmiştir?",
+      "options": [
+        "Kervanla gelerek",
+        "Devesini bırakıp yayan yürüyerek",
+        "Deniz yoluyla",
+        "At değiştirerek"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Tebük’te Hz. Ebû Zer (r.a) için ne dedi?",
+      "options": [
+        "Ordunun en hızlı süvarisidir",
+        "Mekke’nin en zenginidir",
+        "Tek yaşar, tek ölür, tek dirilir",
+        "Şam’ın ilk valisi olacak"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) 79 yaşında hangi adanın fethine katıldı?",
+      "options": [
+        "Girit Adası",
+        "Rodos Adası",
+        "Sicilya Adası",
+        "Kıbrıs Adası"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) son iki yılını hangi bölgede geçirmiştir?",
+      "options": [
+        "Rebeze’de",
+        "Taif’te",
+        "Kûfe’de",
+        "Basra’da"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Rebeze’de Hz. Ebû Zer’in (r.a) cenazesini kim defnetmiştir?",
+      "options": [
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Abdullah b. Mes‘ûd (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) kefeni için nasıl bir şart koşmuştur?",
+      "options": [
+        "Yemen kumaşından olsun",
+        "Mekke’den getirilsin",
+        "Devlet görevi almayandan olsun",
+        "Beyaz ipekten olsun"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Zer el-Gıfârî (r.a) toplam kaç hadis rivayet etti?",
+      "options": [
+        "58 hadis",
+        "100 hadis",
+        "500 hadis",
+        "281 hadis"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

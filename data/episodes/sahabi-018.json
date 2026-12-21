@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-018",
+  "episodeNumber": 18,
+  "plateCode": "74",
+  "city": "Bartın",
+  "sahabiName": "Hz. Ebü’d-Derdâ (r.a)",
+  "title": "Ümmetin Hakimi",
+  "videoUrl": "https://www.youtube.com/watch?v=7QekzGjR2uI",
+  "questions": [
+    {
+      "question": "Hz. Ebü’d-Derdâ’nın (r.a) Bartın’daki mekanı ile kabri nedir?",
+      "options": [
+        "Bartın’da makamı, kabri Şam’da",
+        "Gerçek kabri Bartın’dadır",
+        "Kabri Medine Bakî‘dedir",
+        "Kabri Mekke’dedir"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ’nın (r.a) asıl adı ve künye kaynağı nedir?",
+      "options": [
+        "Zeyd; babası Derdâ’dan gelir",
+        "Uveymir; kızı Derdâ’dan gelir",
+        "Sa‘d; oğlu Derdâ’dan gelir",
+        "Amr; annesi Derdâ’dan gelir"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ (r.a) İslam’dan önce hangi işle uğraşıyordu?",
+      "options": [
+        "Demircilik yapıyordu",
+        "Hurma bahçesi işletiyordu",
+        "Meşhur bir koku (ıtır) tüccarıydı",
+        "Çiftçilik ve hayvancılık yapardı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ’nın (r.a) imanına hangi şair dostu vesile oldu?",
+      "options": [
+        "Hz. Hassân b. Sâbit (r.a)",
+        "Hz. Ka‘b b. Mâlik (r.a)",
+        "Hz. Lebîd b. Rebîa (r.a)",
+        "Hz. Abdullah b. Revâha (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah b. Revâha (r.a) onun evinde ne yaparak uyandırdı?",
+      "options": [
+        "Tahta putunu kırıp parçaladı",
+        "Koku dükkânını satın aldı",
+        "Uzun bir mektup bıraktı",
+        "Bir gece evinde misafir oldu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Uhud’da onu hangi sözle övmüştür?",
+      "options": [
+        "Ne cesur bir okçudur!",
+        "Uveymir ne güzel süvaridir!",
+        "Medine’nin en güçlü kılıcıdır!",
+        "Ordunun en hızlı gözcüsüdür!"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ (r.a) kârlı ticaretini neden bırakmıştır?",
+      "options": [
+        "Ortağıyla anlaşamadığı için",
+        "Şam’a göç etmek istediği için",
+        "Bir gönülde iki sevda olmaz diye",
+        "Sağlığı elvermediği için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Ebü’d-Derdâ’yı (r.a) nasıl niteledi?",
+      "options": [
+        "Ümmetin en zengin tüccarı",
+        "Ümmetin en cesur komutanı",
+        "Ümmetin en güzel şairi",
+        "Ümmetin en âbidi ve en hakîmi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) Hz. Ebü’d-Derdâ (r.a) hakkında ne demiştir?",
+      "options": [
+        "Yer ve gök ondan âlimini görmedi",
+        "En iyi tüccar Ebü’d-Derdâ’dır",
+        "En gür sesli hatip odur",
+        "En hızlı süvari odur"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ’nın (r.a) Medine’deki muhacir kardeşi kimdir?",
+      "options": [
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Selmân-ı Fârisî (r.a)",
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Ammâr b. Yâsir (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Aşırı ibadet edip uyumayınca Hz. Muhammed (s.a.v) ne buyurdu?",
+      "options": [
+        "Sadece gündüz oruç tut",
+        "Geceleri hiç uyuma",
+        "Her hak sahibinin hakkı vardır",
+        "Ticarete hemen geri dön"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) onu Yermük’te hangi göreve atamıştır?",
+      "options": [
+        "Sancaktar",
+        "Sağ kanat komutanı",
+        "Ganimet memuru",
+        "Kâdi’l-Cünd (Ordu Kadısı)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ömer (r.a) Şam’a göndermek isteyince ne şart koşmuştur?",
+      "options": [
+        "Vali değil muallim olarak gitmek",
+        "Yüksek maaş bağlanması",
+        "Sadece bir ay kalmak",
+        "Ailesini Medine’de bırakmak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Şam Emevi Mescidi’nde kaç kişilik kaç ilim halkası kurmuştur?",
+      "options": [
+        "5’er kişilik 40 halka",
+        "10’ar kişilik 160 halka",
+        "20’şer kişilik 30 halka",
+        "50’şer kişilik 10 halka"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Şam’da dövülen günahkâr genci kurtarıp halka ne demiştir?",
+      "options": [
+        "Onu hemen şehirden sürün",
+        "Kadıya teslim edip cezalandırın",
+        "Günahkâra değil günaha düşman ol",
+        "Bir daha mescide almayın"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ (r.a) kalbin dağınıklığını nasıl tanımlamıştır?",
+      "options": [
+        "Çok yolculuk yapmak",
+        "Çok kitap okumak",
+        "Gece uykusuz kalmak",
+        "Her işte parmağım olsun arzusu"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hicri 28’de Kıbrıs fethinde Hz. Ebü’d-Derdâ (r.a) neden ağladı?",
+      "options": [
+        "Biz de Kur’an’dan yüz çevirirsek",
+        "Şehit sayısı çok olduğu için",
+        "Deniz yolculuğu zor geçtiği için",
+        "Medine’yi çok özlediği için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ (r.a) bilip de yapmayan için ne söylemiştir?",
+      "options": [
+        "Bir kez yazıklar olsun",
+        "Yedi kez yazıklar olsun",
+        "İki kez affedilir",
+        "Üç kez uyarılır"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "23 hadis",
+        "85 hadis",
+        "179 hadis",
+        "1.540 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muâviye (r.a) kızına talip olunca kime evlendirdi?",
+      "options": [
+        "Mısır valisinin oğluna",
+        "Şam’ın en zengin tüccarına",
+        "Kureyş’ten bir komutana",
+        "Fakir ama salih bir talebesine"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

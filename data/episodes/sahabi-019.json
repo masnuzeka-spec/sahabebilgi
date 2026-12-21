@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-019",
+  "episodeNumber": 19,
+  "plateCode": "38",
+  "city": "Kayseri",
+  "sahabiName": "Hz. Osman b. Affân (r.a)",
+  "title": "Müslüman Tüccar",
+  "videoUrl": "https://www.youtube.com/watch?v=-NiIpvD_KBo",
+  "questions": [
+    {
+      "question": "Kayseri ile Hz. Osman b. Affân (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Müslüman tüccar ahlakı örneği",
+        "Kayseri’nin fethine katılması",
+        "Şehirde makamının bulunması",
+        "Kayseri’de cami yaptırması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Osman’ın (r.a) annesi Ervâ bint Kureyz kimin kızıdır?",
+      "options": [
+        "Hz. Ebû Tâlib’in kızı",
+        "Hz. Muhammed’in (s.a.v) halasının",
+        "Hz. Abbâs’ın (r.a) kızı",
+        "Hz. Hamza’nın (r.a) kızı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Osman (r.a) babasından kalan kaç dirhemle ticarete başladı?",
+      "options": [
+        "100 bin dirhemle",
+        "500 bin dirhemle",
+        "3 milyon dirhemle",
+        "10 milyon dirhemle"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Mekke pazarında Hz. Osman’ın (r.a) ticari itibarı nasıldı?",
+      "options": [
+        "Yalnızca geceleri satış yapardı",
+        "Sadece hurma ticareti yapardı",
+        "Kervanlara ortak olmazdı",
+        "O inmeden piyasa rayici açılmazdı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Osman (r.a) kaç yaşında ve kimin vesilesiyle iman etti?",
+      "options": [
+        "34 yaşında, Hz. Ebû Bekir (r.a)",
+        "20 yaşında, Hz. Ömer (r.a)",
+        "40 yaşında, Hz. Ali (r.a)",
+        "28 yaşında, Hz. Hamza (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İmandan döndürmek için Hz. Osman’ı (r.a) eve hapseden kimdir?",
+      "options": [
+        "Ebû Cehil",
+        "Amcası Hakem b. Ebi’l-Âs",
+        "Ebû Leheb",
+        "Ümeyye b. Halef"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Osman (r.a) neden “Zünnûreyn” (İki Nur Sahibi) anılmıştır?",
+      "options": [
+        "İki kez hicret ettiği için",
+        "İki büyük ordu donattığı için",
+        "Peygamberin iki kızıyla evlendi",
+        "Kur’an’ı iki kez cem ettiği için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Habeşistan’a ilk hicretinde Hz. Muhammed (s.a.v) ne buyurdu?",
+      "options": [
+        "En hızlı kervan onlarınkidir",
+        "Yedi yıl orada kalacaklardır",
+        "Mekke’ye ilk onlar dönecektir",
+        "Hz. Lût’tan (a.s) sonra ilk aile"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Osman’ın (r.a) Medine’deki Ensar kardeşi kim olmuştur?",
+      "options": [
+        "Hz. Evs b. Sâbit (r.a)",
+        "Hz. Sa‘d b. Rebî‘ (r.a)",
+        "Hz. Ebû Eyyûb (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Osman (r.a) Rûme Kuyusu’nu toplam kaç dirheme satın aldı?",
+      "options": [
+        "50.000 dirheme",
+        "20.000 dirheme",
+        "5.000 dirheme",
+        "100.000 dirheme"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Medine’de kurulan ilk çadır çarşıyı hangi kişi yakmıştır?",
+      "options": [
+        "Ebû Süfyân",
+        "Abdullah b. Übey",
+        "Ka‘b b. Eşref",
+        "Huyey b. Ahtab"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Osman (r.a) Bedir Savaşı’na hangi sebeple katılamadı?",
+      "options": [
+        "Habeşistan’da bulunduğu için",
+        "Şam ticaret kervanında olduğu için",
+        "Yaralı olduğu için",
+        "Eşi Hz. Rukıyye (r.a) hasta idi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hudeybiye elçisi Hz. Osman (r.a) Kâbe’yi neden tavaf etmedi?",
+      "options": [
+        "Hz. Muhammed (s.a.v) etmeden olmaz",
+        "Müşrikler izin vermediği için",
+        "İhramlı olmadığı için",
+        "Vakti çok dar olduğu için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Rıdvan Biatı’nda Hz. Osman’a (r.a) verilen eşsiz şeref nedir?",
+      "options": [
+        "Ordu komutanı ilan edilmesi",
+        "Hz. Muhammed’in (s.a.v) eli biati",
+        "Mekke valiliğine atanması",
+        "İlk sancaktar seçilmesi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Tebük ordusunu tek başına donatınca ordu nasıl anılmıştır?",
+      "options": [
+        "Ceyşü’l-Feth",
+        "Ceyşü’l-Medine",
+        "Ceyşü’l-Osman",
+        "Ceyşü’s-Sıddîk"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Osman (r.a) Tebük ordusu için kaç deve ve altın bağışladı?",
+      "options": [
+        "50 deve ve 1.000 dinar",
+        "100 deve ve 3.000 dinar",
+        "500 deve ve 500 dinar",
+        "300 deve ve 10.000 dinar altın"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hicri 12 kıtlığında 1.000 develik kervanı kime vermiştir?",
+      "options": [
+        "Medine halkına karşılıksız dağıttı",
+        "%70 kâr veren tüccarlara sattı",
+        "Şam pazarına geri gönderdi",
+        "Devlet hazinesine borç verdi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Osman b. Affân (r.a) kaç yıl halifelik görevinde bulundu?",
+      "options": [
+        "2 yıl",
+        "12 yıl",
+        "5 yıl",
+        "20 yıl"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Şehadet öncesi rüyasında Hz. Muhammed (s.a.v) ona ne buyurdu?",
+      "options": [
+        "Hemen Şam’a hicret et",
+        "Kılıcını kuşanıp savaş",
+        "Yarın oruç tut, iftarda benimlesin",
+        "Mekke’ye gidip hac yap"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Osman (r.a) kaç yaşında ve ne hâldeyken şehit edilmiştir?",
+      "options": [
+        "63 yaşında, seferdeyken",
+        "70 yaşında, namaz kılarken",
+        "75 yaşında, hutbe okurken",
+        "82 yaşında, oruçlu Kur’an okurken"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

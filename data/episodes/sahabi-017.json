@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-017",
+  "episodeNumber": 17,
+  "plateCode": "72",
+  "city": "Batman",
+  "sahabiName": "Hz. Abdullah b. Ca‘fer (r.a)",
+  "title": "Cömertlik Deryası",
+  "videoUrl": "https://www.youtube.com/watch?v=eBM2FqCKttI",
+  "questions": [
+    {
+      "question": "Batman Hasankeyf’te Hz. Abdullah b. Ca‘fer’e (r.a) ait ne var?",
+      "options": [
+        "Makam ve türbe",
+        "İnşa ettirdiği cami",
+        "Kurduğu medrese",
+        "Yaptırdığı kervansaray"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer’in (r.a) gerçek kabri nerededir?",
+      "options": [
+        "Şam Bâbüssagîr’dedir",
+        "Medine Cennetü’l-Bakî‘dedir",
+        "Mekke Cennetü’l-Muallâ’dadır",
+        "Hasankeyf’tedir"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer’in (r.a) babası ve annesi kimdir?",
+      "options": [
+        "Hz. Ali ve Hz. Fâtıma (r.a)",
+        "Hz. Zübeyr ve Hz. Esmâ (r.a)",
+        "Hz. Ca‘fer ve Hz. Esmâ (r.a)",
+        "Hz. Abbâs ve Ümmü’l-Fazl (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer (r.a) nerede dünyaya gelmiştir?",
+      "options": [
+        "Mekke’de",
+        "Medine’de",
+        "Taif’te",
+        "Habeşistan’da"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer’in (r.a) süt kardeşi kim olmuştur?",
+      "options": [
+        "Necâşî’nin oğlu Abdullah",
+        "Hz. Hasan (r.a)",
+        "Hz. Abdullah b. Zübeyr (r.a)",
+        "Hz. Üsâme b. Zeyd (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah (r.a) ailesiyle hangi fetih günü Medine’ye döndü?",
+      "options": [
+        "Mekke Fethi günü",
+        "Hayber Fethi günü",
+        "Bedir Zaferi günü",
+        "Tebük dönüşü günü"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Babası Hz. Ca‘fer (r.a) hangi savaşta şehit olmuştur?",
+      "options": [
+        "Bedir Savaşı’nda",
+        "Uhud Savaşı’nda",
+        "Mute Savaşı’nda",
+        "Huneyn Savaşı’nda"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ca‘fer (r.a) şehit olunca ailesine ne yapılması emredildi?",
+      "options": [
+        "Mekke’ye taşınmaları",
+        "Ticaret kervanı verilmesi",
+        "Yeni bir ev inşa edilmesi",
+        "Üç gün yemek götürülmesi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Abdullah’a (r.a) nasıl hitap ederdi?",
+      "options": [
+        "Ey iki kanatlının oğlu",
+        "Ey Medine’nin yıldızı",
+        "Ey Habeşistan yiğidi",
+        "Ey Kureyş’in sancaktarı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Abdullah’a (r.a) ne için dua etti?",
+      "options": [
+        "Şam valisi olması için",
+        "Ticareti bereketlensin diye",
+        "Yüz yaşına ulaşması için",
+        "Ordulara komutan olması için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer’in (r.a) meşhur iki lakabı nedir?",
+      "options": [
+        "Esedullah ve Seyfullah",
+        "Zünnûreyn ve Fârûk",
+        "Bahrü’l-Cûd ve Kutbü’s-Sehâ",
+        "Emînü’l-Ümme ve Sıddîk"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Yemeğini köpeğe veren köleye Hz. Abdullah (r.a) ne yaptı?",
+      "options": [
+        "Yalnızca bir kese altın verdi",
+        "Köleyi Medine’ye vali atadı",
+        "Sadece yeni elbise hediye etti",
+        "Azat edip hurma bahçesini verdi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Annesi sebebiyle Hz. Abdullah (r.a) hangi iki evde yetişti?",
+      "options": [
+        "Hz. Ebû Bekir ve Hz. Ali’nin (r.a)",
+        "Hz. Ömer ve Hz. Osman’ın (r.a)",
+        "Hz. Talha ve Hz. Zübeyr’in (r.a)",
+        "Hz. Abbâs ve Hz. Hamza’nın (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer (r.a) hangi hanım sahabî ile evlendi?",
+      "options": [
+        "Hz. Ümmü Gülsüm (r.a)",
+        "Hz. Zeyneb bint Ali (r.a)",
+        "Hz. Ümâme (r.a)",
+        "Hz. Hafsa (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Eşi Hz. Zeyneb’in (r.a) evlilik öncesi koştuğu şart neydi?",
+      "options": [
+        "Mekke’de ikamet etmek",
+        "Ticareti bırakmasını istemek",
+        "Ağabeylerinden ayrılmamak",
+        "Büyük bir konak yaptırmak"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ali’yi (r.a) şehit eden İbn Mülcem’e kısası kim uyguladı?",
+      "options": [
+        "Hz. Hasan (r.a)",
+        "Hz. Hüseyin (r.a)",
+        "Hz. Muhammed b. Hanefiyye",
+        "Hz. Abdullah b. Ca‘fer (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah’ın (r.a) Kerbela’da şehit olan iki oğlu kimdir?",
+      "options": [
+        "Muhammed ve Avn",
+        "Hasan ve Hüseyin",
+        "Ca‘fer ve Ali",
+        "İsmail ve İshak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah’ın (r.a) kardeşi Avn b. Ca‘fer nerede şehit oldu?",
+      "options": [
+        "Mute’de",
+        "Hicri 20’de Tüster’de",
+        "Yermük’te",
+        "Kâdisiye’de"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "7 hadis",
+        "120 hadis",
+        "23 hadis",
+        "500 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah b. Ca‘fer’in (r.a) cenaze namazını kim kıldırdı?",
+      "options": [
+        "Hz. Enes b. Mâlik (r.a)",
+        "Hz. Câbir b. Abdullah (r.a)",
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Medine valisi Ebân b. Osman"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
