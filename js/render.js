@@ -140,13 +140,9 @@ export function renderMainContent(state, episodeMeta, episodeData, handlers) {
       const formatted = episodeData.questions.map((q, idx) => {
         const opts = q.options
           .map((o, j) => `${LETTERS[j]}) ${o}${j === q.correctIndex ? " ✓" : ""}`)
-          .join("
-");
-        return `Soru ${idx + 1}: ${q.question}
-${opts}`;
-      }).join("
-
-");
+          .join("\n");
+        return `Soru ${idx + 1}: ${q.question}\n${opts}`;
+      }).join("\n\n");
       copyText(formatted, copyAllBtn, "20 soru");
     });
   }
