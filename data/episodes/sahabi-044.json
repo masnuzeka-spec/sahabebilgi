@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-044",
+  "episodeNumber": 44,
+  "plateCode": "79",
+  "city": "Kilis",
+  "sahabiName": "Hz. Şürahbîl b. Hasene (r.a)",
+  "title": "Vahyin Emin Kâtibi",
+  "videoUrl": "https://www.youtube.com/watch?v=hkDHQ-5tUIc",
+  "questions": [
+    {
+      "question": "Hz. Şürahbîl b. Hasene (r.a) hangi unvanla tanınmaktadır?",
+      "options": [
+        "Vahyin Emin Kâtibi",
+        "İslam’ın Süvarisi",
+        "Yaşayan Şehit",
+        "İffet Kahramanı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Şürahbîl’in (r.a) hayatını özetleyen 5 kelime hangisidir?",
+      "options": [
+        "Kitap, mescit, çarşı, ev, bahçe",
+        "Kalem, gemi, çadır, at ve kılıç",
+        "Ok, yay, kalkan, zırh ve sancak",
+        "Kervan, deve, misk, inci ve altın"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Şürahbîl (r.a) neden babası yerine annesiyle anılır?",
+      "options": [
+        "Annesi kabile lideri olduğu için",
+        "Babası hiç bilinmediği için",
+        "Babası erken ölüp üvey baba evinde",
+        "Medine’de lakap takıldığı için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Şürahbîl (r.a) Mekke’de hangi soylu aile içinde yetişti?",
+      "options": [
+        "Hâşimoğulları içinde",
+        "Teymoğulları içinde",
+        "Adîoğulları içinde",
+        "Cumahoğulları içinde"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Şürahbîl b. Hasene (r.a) kaç yıllarında doğmuştur?",
+      "options": [
+        "573-574 yıllarında",
+        "560-561 yıllarında",
+        "585-586 yıllarında",
+        "595-596 yıllarında"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Şürahbîl’in (r.a) kayınvalidesi olan meşhur sahabî kimdir?",
+      "options": [
+        "Hz. Ümmü Süleym (r.a)",
+        "Hz. Şifâ bint Abdullah (r.a)",
+        "Hz. Esmâ bint Umeys (r.a)",
+        "Hz. Safiyye (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Şürahbîl (r.a) 61-62 vahiy ve özel kâtip içinde kaçıncıdır?",
+      "options": [
+        "Son kâtiptir",
+        "Medine’deki 10. kâtiptir",
+        "İlk görevlendirilen vahiy kâtibi",
+        "Yalnızca antlaşma kâtibidir"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Nübüvvetin 6. yılında 101 kişilik kafileyle nereye hicret etti?",
+      "options": [
+        "Medine’ye",
+        "Tâif’e",
+        "Yemen’e",
+        "Habeşistan’a"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Şürahbîl (r.a) Habeşistan’da toplam kaç yıl kalmıştır?",
+      "options": [
+        "14 yıl",
+        "3 yıl",
+        "7 yıl",
+        "20 yıl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Habeşistan’da hangi müminlerin annesinin nikâh temsilcisi oldu?",
+      "options": [
+        "Hz. Sevde’nin (r.a)",
+        "Hz. Ümmü Habîbe’nin (r.a)",
+        "Hz. Hafsa’nın (r.a)",
+        "Hz. Meymûne’nin (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Habeşistan heyeti Hz. Muhammed’e (s.a.v) nerede kavuştu?",
+      "options": [
+        "Bedir dönüşünde",
+        "Uhud sonrasında",
+        "Hayber Gazvesi dönüşünde",
+        "Mekke Fethi’nde"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Namaza çıkamayınca kayınvalidesi Hz. Şifâ (r.a) ne öğrendi?",
+      "options": [
+        "Hasta yattığını",
+        "Yolculuktan yeni döndüğünü",
+        "Vahiy yazdığını",
+        "Tek elbisesini ona ödünç verdiğini"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hicri 10’da Hz. Muhammed (s.a.v) onu nereye elçi gönderdi?",
+      "options": [
+        "Mısır kralına",
+        "İran kisrasına",
+        "Bizans kayserine",
+        "Yemen melikine"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) döneminde ilk çıktığı büyük savaş hangisi?",
+      "options": [
+        "Bedir Savaşı",
+        "Yemâme Savaşı",
+        "Kâdisiye Savaşı",
+        "Nihâvend Savaşı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Bekir’in (r.a) ayırdığı 4 cepheden hangisinin komutanı?",
+      "options": [
+        "Mısır cephesinin",
+        "Antakya cephesinin",
+        "Ürdün cephesinin",
+        "El-Cezîre cephesinin"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) komutanlık mektubunda ona ne nasihat etti?",
+      "options": [
+        "Ganimeti hemen dağıt",
+        "Yalnız başına karar ver",
+        "Sadece gece hücum et",
+        "Büyüklenme ve istişareye devam et"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Yermük’te ordu çözülürken askerleri hangi sözle coşturdu?",
+      "options": [
+        "Canları cennete satma günüdür",
+        "Ganimetler çok yakındır",
+        "Takviye ordu yoldadır",
+        "Şam kapıları açılmıştır"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Amvâs tâununda dağlara çıkma fikrine hangi hadisle itiraz etti?",
+      "options": [
+        "Yolculuk adabı hadisiyle",
+        "Veba olan yerden çıkmayın hadisi",
+        "Cemaat namazı hadisiyle",
+        "Komutana itaat hadisiyle"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Şürahbîl (r.a) Hicri 18’de nerede ve nasıl şehit oldu?",
+      "options": [
+        "Kilis’te ok yarasıyla",
+        "Yemâme’de kılıç darbesiyle",
+        "Ürdün’de Amvâs tâununda (veba)",
+        "Medine’de yaşlılıktan"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Şürahbîl b. Hasene (r.a) kaç hadis rivayet etmiştir?",
+      "options": [
+        "40 hadis",
+        "20 hadis",
+        "12 hadis",
+        "2 hadis"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

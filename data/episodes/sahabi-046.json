@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-046",
+  "episodeNumber": 46,
+  "plateCode": "09",
+  "city": "Aydın",
+  "sahabiName": "Hz. Erkam b. Ebü’l-Erkam (r.a)",
+  "title": "Evini İslâm’a Açan Yiğit",
+  "videoUrl": "https://www.youtube.com/watch?v=fyTO_2fSGFM",
+  "questions": [
+    {
+      "question": "Hz. Erkam b. Ebü’l-Erkam (r.a) Kureyş’in hangi kabilesindendir?",
+      "options": [
+        "Benî Mahzûm kabilesinden",
+        "Benî Hâşim kabilesinden",
+        "Benî Teym kabilesinden",
+        "Benî Adî kabilesinden"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Erkam’ın (r.a) babası Abdümenâf hangi toplulukta yer aldı?",
+      "options": [
+        "Dârünnedve meclisinde",
+        "Hilfü’l-Fudûl’de",
+        "Habeşistan heyetinde",
+        "Akabe biatında"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Erkam b. Ebü’l-Erkam (r.a) kaç yılında dünyaya gelmiştir?",
+      "options": [
+        "571 yılında",
+        "580 yılında",
+        "592 yılında",
+        "602 yılında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Babası, Safâ Tepesi yanındaki meşhur evi ona neden almıştır?",
+      "options": [
+        "Ticaret deposu olsun diye",
+        "Kervan konaklaması için",
+        "Hacılara su dağıtmak için",
+        "17 yaşında düğün hediyesi olarak"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Erkam (r.a) İslam’ı kabul eden kaçıncı Müslümandır?",
+      "options": [
+        "16. Müslüman (eşi 17.)",
+        "3. Müslüman",
+        "40. Müslüman",
+        "7. Müslüman"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) evini gezmeye hangi vakitte gitmiştir?",
+      "options": [
+        "Sabah namazı sonrası",
+        "Öğle uykusu (kaylûle) vaktinde",
+        "Gece yarısında",
+        "İkindi vaktinde"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) evi beğenince Hz. Erkam (r.a) ne demiştir?",
+      "options": [
+        "Evi size kiralayabilirim",
+        "Sadece haftada bir gelin",
+        "Evim evindir ya Resûlallah",
+        "Babamdan izin alayım"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Dârülerkam, nübüvvetin kaçıncı yılına kadar merkez olmuştur?",
+      "options": [
+        "2. yılına kadar",
+        "10. yılına kadar",
+        "13. yılına kadar",
+        "6. yılına (Hz. Ömer’in imanına)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Dârülerkam’da kaç yıl boyunca yaklaşık kaç ayet nazil olmuştur?",
+      "options": [
+        "6 yılda yaklaşık 1.950 ayet",
+        "3 yılda 200 ayet",
+        "10 yılda 5.000 ayet",
+        "1 yılda 100 ayet"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Dârülerkam’ın gizli merkez seçilmesindeki temel sebep nedir?",
+      "options": [
+        "Mekke dışında mağarada olması",
+        "İmanı gizli ve hacı yolunda oluşu",
+        "Çok küçük bir kulübe olması",
+        "Şehir surlarının dışında olması"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Dârülerkam’da hangi üç esası inşa etti?",
+      "options": [
+        "Ticaret, siyaset ve orduyu",
+        "Şiir, hitabet ve ticareti",
+        "İmanla kalp, ikna akıl, ahlak ruh",
+        "Kabile birliği, vergi ve hukuku"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Mekke’de Dârülerkam’ın karşısında batılın merkezi hangi evdi?",
+      "options": [
+        "Dârülhikme",
+        "Dârüsselâm",
+        "Dârülkaza",
+        "Dârünnedve"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Dârünnedve meclisine girebilmek için yaş sınırı kaçtı?",
+      "options": [
+        "40 yaş üstü",
+        "20 yaş üstü",
+        "60 yaş üstü",
+        "18 yaş üstü"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) Dârülerkam’ın yerini kimden öğrenmiştir?",
+      "options": [
+        "Hz. Bilâl-i Habeşî’den (r.a)",
+        "Hz. Habbâb b. Eret’ten (r.a)",
+        "Hz. Ebû Bekir’den (r.a)",
+        "Hz. Mus‘ab b. Umeyr’den (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Erkam’ın (r.a) Medine’deki Ensar kardeşi hangi sahabîdir?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Ebû Eyyûb el-Ensârî (r.a)",
+        "Hz. Ebû Talha (Zeyd b. Sehl r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Medine’de ona vefa olarak ne hediye etti?",
+      "options": [
+        "Bir hurma bahçesi",
+        "Bir ticaret kervanı",
+        "Bir zırh ve at",
+        "Benî Züreyk’te bir ev ve arsa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir ganimetinden ona vefa olarak verilen meşhur kılıcın adı?",
+      "options": [
+        "Merzübân",
+        "Zülfikâr",
+        "Samsâme",
+        "Bettâr"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Dârülerkam dışında Hz. Erkam’ın (r.a) yaptığı görev nedir?",
+      "options": [
+        "Mekke valiliği",
+        "Vahiy ve özel belge kâtipliği",
+        "İlk donanma amiralliği",
+        "Kudüs kadılığı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Erkam b. Ebü’l-Erkam (r.a) kaç yıllık bir ömür sürmüştür?",
+      "options": [
+        "53 yıl",
+        "63 yıl",
+        "83 yıl",
+        "95 yıl"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Vasiyeti üzerine cenaze namazını hangi sahabî kıldırmıştır?",
+      "options": [
+        "Hz. Ömer (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

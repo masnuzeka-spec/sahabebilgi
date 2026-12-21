@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-045",
+  "episodeNumber": 45,
+  "plateCode": "58",
+  "city": "Sivas",
+  "sahabiName": "Hz. Talha b. Ubeydullah (r.a)",
+  "title": "Yaşayan Şehit",
+  "videoUrl": "https://www.youtube.com/watch?v=MnetEZwPgJ4",
+  "questions": [
+    {
+      "question": "Sivas ile Hz. Talha b. Ubeydullah (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Yiğidolar şehri ve Ahzâb 23 yiğidi",
+        "Sivas’ta kabrinin bulunması",
+        "Sivas fethine katılması",
+        "Adına medrese yapılması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Talha (r.a) hangi halife ile aynı Teymoğullarındandır?",
+      "options": [
+        "Hz. Ömer (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "“Talha” isminin Arapça anlamı aşağıdakilerden hangisidir?",
+      "options": [
+        "Keskin kılıç",
+        "Yüksek dağ",
+        "Zamk / akasya ağacı",
+        "Berrak pınar"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İslam öncesinde bile ticarette hangi iki vasfıyla tanınırdı?",
+      "options": [
+        "Hız ve kâr",
+        "Sertlik ve disiplin",
+        "Cesaret ve hitabet",
+        "Sıdk (doğruluk) ve semahat"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Beklenen peygamberi Busrâ panayırında ilk kimden duymuştur?",
+      "options": [
+        "“Ahmed zuhur etti mi?” diyen rahip",
+        "Kureyş lideri Ebû Süfyân’dan",
+        "Amcaoğlu Hz. Ebû Bekir’den (r.a)",
+        "Annesi Sa‘be’den"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kendi ifadesine göre Hz. Talha (r.a) kaçıncı Müslümandır?",
+      "options": [
+        "3. Müslüman",
+        "8. Müslüman",
+        "15. Müslüman",
+        "20. Müslüman"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) ile birlikte aldıkları ortak lakap nedir?",
+      "options": [
+        "Esedullah",
+        "Zü’n-Nûreyn",
+        "El-Karîneyn",
+        "Sırru Resûlillah"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hicrette kervanı Mekke’ye giderken Medine’de nasıl karar verdi?",
+      "options": [
+        "Kervanı satıp sonra döndü",
+        "Mekke’ye dönüp malını aldı",
+        "Kervanı Şam’a yönlendirdi",
+        "Malını bırakıp Peygamber’le kaldı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Talha b. Ubeydullah’ın (r.a) Ensar kardeşi kim olmuştur?",
+      "options": [
+        "Hz. Übey b. Ka‘b (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Ebû Eyyûb el-Ensârî (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir öncesi kiminle ilk istihbarat teşkilatında görev aldı?",
+      "options": [
+        "Hz. Huzeyfe b. Yemân (r.a) ile",
+        "Hz. Saîd b. Zeyd (r.a) ile",
+        "Hz. Zübeyr b. Avvâm (r.a) ile",
+        "Hz. Abdurrahman b. Avf (r.a) ile"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Bedir’e katılamadığı halde neden Bedir ashabından sayıldı?",
+      "options": [
+        "Hasta olduğu için",
+        "Yaşı küçük olduğu için",
+        "Özel istihbarat görevinde olduğu",
+        "Mekke’de hapis olduğu için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) hangi savaş için “Talha’nın günüdür” dedi?",
+      "options": [
+        "Bedir Savaşı",
+        "Hendek Savaşı",
+        "Hayber Fethi",
+        "Uhud Savaşı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Uhud’da Hz. Muhammed’e (s.a.v) gelen oku durdurunca ne oldu?",
+      "options": [
+        "Sağ elinin dört parmağı koptu",
+        "Sol kolu kırıldı",
+        "Bir gözünü kaybetti",
+        "Atı vuruldu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Uhud’da baygınlıktan uyanır uyanmaz sorduğu ilk soru neydi?",
+      "options": [
+        "Savaşı kazandık mı?",
+        "Allah Resûlü’ne (s.a.v) ne oldu?",
+        "Elim iyileşecek mi?",
+        "Düşman çekildi mi?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed’i (s.a.v) kayaya çıkarınca hangi müjdeyi aldı?",
+      "options": [
+        "İslam’ın Süvarisi unvanını",
+        "Mekke valiliği müjdesini",
+        "Talha’ya cennet vacip oldu",
+        "Ganimetin yarısı müjdesini"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Ahzâb 23 sonrası Hz. Muhammed (s.a.v) ona hangi unvanı verdi?",
+      "options": [
+        "Seyfullah",
+        "Emînü’l-Ümme",
+        "Fârûk",
+        "Şehîdü’l-Hay (Yaşayan Şehit)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Aşağıdakilerden hangisi ona verilen 5 lakaptan biri değildir?",
+      "options": [
+        "Zü’ş-Şehâdeteyn",
+        "Talhatü’l-Hayr",
+        "Talhatü’l-Feyyâz",
+        "Talhatü’l-Cûd"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer’in (r.a) vefatında hangi heyette yer almıştır?",
+      "options": [
+        "Kudüs valileri heyetinde",
+        "6 kişilik halife şûrâsında",
+        "Mushaf istinsah heyetinde",
+        "Zekât memurları heyetinde"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Cemel Vakası’ndan çekilirken kimin attığı mızrakla yaralandı?",
+      "options": [
+        "Amr b. Cürmüz’ün",
+        "Vahşî b. Harb’in",
+        "Mervân b. Hakem’in",
+        "İbn Mülcem’in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Son nefesini verirken geçen bir askerle ne yapmıştır?",
+      "options": [
+        "Ailesine mektup yazdırdı",
+        "Atını ona hediye etti",
+        "Mekke’ye götürülmesini istedi",
+        "Hz. Ali’ye (r.a) biatini yeniledi"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

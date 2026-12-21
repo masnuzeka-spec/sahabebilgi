@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-043",
+  "episodeNumber": 43,
+  "plateCode": "02",
+  "city": "Adıyaman",
+  "sahabiName": "Hz. Safvân b. Muattal (r.a)",
+  "title": "İffet Kahramanı",
+  "videoUrl": "https://www.youtube.com/watch?v=jI1JXa8B4gY",
+  "questions": [
+    {
+      "question": "Adıyaman’da kabri bulunan “İffet Kahramanı” sahabî kimdir?",
+      "options": [
+        "Hz. Safvân b. Muattal (r.a)",
+        "Hz. İyâd b. Ganem (r.a)",
+        "Hz. Habîb b. Mesleme (r.a)",
+        "Hz. Şürahbîl b. Hasene (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Safvân b. Muattal (r.a) hangi kabileden gelmektedir?",
+      "options": [
+        "Kureyş kabilesinden",
+        "Benî Süleym kabilesinden",
+        "Evs kabilesinden",
+        "Hazrec kabilesinden"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Safvân b. Muattal (r.a) kaç yılında dünyaya gelmiştir?",
+      "options": [
+        "571 yılında",
+        "590 yılında",
+        "580 yılında",
+        "565 yılında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Safvân (r.a) en az iman olunan hangi yılda Müslüman oldu?",
+      "options": [
+        "Hicri 1. yılda",
+        "Hicri 2. yılda",
+        "Hicri 7. yılda",
+        "Hicri 4. yılda"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onun hangi iki huyunu terbiye etti?",
+      "options": [
+        "Sert mizacı ve ağır uykusunu",
+        "Aceleciliği ve unutkanlığını",
+        "Korkaklığı ve cimriliğini",
+        "Çok konuşması ve inatçılığını"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hurma olayında sert çıkınca Hz. Muhammed (s.a.v) ona ne dedi?",
+      "options": [
+        "Hemen 100 kırbaç vurun",
+        "İstersen eve dönebilirsin",
+        "Ganimetten pay almayacaksın",
+        "Bir ay konuşma cezası verdi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Ağır uykusunu terbiye için orduda ona hangi görev verildi?",
+      "options": [
+        "Sancaktarlık görevi",
+        "Öncü birlik komutanlığı",
+        "Ordunun artçılığı görevi",
+        "Erzak dağıtım görevi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Benî Mustalik dönüşünde Hz. Âişe’yi (r.a) görünce ne söyledi?",
+      "options": [
+        "Neden burada tek kaldın?",
+        "Ordu seni unuttu mu?",
+        "Hemen konuşup anlaşalım",
+        "İnnâ lillâhi ve innâ ileyhi râciûn"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Âişe’yi (r.a) orduya götürürken nasıl bir iffet gösterdi?",
+      "options": [
+        "Tek söz etmeden 1 gün yaya yürüdü",
+        "Sohbet ederek yolu kısalttı",
+        "Yakın bir köyden rehber tuttu",
+        "Haberci gönderip bekledi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İfk hadisesinde kendisini hicveden hangi şairi yaraladı?",
+      "options": [
+        "Hz. Abdullah b. Revâha’yı (r.a)",
+        "Hz. Hassân b. Sâbit’i (r.a)",
+        "Hz. Ka‘b b. Mâlik’i (r.a)",
+        "Hz. Ka‘b b. Züheyr’i (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Safvân (r.a) hakkında ne buyurdu?",
+      "options": [
+        "Onu Medine’den uzaklaştırın",
+        "Bir daha sefere çıkmasın",
+        "Hakkında hayır dışında şey bilmem",
+        "Sadece şahitlerle konuşsun"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Âişe ve Hz. Safvân’ın (r.a) iffeti nerede tescillendi?",
+      "options": [
+        "Ahzâb Sûresi’nde",
+        "Bakara Sûresi’nde",
+        "Hucurât Sûresi’nde",
+        "Nûr Sûresi’nin ilk 26 ayetinde"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Safvân (r.a) hangi namaz konusunu sorup ümmete aktardı?",
+      "options": [
+        "Namazın mekruh (kerahat) vakitleri",
+        "Zekât nisabı miktarları",
+        "Hac menasiki sırası",
+        "Oruç kefareti hükümleri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Gece uyumayıp izleyerek kaç rekât teheccüd namazı aktarmıştır?",
+      "options": [
+        "4 rekât",
+        "11 rekât",
+        "20 rekât",
+        "2 rekât"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Gece namazında Hz. Muhammed’in (s.a.v) okuduğu ayetler nedir?",
+      "options": [
+        "Yâsîn Sûresi’nin tamamını",
+        "Bakara’nın ilk 5 ayetini",
+        "Âl-i İmrân’ın son 10 ayetini",
+        "Kehf Sûresi’nin tamamını"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Anadolu fetihlerinde kimin sağ kolu olarak görev yapmıştır?",
+      "options": [
+        "Hz. Hâlid b. Velîd’in (r.a)",
+        "Hz. Amr b. Âs’ın (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs’ın (r.a)",
+        "Hz. İyâd b. Ganem’in (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Adıyaman (Samsat) halkı İslam ordusunu nasıl karşılamıştır?",
+      "options": [
+        "Çatışmasız barışla teslim oldu",
+        "Uzun bir kuşatmayla direndi",
+        "Şehri tamamen terk etti",
+        "Bizans’tan yardım ordusu çağırdı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hayat düsturu edindiği hadiste cehenneme haram iki göz hangisi?",
+      "options": [
+        "Çok okuyan ve çok yazan göz",
+        "Ağlayan ve sınırda nöbet tutan göz",
+        "Az uyuyan ve uzağı gören göz",
+        "Hacca giden ve Kâbe’yi gören göz"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Safvân b. Muattal (r.a) nerede ve nasıl şehit olmuştur?",
+      "options": [
+        "Bedir’de ok yarasıyla",
+        "Yermük’te kılıç darbesiyle",
+        "Samsat’ta kırık ayakla kan kaybı",
+        "Medine’de taun salgınında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İffet gömleği yönüyle hayatında hangi peygamberin izi görülür?",
+      "options": [
+        "Hz. Dâvûd’un (a.s)",
+        "Hz. Nûh’un (a.s)",
+        "Hz. İbrâhim’in (a.s)",
+        "Hz. Yûsuf’un (a.s)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

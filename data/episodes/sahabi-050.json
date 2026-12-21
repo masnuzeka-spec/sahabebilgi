@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-050",
+  "episodeNumber": 50,
+  "plateCode": "05",
+  "city": "Amasya",
+  "sahabiName": "Hz. Abdullah b. Zübeyr (r.a)",
+  "title": "Mescit Güvercini",
+  "videoUrl": "https://www.youtube.com/watch?v=gxmBkHpZ8a4",
+  "questions": [
+    {
+      "question": "Hz. Abdullah b. Zübeyr’in (r.a) meşhur lakabı nedir?",
+      "options": [
+        "Mescit Güvercini",
+        "İslam’ın Süvarisi",
+        "Vahyin Emin Kâtibi",
+        "Yaşayan Şehit"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Zübeyr’in (r.a) annesi ve dedesi kimlerdir?",
+      "options": [
+        "Hz. Hafsa ve Hz. Ömer (r.a)",
+        "Hz. Esmâ ve Hz. Ebû Bekir (r.a)",
+        "Hz. Safiyye ve Abdülmuttalib",
+        "Hz. Ümmü Süleym ve Enes (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onunla Hz. Âişe’ye hangi künyeyi verdi?",
+      "options": [
+        "Ümmü’l-Mesâkîn",
+        "Ümmü Seleme",
+        "Ümmü Abdullah",
+        "Ümmü Habîbe"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Neden “Anamın karnındayken mücadeleye başladım” demiştir?",
+      "options": [
+        "Savaş meydanında doğduğu için",
+        "Babası o gün Bedir’de olduğu için",
+        "Habeşistan yolunda doğduğu için",
+        "Hamile annesi Sevr’e azık taşıdığı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah b. Zübeyr’in (r.a) doğumuyla hangi yalan çürüdü?",
+      "options": [
+        "Muhacirin çocuğu olmaz yalanı",
+        "Medine’de kıtlık çıkacak yalanı",
+        "Kervanların kesileceği yalanı",
+        "Mescit yapılamayacağı yalanı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Doğunca Hz. Muhammed (s.a.v) ona nasıl tahnik yapmıştır?",
+      "options": [
+        "Zemzem suyu içirerek",
+        "Yumuşattığı hurmayı ağzına vererek",
+        "Bal şerbeti sürerek",
+        "Süt ikram ederek"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kaynaklara göre bebekken ağzından çıkan ilk kelime nedir?",
+      "options": [
+        "Baba",
+        "Medine",
+        "Seyf (kılıç)",
+        "Mescit"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "8 yaşında Mûte’ye gitmek isteyen çocuklara ne görev verildi?",
+      "options": [
+        "Ordunun arkasında yürümek",
+        "Erzak torbalarını taşımak",
+        "Mescitte beklemek",
+        "Tahta çubuklarla Medine’yi korumak"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "13 yaşında Yermük Savaşı’na katılınca hangi lakabı almıştır?",
+      "options": [
+        "Fursânü Kureyş (Kureyş’in atlısı)",
+        "Seyfullah",
+        "Esedullah",
+        "Zü’n-Nûreyn"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) “Neden kaçmadın?” diye sorunca ne cevap verdi?",
+      "options": [
+        "Seni tanımadığım için",
+        "Suç işlemedim, yol da dar değil",
+        "Babam burada durmamı söyledi",
+        "Ayaklarım yorulduğu için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "İfrîkiyye’de Cercîr’i öldürünce 100.000 dinar ödülü ne yaptı?",
+      "options": [
+        "Tamamını kendi aldı",
+        "Mekke’de ev satın aldı",
+        "Ahiret için askerlere dağıttırdı",
+        "Şam’a gönderdi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Osman’ın (r.a) isteğiyle minberde zaferi nasıl anlattı?",
+      "options": [
+        "Kendi kahramanlığını öne çıkardı",
+        "Komutanı sertçe eleştirdi",
+        "Ganimet miktarını tek tek saydı",
+        "Bir kez bile “Ben yaptım” demedi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "“Ruhbânü’l-leyl, fursânü’n-nehâr” ifadesi ne anlama gelir?",
+      "options": [
+        "Gecenin abidi, gündüzün mücahidi",
+        "Gece tüccarı, gündüz kâtibi",
+        "Gece nöbetçisi, gündüz yolcusu",
+        "Gece şairi, gündüz hatibi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Zübeyr (r.a) Mekke merkezli kaç yıl halifelik?",
+      "options": [
+        "2 yıl (Hicri 63-65)",
+        "9 yıl (Hicri 63-73)",
+        "20 yıl (Hicri 53-73)",
+        "1 yıl (Hicri 72-73)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kuşatmada bir avuç askeri kalmışken 200 Habeşliyi neden kovdu?",
+      "options": [
+        "Yiyecek erzak kalmadığı için",
+        "Savaştan korktukları için",
+        "Hz. Osman’a (r.a) dil uzattıkları",
+        "Ücretlerini yüksek bulduğu için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "97 yaşındaki annesi Hz. Esmâ (r.a) son vedada ne çıkarttırdı?",
+      "options": [
+        "Kılıcını",
+        "Sarığını",
+        "Ayakkabısını",
+        "Üzerindeki zırhı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "“Bedenimi teşhir ederler” endişesine annesi ne cevap verdi?",
+      "options": [
+        "Kurban koçun derisi yüzülmüş ne!",
+        "O halde hemen teslim ol",
+        "Mekke’den gizlice ayrıl",
+        "Haccâc’la anlaşma yap"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kâbe’yi mancınıkla döven zalim komutan kimdir?",
+      "options": [
+        "Ebû Cehil",
+        "Haccâc b. Yûsuf",
+        "Mervân b. Hakem",
+        "Ebrehe"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Haccâc’ın komutanı Târık b. Amr onun savaşı için ne demiştir?",
+      "options": [
+        "Kısa sürede teslim oldu",
+        "Sadece savunma yaptı",
+        "Analar onun gibi aslan doğurmadı",
+        "Mekke’yi terk edip gitti"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Esmâ (r.a) oğlunun başsız bedeni önünde hangi sözü söyledi?",
+      "options": [
+        "Keşke teslim olsaydın",
+        "Artık Mekke’de yaşanmaz",
+        "Bu zulüm hiç bitmeyecek",
+        "Bu hatip minberden ne zaman iner?"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
