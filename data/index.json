@@ -535,8 +535,8 @@
       "title": "İnfak Kahramanı Annemiz",
       "videoUrl": "https://www.youtube.com/watch?v=urnNU7TyK90",
       "duration": "01:08:27",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-041.json"
     },
     {
@@ -548,8 +548,8 @@
       "title": "Hala Sultan",
       "videoUrl": "https://www.youtube.com/watch?v=X8MHcUFx-D0",
       "duration": "01:09:04",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-042.json"
     },
     {
@@ -561,8 +561,8 @@
       "title": "İffet Kahramanı",
       "videoUrl": "https://www.youtube.com/watch?v=jI1JXa8B4gY",
       "duration": "01:07:30",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-043.json"
     },
     {
@@ -574,8 +574,8 @@
       "title": "Vahyin Emin Kâtibi",
       "videoUrl": "https://www.youtube.com/watch?v=hkDHQ-5tUIc",
       "duration": "01:14:04",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-044.json"
     },
     {
@@ -587,8 +587,8 @@
       "title": "Yaşayan Şehit",
       "videoUrl": "https://www.youtube.com/watch?v=MnetEZwPgJ4",
       "duration": "01:11:30",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-045.json"
     },
     {
@@ -600,8 +600,8 @@
       "title": "Evini İslâm’a Açan Yiğit",
       "videoUrl": "https://www.youtube.com/watch?v=fyTO_2fSGFM",
       "duration": "01:15:40",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-046.json"
     },
     {
@@ -613,8 +613,8 @@
       "title": "Âlim Sahabî",
       "videoUrl": "https://www.youtube.com/watch?v=cAqdrDDruaI",
       "duration": "00:57:40",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-047.json"
     },
     {
@@ -639,8 +639,8 @@
       "title": "Peygamber’in Havarisi",
       "videoUrl": "https://www.youtube.com/watch?v=kj_Vmqr6dfI",
       "duration": "01:07:48",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-049.json"
     },
     {
@@ -652,8 +652,8 @@
       "title": "Mescit Güvercini",
       "videoUrl": "https://www.youtube.com/watch?v=gxmBkHpZ8a4",
       "duration": "01:09:50",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-050.json"
     },
     {
