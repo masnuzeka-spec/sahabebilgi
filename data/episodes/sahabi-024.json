@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-024",
+  "episodeNumber": 24,
+  "plateCode": "33",
+  "city": "Mersin",
+  "sahabiName": "Hz. Rümeysâ bint Milhân (r.a)",
+  "title": "Teslimiyet Kahramanı",
+  "videoUrl": "https://www.youtube.com/watch?v=XTFdnyituFw",
+  "questions": [
+    {
+      "question": "Mersin ile Hz. Rümeysâ bint Milhân (r.a) bağı nedir?",
+      "options": [
+        "Kıbrıs’taki kardeşi Ümmü Harâm",
+        "Mersin’de kabrinin bulunması",
+        "Mersin fethine katılması",
+        "Adına cami yaptırılması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Rümeysâ bint Milhân (r.a) daha çok hangi künyeyle bilinir?",
+      "options": [
+        "Ümmü Eymen",
+        "Ümmü Süleym",
+        "Ümmü Seleme",
+        "Ümmü Habîbe"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Rümeysâ’nın (r.a) Kıbrıs’ta metfun kız kardeşi kimdir?",
+      "options": [
+        "Hz. Esmâ bint Ebû Bekir (r.a)",
+        "Hz. Nesîbe (r.a)",
+        "Hz. Ümmü Harâm (r.a)",
+        "Hz. Havle bint Hakîm (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Rümeysâ’nın (r.a) tarihe geçen iki büyük oğlu kimlerdir?",
+      "options": [
+        "Hasan ve Hüseyin (r.a)",
+        "Abdullah ve Zübeyr (r.a)",
+        "Muâz ve Muavviz (r.a)",
+        "Hz. Berâ ve Hz. Enes (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Rümeysâ (r.a) Medine’de hangi kabileye mensuptur?",
+      "options": [
+        "Neccâroğulları (Benî Neccâr)",
+        "Selemeoğulları",
+        "Evs kabilesi",
+        "Kureyş kabilesi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İlk eşi Mâlik b. Nadr iman edince ona nasıl tepki verdi?",
+      "options": [
+        "O da hemen Müslüman oldu",
+        "Öfkelenip Şam’a giderek terk etti",
+        "Medine’de yeni ev yaptırdı",
+        "Mekke’ye hicret etti"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Talha (r.a) evlenmek isteyince ne mehir istemiştir?",
+      "options": [
+        "Yüz deve",
+        "Bin dinar altın",
+        "Müslüman olmasını",
+        "Beyruhâ hurma bahçesini"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Medinelilerin “en hayırlı mehir” dediği mehir hangisidir?",
+      "options": [
+        "500 dirhem gümüş",
+        "Bir demir yüzük",
+        "Bir hurma bahçesi",
+        "Hz. Ebû Talha’nın (r.a) imanı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Rümeysâ (r.a) 10 yaşındaki oğlu Hz. Enes’i (r.a) ne yaptı?",
+      "options": [
+        "Hz. Muhammed’e (s.a.v) teslim etti",
+        "Şam kervanına çırak verdi",
+        "Mekke’ye ilim için gönderdi",
+        "Okçuluk talimine yazdırdı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) 10 yaşındaki Hz. Enes’e (r.a) ne dua etti?",
+      "options": [
+        "Şam valisi olması için",
+        "Ömrü, malı ve nesli bereketlensin",
+        "Büyük bir tüccar olması için",
+        "Kâbe’ye hizmet etmesi için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Enes (r.a) Peygamberin sırrını saklayınca annesi ne dedi?",
+      "options": [
+        "Benden hiçbir şey saklama",
+        "Sadece babana söyle",
+        "Sırrını hiç kimseyle paylaşma",
+        "Yarın bana mutlaka anlat"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Evine 70–80 Suffe ashabı gelince Hz. Rümeysâ (r.a) ne dedi?",
+      "options": [
+        "Yemeğimiz asla yetmez",
+        "Yalnızca beş kişi gelsin",
+        "Komşulardan yemek isteyelim",
+        "Resulullah’ın bir bildiği vardır"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Küçük oğlu Ebû Umeyr’in kuşunun adı neydi?",
+      "options": [
+        "Nugayr",
+        "Hüdhüd",
+        "Gârib",
+        "Bülbül"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Oğlu Ebû Umeyr vefat edince eşine haberi ne zaman verdi?",
+      "options": [
+        "Eşi kapıdan girer girmez",
+        "Sabah namazı vaktinde",
+        "Üç gün sonra",
+        "Cenaze defnedildikten sonra"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Oğlu vefat eden gecede Hz. Muhammed (s.a.v) nasıl dua etti?",
+      "options": [
+        "Allah sabrınızı artırsın",
+        "Allah size mal bereketi versin",
+        "Allah gecenizi bereketli kılsın",
+        "Allah yolculuğunuzu kolaylaştırsın"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "O geceden doğan bebeğe Hz. Muhammed (s.a.v) hangi adı koydu?",
+      "options": [
+        "Muhammed",
+        "Abdurrahman",
+        "Zeyd",
+        "Abdullah"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Rümeysâ (r.a) Huneyn Savaşı’na yanında neyle katılmıştır?",
+      "options": [
+        "Koynunda sakladığı bir hançerle",
+        "Yalnızca su kırbasıyla",
+        "Uzun bir mızrakla",
+        "İki kılıç kuşanarak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Huneyn’de kaçanlara kızan Hz. Rümeysâ’ya (r.a) ne buyuruldu?",
+      "options": [
+        "Hemen onlara ceza ver",
+        "Sen hayırlarını çoğaltmaya bak",
+        "Medine’ye geri dön",
+        "Kılıcını kınından çıkar"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Rümeysâ bint Milhân (r.a) kaç hadis rivayet etmiştir?",
+      "options": [
+        "5 hadis",
+        "42 hadis",
+        "14 hadis",
+        "179 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) cennette kimin ayak sesini duydu?",
+      "options": [
+        "Hz. Esmâ bint Ebû Bekir’in (r.a)",
+        "Hz. Safiyye’nin (r.a)",
+        "Hz. Ümmü Seleme’nin (r.a)",
+        "Hz. Rümeysâ bint Milhân’ın (r.a)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
