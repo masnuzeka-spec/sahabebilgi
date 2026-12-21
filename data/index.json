@@ -925,8 +925,8 @@
       "title": "Pazarlıksız İman",
       "videoUrl": "https://www.youtube.com/watch?v=4itQqXx0qZE",
       "duration": "01:13:14",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-071.json"
     },
     {
@@ -938,8 +938,8 @@
       "title": "Sarsılmaz Bir Dağ",
       "videoUrl": "https://www.youtube.com/watch?v=jrJDXCpURdQ",
       "duration": "00:56:38",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-072.json"
     },
     {
@@ -951,8 +951,8 @@
       "title": "Kur’an’ın Yücelttiği Sahabî",
       "videoUrl": "https://www.youtube.com/watch?v=VE5Nl4R5Ge8",
       "duration": "01:14:35",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-073.json"
     },
     {
@@ -964,8 +964,8 @@
       "title": "Saadet Asrından Bir Dağ",
       "videoUrl": "https://www.youtube.com/watch?v=O3ipDrHSTDc",
       "duration": "01:05:37",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-074.json"
     },
     {
@@ -977,8 +977,8 @@
       "title": "Hayırların Öncüsü",
       "videoUrl": "https://www.youtube.com/watch?v=b-rEoTWM9gY",
       "duration": "01:11:43",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-075.json"
     },
     {
@@ -990,8 +990,8 @@
       "title": "Arslan Pençesi",
       "videoUrl": "https://www.youtube.com/watch?v=8oiIz2uDUtg",
       "duration": "01:28:30",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-076.json"
     },
     {
@@ -1003,8 +1003,8 @@
       "title": "Dirayet Timsali",
       "videoUrl": "https://www.youtube.com/watch?v=g6xw8p5xzA8",
       "duration": "01:17:27",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-077.json"
     },
     {
@@ -1016,8 +1016,8 @@
       "title": "Küçük Anne",
       "videoUrl": "https://www.youtube.com/watch?v=UroTJJ0V2rs",
       "duration": "00:59:34",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-078.json"
     },
     {
@@ -1029,8 +1029,8 @@
       "title": "Hz. Ömer Gibi Bir Hanım",
       "videoUrl": "https://www.youtube.com/watch?v=mmg3qEytaUU",
       "duration": "01:14:40",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-079.json"
     },
     {
@@ -1042,8 +1042,8 @@
       "title": "Kadisiye’nin Kahramanı",
       "videoUrl": "https://www.youtube.com/watch?v=ZXzhTlFgzyQ",
       "duration": "01:08:18",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-080.json"
     },
     {
@@ -1055,8 +1055,8 @@
       "title": "Büyük İşlerin Adamı",
       "videoUrl": "https://www.youtube.com/watch?v=GZYli3b9RKY",
       "duration": "01:20:58",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-081.json"
     },
     {
@@ -1068,8 +1068,8 @@
       "title": "Nübüvvet Medresesinin Hafızası",
       "videoUrl": "https://www.youtube.com/watch?v=kCdwcX8UX-4",
       "duration": "01:24:42",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-082.json"
     }
   ]
