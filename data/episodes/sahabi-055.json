@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-055",
+  "episodeNumber": 55,
+  "plateCode": "12",
+  "city": "Bingöl",
+  "sahabiName": "Hz. Hüseyin b. Ali (r.a)",
+  "title": "Cennetin Çiçeği",
+  "videoUrl": "https://www.youtube.com/watch?v=nLWzEOhHCqQ",
+  "questions": [
+    {
+      "question": "Hz. Hüseyin (r.a) Kerbelâ’da şehit edildiğinde kaç yaşındaydı?",
+      "options": [
+        "54 yaşındaydı",
+        "45 yaşındaydı",
+        "61 yaşındaydı",
+        "63 yaşındaydı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kerbelâ hadisesi hangi tarih ve günde yaşanmıştır?",
+      "options": [
+        "Hicri 50, Pazartesi",
+        "Hicri 61, 10 Muharrem Cuma",
+        "Hicri 48, 15 Ramazan",
+        "Hicri 65, Aşura Salı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hüseyin (r.a) hangi tarih ve ayda dünyaya gelmiştir?",
+      "options": [
+        "Hicri 1, Ramazan",
+        "Hicri 2, Ramazan",
+        "Hicri 3, Şaban",
+        "Hicri 5, Muharrem"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ali (r.a) oğullarına hangi adı koymak istemişti?",
+      "options": [
+        "Esed",
+        "Seyf",
+        "Gâlib",
+        "Harb"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) torunlarına kimin çocukları gibi ad verdi?",
+      "options": [
+        "Hz. Hârûn’un (a.s)",
+        "Hz. İbrâhim’in (a.s)",
+        "Hz. Dâvûd’un (a.s)",
+        "Hz. Ya‘kûb’un (a.s)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Hüseyin (r.a) için ne buyurmuştur?",
+      "options": [
+        "O Medine’nin en sabırlısıdır",
+        "Hüseyin bendendir, ben Hüseyin’den",
+        "O Kûfe’nin kadısı olacaktır",
+        "O sadece ilimle meşgul olacak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kûfe’de İbn Ziyâd’a karşı sesini yükselten sahabî kimdir?",
+      "options": [
+        "Hz. Enes b. Mâlik (r.a)",
+        "Hz. Ebû Hüreyre (r.a)",
+        "Hz. Zeyd b. Erkam (r.a)",
+        "Hz. Câbir b. Abdullah (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Şam’da Yezîd’e karşı kamçını çek diye haykıran sahabî kimdir?",
+      "options": [
+        "Hz. Saîd b. Zeyd (r.a)",
+        "Hz. Ebû Zerr (r.a)",
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Ebû Berze el-Eslemî (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Fâtıma (r.a) 8 yıllık evliliğine kaç çocuk sığdırmıştır?",
+      "options": [
+        "5 çocuk",
+        "3 çocuk",
+        "4 çocuk",
+        "6 çocuk"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Fâtıma (r.a) küçük Hz. Hüseyin’i (r.a) nereye götürürdü?",
+      "options": [
+        "Mekke’ye Kâbe’ye",
+        "Uhud şehitliğine",
+        "Bedir kuyularına",
+        "Kuba Mescidi’ne"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Evde güreşirlerken Hz. Hüseyin’in (r.a) tarafında kim vardı?",
+      "options": [
+        "Hz. Ali (r.a)",
+        "Hz. Mîkâîl (a.s)",
+        "Hz. Cebrâîl (a.s)",
+        "Hz. Selmân (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Gece süt isteyen çocuklardan önce kime ve neden verildi?",
+      "options": [
+        "Küçük olduğu için Hz. Hüseyin’e",
+        "Daha çok ağladığı için Hüseyin’e",
+        "Büyük olduğu için Hz. Hasan’a",
+        "İlk istediği için Hz. Hasan’a"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Hasan (r.a) hilafeti devrettiğinde kınayanlara ne dedi?",
+      "options": [
+        "Utanmak ateşten hayırlıdır",
+        "Savaşmak bize haram kılındı",
+        "Medine’ye dönmek daha kolaydır",
+        "Bu görev bize ağır geldi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hüseyin’i (r.a) Kerbelâ’ya götüren temel ahlak nedir?",
+      "options": [
+        "Ganimet paylaşımı",
+        "Yaşatmak için yaşama (îsâr)",
+        "Kabile asabiyeti",
+        "Saltanat kurma arzusu"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yolda şair Ferezdak Kûfeliler hakkında Hz. Hüseyin’e ne dedi?",
+      "options": [
+        "Seni kapıda bekliyorlar",
+        "Orduları seninle yola çıktı",
+        "Yürekleri seninle, kılıç Yezîd’le",
+        "Hepsi şehri terk edip gitti"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Kerbelâ’da 6.000 kişilik orduya karşı Hz. Hüseyin kaç kişiydi?",
+      "options": [
+        "30 kişi",
+        "50 kişi",
+        "120 kişi",
+        "72 kişi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kerbelâ’da erkeklerden sağ kurtulan iki isim kimdir?",
+      "options": [
+        "Ömer ve Ali (Zeynelâbidîn)",
+        "Hasan ve Muhassin",
+        "Abbas ve Müslim",
+        "Kâsım ve Abdullah"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hüseyin (r.a) Kerbelâ’ya ailesini neden götürdü?",
+      "options": [
+        "Yolculuğun kısa süreceğini sanması",
+        "Bir kısmı şehit, bir kısmı şahit",
+        "Medine’de kimsenin kalmaması",
+        "Kûfe’de ev hazırlanmış olması"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hüseyin (r.a) Kerbelâ’da kaç mızrak ve ok yarası aldı?",
+      "options": [
+        "10 mızrak, 12 ok yarası",
+        "20 mızrak, 25 ok yarası",
+        "33 mızrak, 34 ok yarası",
+        "40 mızrak, 45 ok yarası"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ümmü Gülsüm (r.a) hangi halife ile evlenmiştir?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Hasan (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-057",
+  "episodeNumber": 57,
+  "plateCode": "80",
+  "city": "Osmaniye",
+  "sahabiName": "Hz. Osman b. Maz‘ûn (r.a)",
+  "title": "Önden Gidenler",
+  "videoUrl": "https://www.youtube.com/watch?v=lmRfZrpFuUg",
+  "questions": [
+    {
+      "question": "Hz. Osman b. Maz‘ûn’u (r.a) özetleyen beş temel kavram nedir?",
+      "options": [
+        "Zühd, ibadet, cihat, hicret, aşk",
+        "Ticaret, kadılık, şiir, ilim, vefa",
+        "Hilafet, fetih, şûra, edep, vefa",
+        "Tefsir, fıkıh, hadis, siyer, zühd"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) kaç yaşında iman edip vefat etti?",
+      "options": [
+        "20’de iman, 35’te vefat",
+        "25’te iman, 40’ta vefat",
+        "30’da iman, 50’de vefat",
+        "18’de iman, 45’te vefat"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) Mekke’nin hangi kabilesindendir?",
+      "options": [
+        "Hâşimoğulları",
+        "Mahzûmoğulları",
+        "Cumahoğulları",
+        "Ümeyyeoğulları"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Cumahoğulları Dârünnedve’de hangi görevi yürütüyordu?",
+      "options": [
+        "Kâbe anahtarını tutmak",
+        "Hacılara su dağıtmak",
+        "Sancağı taşımak",
+        "Eysâr ve Ezlâm (fal okları)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) cahiliyede neyi kendine haram kıldı?",
+      "options": [
+        "İçkiyi",
+        "Ticareti",
+        "Şiiri",
+        "Yolculuğu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn’un (r.a) hanımı ve künyesi nedir?",
+      "options": [
+        "Ümmü Süleym / Ebû Enes",
+        "Havle bint Hakîm / Ebü’s-Sâib",
+        "Esmâ bint Umeys / Ebû Ca‘fer",
+        "Ümmü Seleme / Ebû Seleme"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) Hz. Ömer’in (r.a) neyi olur?",
+      "options": [
+        "Amcasının oğludur",
+        "Süt kardeşidir",
+        "Kayınbiraderidir (Zeyneb’in abisi)",
+        "Eniştesidir"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) kimin vesilesiyle kaçıncı iman etti?",
+      "options": [
+        "Hz. Ali (r.a) ile, 5. kişi",
+        "Hz. Hamza (r.a) ile, 20. kişi",
+        "Hz. Ömer (r.a) ile, 40. kişi",
+        "Hz. Ebû Bekir (r.a) ile, 14. kişi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Birinci Habeşistan hicretinden dönünce kimin himayesine girdi?",
+      "options": [
+        "Velîd b. Muğîre’nin",
+        "Ebû Tâlib’in",
+        "Mut‘im b. Adî’nin",
+        "Ebû Süfyân’ın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) bu himayeyi neden geri iade etti?",
+      "options": [
+        "Mekke’den ayrılmak istediği için",
+        "Müminler ezâdayken rahat edemedi",
+        "Velîd ile ticari anlaşmazlık çıktı",
+        "Medine’ye göç kararı aldığı için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Şair Lebîd b. Rebîa’nın meclisinde hangi sözüne itiraz etti?",
+      "options": [
+        "Kureyş’in üstünlüğü sözüne",
+        "Kâbe’nin kutsallığı sözüne",
+        "Cennet nimeti de yok olur sözüne",
+        "Savaşın kaçınılmazlığı sözüne"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Yumruk yiyip gözü şişince Velîd’e ne cevap verdi?",
+      "options": [
+        "Himayene geri dönüyorum",
+        "Bunu yapanı affetmeyeceğim",
+        "Mekke’yi bugün terk ediyorum",
+        "Öbür gözüm de Allah için hazır"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) hangi ayetin inişine şahit oldu?",
+      "options": [
+        "Nahl Sûresi 90. ayet",
+        "Bakara Sûresi 255. ayet",
+        "Alak Sûresi 1. ayet",
+        "Fetih Sûresi 1. ayet"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Eşi Havle (r.a) Hz. Osman b. Maz‘ûn’u (r.a) neden şikâyet etti?",
+      "options": [
+        "Sürekli sefere çıktığı için",
+        "Gündüz oruç, gece namazla ihmali",
+        "Bütün malını dağıttığı için",
+        "Mekke’ye dönmek istediği için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Ruhbanlık isteyenlere Hz. Muhammed (s.a.v) ne buyurdu?",
+      "options": [
+        "Bu yol en faziletli yoldur",
+        "Yalnızca gençler uygulayabilir",
+        "Ben ruhbanlık için gönderilmedim",
+        "Ayda bir hafta uygulanabilir"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) Bedir’e kiminle birlikte katıldı?",
+      "options": [
+        "Amcasıyla",
+        "Kayınpederiyle",
+        "Sadece tek başına",
+        "Oğlu Sâib ile"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) ne zaman vefat etmiştir?",
+      "options": [
+        "Hicri 2. yılda",
+        "Hicri 5. yılda",
+        "Hicri 8. yılda",
+        "Hicri 10. yılda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Osman b. Maz‘ûn (r.a) Medine’de nereye ilk defnedilen oldu?",
+      "options": [
+        "Uhud eteklerine",
+        "Cennetü’l-Bakî’ye",
+        "Kuba Mescidi yanına",
+        "Hücre-i Saâdet’e"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) kabri kaybolmasın diye başına ne koydu?",
+      "options": [
+        "Bir hurma fidanı",
+        "Yazılı bir levha",
+        "Büyük bir taş",
+        "Bir sancak direği"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Ümmü’l-Alâ’nın rüyasındaki çağlayan ırmak ne diye tabir edildi?",
+      "options": [
+        "Dünyadaki ticaret bereketi",
+        "Medine’deki su kuyuları",
+        "Ailesinin neslinin çoğalması",
+        "Hz. Osman b. Maz‘ûn’un (r.a) ameli"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

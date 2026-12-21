@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-053",
+  "episodeNumber": 53,
+  "plateCode": "18",
+  "city": "Çankırı",
+  "sahabiName": "Hz. Abdullah b. Amr (r.a)",
+  "title": "Bir Ahlak Kahramanı",
+  "videoUrl": "https://www.youtube.com/watch?v=Z_TNesX0EQY",
+  "questions": [
+    {
+      "question": "Hz. Abdullah b. Amr’ın (r.a) hadis rivayetinde farkı nedir?",
+      "options": [
+        "Hadisleri yazarak kaydetmesi",
+        "En uzun ömürlü sahabî olması",
+        "Bütün gazvelere katılması",
+        "Medine kadılığı yapması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Hüreyre (r.a) Hz. Abdullah’ın üstünlüğünü neye bağlar?",
+      "options": [
+        "Benden daha gençti",
+        "O yazardı, ben yazmazdım",
+        "İki dil biliyordu",
+        "Suffa’da daha çok kaldı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hadis yazmayı soran Hz. Abdullah’a (r.a) ne cevap verildi?",
+      "options": [
+        "Sadece namazla ilgili yaz",
+        "Yalnızca ezberle, yazma",
+        "Yaz, bu ağızdan hak çıkar",
+        "Yalnız cuma hutbelerini yaz"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah b. Amr’ın (r.a) hadis sayfalarına adı nedir?",
+      "options": [
+        "Sahîfe-i Kâmile",
+        "Kitâbü’l-Ahkâm",
+        "Mecmûa-i Nebevî",
+        "es-Sahîfetü’s-Sâdıka"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah b. Amr (r.a) hadis sayfalarını kime bıraktı?",
+      "options": [
+        "Mücâhid’e",
+        "Hasan-ı Basrî’ye",
+        "Saîd b. Müseyyeb’e",
+        "İkrime’ye"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Amr’ın (r.a) babası ve dedesi kimlerdir?",
+      "options": [
+        "Velîd b. Muğîre ve Hişâm",
+        "Amr b. Âs ve Âs b. Vâil",
+        "Ebû Cehil ve Hişâm",
+        "Süheyl b. Amr ve Hâris"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Amr (r.a) hangi yılda dünyaya gelmiştir?",
+      "options": [
+        "Miladi 600",
+        "Miladi 608",
+        "Miladi 615",
+        "Miladi 622"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah (r.a) babasına kaç yıldır Müslüman olduğunu dedi?",
+      "options": [
+        "2 yıldır",
+        "3 yıldır",
+        "5 yıldır",
+        "7 yıldır"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah b. Amr (r.a) Arapça dışında hangi dilleri bilirdi?",
+      "options": [
+        "Süryanice ve İbranice",
+        "Farsça ve Rumca",
+        "Habeşçe ve Kıptîce",
+        "Latince ve Yunanca"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Amr (r.a) Suffa’da hangi göreve atandı?",
+      "options": [
+        "Kur’an hâfızlığı gözetmeni",
+        "Hat ve yazı muallimi",
+        "Nöbet ve güvenlik sorumlusu",
+        "Misafir ağırlama görevlisi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Rüyasında bal ve yağ yediğini görmesi nasıl tabir edildi?",
+      "options": [
+        "Dünya ve ahiret zenginliği",
+        "İlim ve ticaret bereketi",
+        "Kur’an ve Tevrat’tan istifade",
+        "Mekke ve Medine sevgisi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah (r.a) ne sebeple babası tarafından şikâyet edildi?",
+      "options": [
+        "Malını tamamen dağıtması",
+        "Savaşlara sürekli katılması",
+        "Şehir dışına yerleşmesi",
+        "Aşırı ibadetle eşini ihmal etmesi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah’a (r.a) en sık kaç günde bir hatim izni verildi?",
+      "options": [
+        "Üç günde bir hatim",
+        "Günde bir hatim",
+        "İki günde bir hatim",
+        "On günde bir hatim"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah’a (r.a) en fazla hangi orucu tutma izni verildi?",
+      "options": [
+        "Her gün aralıksız oruç",
+        "Hz. Dâvûd (a.s) orucu",
+        "Sadece Ramazan orucu",
+        "Ayda yalnızca bir gün oruç"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Amr’ın (r.a) hayatındaki üç temel kavram nedir?",
+      "options": [
+        "Ticaret, siyaset ve seyahat",
+        "Zühd, uzlet ve suskunluk",
+        "İlim, ibadet ve cihat",
+        "Şiir, hitabet ve kadılık"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah (r.a) Sıffîn Savaşı’nda nasıl bir tavır sergiledi?",
+      "options": [
+        "Ön safta sancak taşıdı",
+        "Okçu birliğine komuta etti",
+        "Hakem heyetine başkanlık etti",
+        "Ne kılıç çekti ne de ok attı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Sıffîn’de Hz. Ammâr (r.a) şehit olunca neyi haykırdı?",
+      "options": [
+        "Onu bağî topluluk katledecek",
+        "Savaşı hemen durdurun",
+        "Burası hakem meydanıdır",
+        "Artık Medine’ye dönüyoruz"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hüseyin (r.a) ile Hz. Abdullah’ı (r.a) kim barıştırdı?",
+      "options": [
+        "Hz. İbn Abbas (r.a)",
+        "Hz. Ebû Saîd el-Hudrî (r.a)",
+        "Hz. Câbir b. Abdullah (r.a)",
+        "Hz. Enes b. Mâlik (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Amr (r.a) nerede vefat edip defnedilmiştir?",
+      "options": [
+        "Şam’da Emevî Camii’ne",
+        "Medine’de Cennetü’l-Bakî’ye",
+        "Fustat’ta Amr b. Âs Camii avlusuna",
+        "Mekke’de Muallâ kabristanına"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah’ın (r.a) aktardığı hadiste gerçek muhacir kimdir?",
+      "options": [
+        "Mekke’den Şam’a göç eden",
+        "İlim için uzak diyara giden",
+        "Malını ailesine bırakan",
+        "Allah’ın yasaklarından uzaklaşan"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

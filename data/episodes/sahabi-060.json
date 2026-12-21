@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-060",
+  "episodeNumber": 60,
+  "plateCode": "77",
+  "city": "Yalova",
+  "sahabiName": "Hz. Fedâle b. Ubeyd (r.a)",
+  "title": "Büyük Komutan",
+  "videoUrl": "https://www.youtube.com/watch?v=bd_rjJQQc1w",
+  "questions": [
+    {
+      "question": "Hz. Fedâle b. Ubeyd (r.a) hangi kabileye mensuptur?",
+      "options": [
+        "Ensar, Evs kabilesi",
+        "Kureyş, Hâşimoğulları",
+        "Hazrec, Neccâroğulları",
+        "Gıfâr kabilesi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Fedâle (r.a) Hz. Muhammed’i (s.a.v) ilk nerede gördü?",
+      "options": [
+        "Mekke’de Kâbe’de",
+        "Kuba öncesi odun toplarken",
+        "Bedir kuyularında",
+        "Mescid-i Nebevî’de"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Fedâle b. Ubeyd (r.a) Bedir’e neden katılamamıştır?",
+      "options": [
+        "Hasta olduğu için",
+        "Şam’da seferde olduğu için",
+        "15 yaşından küçük olduğu için",
+        "Annesine baktığı için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Fedâle’nin (r.a) katıldığı ilk büyük gazve hangisidir?",
+      "options": [
+        "Bedir Gazvesi",
+        "Hendek Gazvesi",
+        "Hayber Gazvesi",
+        "Uhud Gazvesi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Rıdvan Biati’nde Hz. Fedâle’nin (r.a) öne çıkan yönü nedir?",
+      "options": [
+        "En genç ve son vefat edenlerden",
+        "Antlaşmayı yazan kâtip olması",
+        "Kureyş elçisi olması",
+        "Sancağı taşıması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Fedâle (r.a) kaç hadis rivayet etmiştir?",
+      "options": [
+        "10 hadis",
+        "50 hadis",
+        "500 hadis",
+        "1.000 hadis"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Fedâle’yi (r.a) anlatan ‘M’ kavramları hangileridir?",
+      "options": [
+        "Mâlik, mîr, mürşid, müftü, meşhur",
+        "Müderris, münşî, müellif, müfessir",
+        "Muvahhit, muhsin, muallim, mücahit",
+        "Müttakî, mütevazı, müsamahalı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebü’d-Derdâ (r.a) Şam kadılığına kimi önerdi?",
+      "options": [
+        "Hz. Muâz b. Cebel’i (r.a)",
+        "Hz. Ubâde b. Sâmit’i (r.a)",
+        "Hz. Ebû Zerr’i (r.a)",
+        "Hz. Fedâle b. Ubeyd’i (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Fedâle (r.a) Şam kadılığını ilk başta neden istemedi?",
+      "options": [
+        "Cihat meydanından ayrılmamak için",
+        "Şam’ın iklimini sevmediği için",
+        "Medine’ye dönmek istediği için",
+        "Yaşı çok ilerlediği için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Fedâle’nin (r.a) rivayetine göre duaya nasıl başlanır?",
+      "options": [
+        "Doğrudan isteği söyleyerek",
+        "Önce hamd, sonra salavat ile",
+        "Sadece istiğfar okuyarak",
+        "Yüksek sesle tekbir getirerek"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Fedâle’nin (r.a) aktardığı hadiste en saadetli kimdir?",
+      "options": [
+        "Çok mal ve mülk biriktiren",
+        "Uzun ömürlü olup seyahat eden",
+        "İslam’a erip kanaatli rızkı olan",
+        "Hiç imtihanla karşılaşmayan"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Fedâle’yi (r.a) 50 yıl cihatta tutan hadis neyi müjdeler?",
+      "options": [
+        "Ganimetin katlanacağını",
+        "Yolculuğun kolaylaşacağını",
+        "Şehirlerin fethini",
+        "Mücahidin amel defteri kapanmaz"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hicri 28’deki Kıbrıs fethine Hz. Fedâle (r.a) kimlerle katıldı?",
+      "options": [
+        "Ebû Zerr, Ebû Eyyûb, Ebü’d-Derdâ",
+        "Hz. Ali, Hz. Ömer, Hz. Talha",
+        "Hz. Hamza, Hz. Mus‘ab, Hz. Zeyd",
+        "Hz. Hâlid, Hz. Sa‘d, Hz. Zübeyr"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Rodos’ta şehit defnedilirken Hz. Fedâle (r.a) neye itiraz etti?",
+      "options": [
+        "Namazın gecikmesine",
+        "Mezarın eğri kazılmasına",
+        "Kefenin rengine",
+        "Kabrin çok derin olmasına"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) oğlu İbrâhim’in kabrini neden düzelttirdi?",
+      "options": [
+        "Su dolmasın diye",
+        "Kıbleye dönsün diye",
+        "Bakanların göz zevkini bozmasın",
+        "Toprak kaymasın diye"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hicri 48–49 İstanbul seferinde donanma kaç parçaydı?",
+      "options": [
+        "300 parça",
+        "500 parça",
+        "1.000 parça",
+        "1.700 parça"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hicri 48–49 İstanbul seferine yaklaşık kaç sahabî katılmıştır?",
+      "options": [
+        "63 sahabî",
+        "12 sahabî",
+        "25 sahabî",
+        "100 sahabî"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Fedâle (r.a) İstanbul seferine hangi yoldan katılmıştır?",
+      "options": [
+        "Anadolu kara yolundan",
+        "Akdeniz, Ege ve Marmara denizinden",
+        "Karadeniz üzerinden",
+        "Trakya kara yolundan"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Fedâle b. Ubeyd (r.a) hangi yılda ve şehirde vefat etti?",
+      "options": [
+        "Hicri 40, Medine’de",
+        "Hicri 48, Kıbrıs’ta",
+        "Hicri 53, Dımaşk (Şam)’ta",
+        "Hicri 60, Fustat’ta"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Medine’den Mısır’a gelen sahabî Hz. Fedâle’ye niçin geldi?",
+      "options": [
+        "Savaş planı istemeye",
+        "Zekât malı teslim etmeye",
+        "Kadı tayini bildirmeye",
+        "Tek bir hadisi doğrulatmaya"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

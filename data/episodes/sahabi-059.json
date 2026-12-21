@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-059",
+  "episodeNumber": 59,
+  "plateCode": "53",
+  "city": "Rize",
+  "sahabiName": "Hz. Nuaymân b. Amr (r.a)",
+  "title": "Sahabîce Mizah",
+  "videoUrl": "https://www.youtube.com/watch?v=A_UChDvJKkk",
+  "questions": [
+    {
+      "question": "Hz. Nuaymân b. Amr’ın (r.a) meşhur lakabı nedir?",
+      "options": [
+        "Mezzâh (Şakacı/Mizahçı)",
+        "Fârûk (Ayıran)",
+        "Seyfullah (Allah’ın Kılıcı)",
+        "Zinnûreyn (İki Nur Sahibi)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Nuaymân b. Amr (r.a) hangi kabile ve kola mensuptur?",
+      "options": [
+        "Kureyş, Hâşimoğulları",
+        "Hazrec, Neccâroğulları",
+        "Evs, Eşheloğulları",
+        "Müzeyne kabilesi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Nuaymân (r.a) kimin vesilesiyle İslam’ı kabul etmiştir?",
+      "options": [
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Ebû Bekir (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Nuaymân (r.a) hangi biatte 75 kişiden biri olarak yer aldı?",
+      "options": [
+        "Rıdvan Biati",
+        "Birinci Akabe Biati",
+        "Fetih Biati",
+        "Son Akabe Biati"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "İçki sebebiyle had uygulanınca Hz. Ömer’i (r.a) kim uyardı?",
+      "options": [
+        "Hz. Muhammed (s.a.v)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Nuaymân’a lanet edenlere ne dedi?",
+      "options": [
+        "Onu Medine’den uzaklaştırın",
+        "O Allah ve Resulünü seviyor",
+        "Bir daha meclise almayın",
+        "Cezasını iki katına çıkarın"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Parası yokken aldığı balı hediye edince parasını kim ödedi?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Muhammed (s.a.v)",
+        "Hz. Osman (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedevînin devesini kesen Hz. Nuaymân (r.a) nereye saklandı?",
+      "options": [
+        "Kuba Mescidi’ne",
+        "Uhud eteklerine",
+        "Hurma bahçesine",
+        "Dubâa bint Zübeyr’in yakınına"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Devesi kesilen bedevîye Hz. Muhammed (s.a.v) ne yaptı?",
+      "options": [
+        "Devesinin bedelini ödedi",
+        "Yeni bir ev bağışladı",
+        "Nuaymân’a hapis verdi",
+        "Bedeviyi Medine’ye yerleştirdi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Medine’deki Ebû Süfyân’a Hz. Nuaymân kendini nasıl tanıttı?",
+      "options": [
+        "Medine’nin kadısı olarak",
+        "Ensar’ın ulusu olarak",
+        "Mescidin görevlisi olarak",
+        "Ordunun komutanı olarak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Busrâ kervanında yemek vermeyen hangi sahabîyi şakayla sattı?",
+      "options": [
+        "Hz. Bilâl’i (r.a)",
+        "Hz. Suheyb’i (r.a)",
+        "Hz. Süveybit b. Harmele’yi (r.a)",
+        "Hz. Habbâb’ı (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Nuaymân (r.a) Hz. Süveybit’i (r.a) şakayla kaça sattı?",
+      "options": [
+        "5 altın dinara",
+        "20 gümüş dirheme",
+        "3 koyuna",
+        "10 yavru deveye"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Şakayla satılan Hz. Süveybit’i (r.a) kim kurtardı?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Zübeyr (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Gözleri görmeyen Mahreme b. Nevfel sopayı kimin başına indirdi?",
+      "options": [
+        "Hz. Nuaymân’ın (r.a)",
+        "Hz. Osman’ın (r.a)",
+        "Hz. Ömer’in (r.a)",
+        "Hz. Ali’nin (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Başı yaralanan Hz. Osman (r.a) Hz. Nuaymân’a ne yaptı?",
+      "options": [
+        "Kısas uygulattı",
+        "Sürgüne gönderdi",
+        "Affedip helalleşmeyi istedi",
+        "Para cezası kesti"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Güldürmek için yalan söyleyen hakkında ne buyurulmuştur?",
+      "options": [
+        "Küçük günah sayılır",
+        "Şakada izin vardır",
+        "Sadece uyarılır",
+        "Üç kez yazıklar olsun"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Sözü iki manada kullanma (tevriye) mizahta nasıldır?",
+      "options": [
+        "Caizdir, kullanılabilir",
+        "Kesinlikle yasaktır",
+        "Yalnız savaşta geçerlidir",
+        "Sadece şiirde kullanılır"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mizahın hayattaki ölçüsü neye benzetilmiştir?",
+      "options": [
+        "Çöldeki yağmura",
+        "Yemekteki tuza",
+        "Gecenin yıldızına",
+        "Ağacın yaprağına"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "İbn Ziyâd’a yöneticilerin en şerlisi hadisini kim okudu?",
+      "options": [
+        "Hz. Enes b. Mâlik (r.a)",
+        "Hz. Ebû Hüreyre (r.a)",
+        "Hz. Âiz b. Amr (r.a)",
+        "Hz. Zeyd b. Erkam (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Nuaymân’dan (r.a) öne çıkan temel ahlaki vasıf nedir?",
+      "options": [
+        "Semahat",
+        "İzzet",
+        "Sadakat",
+        "Muhabbet"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

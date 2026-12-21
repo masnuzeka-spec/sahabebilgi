@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-051",
+  "episodeNumber": 51,
+  "plateCode": "21",
+  "city": "Diyarbakır",
+  "sahabiName": "Hz. Hâlid b. Velîd (r.a)",
+  "title": "Allah’ın Kılıcı",
+  "videoUrl": "https://www.youtube.com/watch?v=iBy31K3GXGI",
+  "questions": [
+    {
+      "question": "Hz. Hâlid b. Velîd’in (r.a) meşhur lakabı nedir?",
+      "options": [
+        "Seyfullah (Allah’ın Kılıcı)",
+        "Esedullah (Allah’ın Aslanı)",
+        "Zinnûreyn (İki Nur Sahibi)",
+        "Emînü’l-Ümme (Ümmetin Emini)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hâlid b. Velîd (r.a) hangi yılda dünyaya gelmiştir?",
+      "options": [
+        "Miladi 571",
+        "Miladi 583",
+        "Miladi 595",
+        "Miladi 600"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "İslam Mekke’de duyulduğunda Hz. Hâlid (r.a) kaç yaşındaydı?",
+      "options": [
+        "18 yaşındaydı",
+        "22 yaşındaydı",
+        "27 yaşındaydı",
+        "35 yaşındaydı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hâlid (r.a) iman öncesi İslam’ın karşısında kaç yıl durdu?",
+      "options": [
+        "10 yıl",
+        "13 yıl",
+        "17 yıl",
+        "20 yıl"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Hâlid (r.a) için ne diye hayıflanırdı?",
+      "options": [
+        "Böyle akıllı biri nasıl iman etmez",
+        "Keşke kılıcını hiç çekmeseydin",
+        "Mekke’de kalıp ticaret yapsaydın",
+        "Neden Bedir’e katılmadın ey Hâlid"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hudeybiye yılında Hz. Hâlid’in (r.a) kalbine iman eken ne oldu?",
+      "options": [
+        "Hudeybiye’de yazılan antlaşma",
+        "Sahabenin kıldığı namazı izlemesi",
+        "Kâbe’de okunan Tâhâ sûresi",
+        "Mekke’deki bir ticaret kervanı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kaza umresinde Hz. Hâlid (r.a) Mekke’de ne yaptı?",
+      "options": [
+        "Evine kapanıp dışarı çıkmadı",
+        "Kâbe’nin içinde gizlendi",
+        "Görmemek için Mekke’den çıktı",
+        "Taif’e elçi olarak yollandı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hâlid b. Velîd (r.a) hicretin kaçıncı yılında iman etti?",
+      "options": [
+        "Hicretin 5. yılında",
+        "Hicretin 6. yılında",
+        "Hicretin 7. yılında",
+        "Hicretin 8. yılında"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kılıcını veren Hz. Hâlid’e (r.a) Hz. Muhammed (s.a.v) ne dedi?",
+      "options": [
+        "Bundan sonra İslam için kullan",
+        "Bu kılıcı mescide emanet bırak",
+        "Kılıcını Hz. Ömer’e (r.a) ver",
+        "Artık sadece ilimle meşgul ol"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hâlid (r.a) kıraatte zorlanınca gençlere ne gerekçe sundu?",
+      "options": [
+        "Gözlerim çok zayıfladı",
+        "Cihattan rahleye zamanım olmadı",
+        "Sesim hastalıktan kısıldı",
+        "Arapça lehçem farklı kaldı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yermük’te Heraklius’un casusu Müslümanları nasıl tarif etti?",
+      "options": [
+        "Geceleri nöbet, gündüzleri ticaret",
+        "Geceleri uyku, gündüzleri talim",
+        "Gecenin ruhbanı, gündüzün mücahidi",
+        "Geceleri meclis, gündüzleri sefer"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Heraklius Suriye’den çekilirken tarihe geçen hangi sözü dedi?",
+      "options": [
+        "Bir gün mutlaka döneceğiz",
+        "Bu orduya karşı durulmaz",
+        "Şam artık bizim değildir",
+        "Elveda Suriye"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ömer (r.a) Yermük’te komutanlığı kime devretti?",
+      "options": [
+        "Hz. Ebû Ubeyde b. Cerrâh’a (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs’a (r.a)",
+        "Hz. Amr b. Âs’a (r.a)",
+        "Hz. Muâz b. Cebel’e (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) Hz. Hâlid’i (r.a) komutanlıktan neden azletti?",
+      "options": [
+        "Savaş planını beğenmediği için",
+        "Zaferi Allah’tan değil ondan bildi",
+        "Humus’a vali atamak istediği için",
+        "Medine’de şûraya çağırdığı için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Âmid (Diyarbakır) fethinde İslam ordusu şehre kaç koldan girdi?",
+      "options": [
+        "İki koldan",
+        "Üç koldan",
+        "Dört koldan",
+        "Beş koldan"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hâlid (r.a) Müslüman olduktan sonra kaç savaşa komuta etti?",
+      "options": [
+        "15 savaşa",
+        "22 savaşa",
+        "28 savaşa",
+        "35 savaşa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Hâlid b. Velîd (r.a) hangi şehirde yatağında vefat etti?",
+      "options": [
+        "Suriye’nin Humus şehrinde",
+        "Mısır’ın Fustat şehrinde",
+        "Irak’ın Kûfe şehrinde",
+        "Hicaz’ın Medine şehrinde"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hasta yatağındaki Hz. Hâlid’i (r.a) ziyaret eden sahabî kimdi?",
+      "options": [
+        "Hz. Ebû Zerr (r.a)",
+        "Hz. Saîd b. Zeyd (r.a)",
+        "Hz. Abdullah b. Mes‘ûd (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hâlid b. Velîd (r.a) vasiyetinde geriye ne mal bıraktı?",
+      "options": [
+        "Yüz deve ve bir bahçe",
+        "Sadece bir zırh ve mızrak",
+        "Bir at ve bir kılıç",
+        "Altın kesesi ve bir ev"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hâlid (r.a) defnedilirken Hz. Saîd’den (r.a) ne istedi?",
+      "options": [
+        "Kılıcını kabrine gömmesini",
+        "Atını yoksullara vermesini",
+        "Üzerine tekbirle dua etmesini",
+        "Kılıcını kabir toprağına sürmesini"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

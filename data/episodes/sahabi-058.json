@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-058",
+  "episodeNumber": 58,
+  "plateCode": "46",
+  "city": "Kahramanmaraş",
+  "sahabiName": "Hz. Ukkâşe b. Mihsan (r.a)",
+  "title": "Cennetin Arkadaşı",
+  "videoUrl": "https://www.youtube.com/watch?v=VmLdr7W07PA",
+  "questions": [
+    {
+      "question": "Hz. Ukkâşe b. Mihsan (r.a) toplam kaç yıl yaşamıştır?",
+      "options": [
+        "44 yıl",
+        "55 yıl",
+        "63 yıl",
+        "70 yıl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ukkâşe (r.a) hangi yılda ve kaç yaşında iman etmiştir?",
+      "options": [
+        "588’de doğdu, 20’sinde",
+        "588’de doğdu, 25’inde",
+        "595’te doğdu, 18’inde",
+        "580’de doğdu, 30’unda"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ukkâşe (r.a) güzelliğiyle hangi sahabîye benzetilmiştir?",
+      "options": [
+        "Hz. Bilâl (r.a)",
+        "Hz. Selmân (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Ebû Zerr (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ukkâşe (r.a) nerede iman edip İslam’a girmiştir?",
+      "options": [
+        "Kâbe avlusunda",
+        "Safa tepesinde",
+        "Mescid-i Nebevî’de",
+        "Dârülerkam’da"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ukkâşe’nin (r.a) imanına vesile olduğu yakınları kimdir?",
+      "options": [
+        "Ebû Sinân ve Ümmü Kays",
+        "Ebû Cehil ve İkrime",
+        "Amr b. Âs ve Hâlid",
+        "Süheyl ve Velîd"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ukkâşe (r.a) hicret edince Mekke’deki evine kim el koydu?",
+      "options": [
+        "Ebû Leheb",
+        "Ebû Cehil",
+        "Ümeyye b. Halef",
+        "Utbe b. Rebîa"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ukkâşe’nin (r.a) katıldığı ilk seriyye hangisidir?",
+      "options": [
+        "Zâtü’s-Selâsil Seriyyesi",
+        "Mûte Seriyyesi",
+        "Nahle (Abdullah b. Cahş)",
+        "Hamrâülesed Seriyyesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir’de kılıcı kırılınca Hz. Muhammed (s.a.v) ona ne uzattı?",
+      "options": [
+        "Yeni bir mızrak",
+        "Bir yay ve ok",
+        "Demir bir kalkan",
+        "Bir değnek (sopa)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Elinde kılıca dönüşen sopaya Hz. Ukkâşe (r.a) ne ad verdi?",
+      "options": [
+        "Avn",
+        "Zülfikâr",
+        "Bettâr",
+        "Samsâme"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Miraç’ta hesapsız cennete girecek müjdelenen sayı kaçtır?",
+      "options": [
+        "10.000 kişi",
+        "70.000 kişi",
+        "100.000 kişi",
+        "50.000 kişi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hesapsız cennete girecek 70.000 kişinin temel vasfı nedir?",
+      "options": [
+        "Sadece gece namazı kılmak",
+        "Mekke’de doğmuş olmak",
+        "Büyü ve uğursuzluğa inanmama",
+        "Bütün malını bağışlamak"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İkinci kişi de dua isteyince Hz. Muhammed (s.a.v) ne buyurdu?",
+      "options": [
+        "Sen de onlardansın",
+        "Yarın tekrar gel",
+        "Önce hicret etmelisin",
+        "Seni bu işte Ukkâşe geçti"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Son buluşmada kısas isteyen Hz. Ukkâşe (r.a) ne yaptı?",
+      "options": [
+        "Kamçıyı atıp sırtını öptü",
+        "Hafifçe omuzuna dokundu",
+        "Kamçıyı Hz. Ali’ye verdi",
+        "Hakkından sessizce vazgeçti"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ukkâşe (r.a) bu kısas örneğini Bedir’de kimden görmüştü?",
+      "options": [
+        "Hz. Sa‘d b. Muâz’dan (r.a)",
+        "Hz. Sevâd b. Gaziyye’den (r.a)",
+        "Hz. Ebû Dücâne’den (r.a)",
+        "Hz. Ammâr b. Yâsir’den (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kısas olayında Hz. Muhammed (s.a.v) Hz. Ukkâşe için ne dedi?",
+      "options": [
+        "O Medine’nin en cesurudur",
+        "O benim sancağımı taşıyacak",
+        "Cennette arkadaşımı görmek isteyen",
+        "O Şam fetihlerinin komutanıdır"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ukkâşe (r.a) hangi yılda ve nerede şehit olmuştur?",
+      "options": [
+        "Hicri 8, Mûte’de",
+        "Hicri 15, Yermük’te",
+        "Hicri 13, Ecnâdeyn’de",
+        "Hicri 11, Necid’de"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ukkâşe’yi (r.a) şehit eden yalancı peygamber kimdir?",
+      "options": [
+        "Tüleyha b. Huveylid",
+        "Müseylemetü’l-Kezzâb",
+        "Esvedü’l-Ansî",
+        "Secâh bint Hâris"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Sonradan iman eden Tüleyha’ya Hz. Ömer (r.a) ne şart koydu?",
+      "options": [
+        "Medine’ye hiç girmemesi",
+        "Komutanlık yok, sadece askerlik",
+        "Sadece vergi toplaması",
+        "Kendi kabilesinde kalması"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "21 yıl sonra iman edip ilk olmayı kaçırdığına ağlayan kimdir?",
+      "options": [
+        "Süheyl b. Amr",
+        "Hâlid b. Velîd",
+        "Afîf b. Amr el-Kindî",
+        "Ebû Süfyân"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Kahramanmaraş’a Hicri 16’da 6.000 kişilik orduyla giren kimdir?",
+      "options": [
+        "Hz. Amr b. Âs (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Ebû Eyyûb (r.a)",
+        "Hz. Hâlid b. Velîd (r.a)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
