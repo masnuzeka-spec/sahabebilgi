@@ -6,7 +6,7 @@ import { initPreviewModal } from "./preview-modal.js";
 const state = {
   episodes: [],
   selectedId: null,
-  filter: "ready",
+  filter: "all",
   search: "",
   onlyUnshared: false,
   sharedMap: getSharedMap(),
@@ -100,7 +100,7 @@ async function init() {
 
   try {
     const catalog = await loadCatalog();
-    state.episodes = catalog.episodes || [];
+    state.episodes = (catalog.episodes || []).slice().sort((a, b) => Number(a.plateCode) - Number(b.plateCode));
     const firstReady = state.episodes.find((e) => e.ready) || state.episodes[0];
     renderSidebar(state, selectEpisode);
     if (firstReady) {

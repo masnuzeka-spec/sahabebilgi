@@ -8,16 +8,16 @@ export function renderSidebar(state, onSelectEpisode) {
   const listEl = document.getElementById("episodeList");
   const q = state.search.trim().toLocaleLowerCase("tr-TR");
 
-  const readyCount = state.episodes.filter((e) => e.ready).length;
-  const pendingCount = state.episodes.length - readyCount;
+  const maleCount = state.episodes.filter((e) => e.gender !== "female").length;
+  const femaleCount = state.episodes.filter((e) => e.gender === "female").length;
 
-  document.getElementById("tabReady").textContent = `Hazır (${readyCount})`;
   document.getElementById("tabAll").textContent = `Tümü (${state.episodes.length})`;
-  document.getElementById("tabPending").textContent = `Sıradaki (${pendingCount})`;
+  document.getElementById("tabMale").textContent = `Erkekler (${maleCount})`;
+  document.getElementById("tabFemale").textContent = `Kadınlar (${femaleCount})`;
 
   const filtered = state.episodes.filter((ep) => {
-    if (state.filter === "ready" && !ep.ready) return false;
-    if (state.filter === "pending" && ep.ready) return false;
+    if (state.filter === "male" && ep.gender === "female") return false;
+    if (state.filter === "female" && ep.gender !== "female") return false;
     if (!q) return true;
     const hay = `${ep.plateCode} ${ep.city} ${ep.sahabiName} ${ep.title}`.toLocaleLowerCase("tr-TR");
     return hay.includes(q);
@@ -54,7 +54,7 @@ export function renderSidebar(state, onSelectEpisode) {
 
     const sub = document.createElement("div");
     sub.className = "ep-sub";
-    sub.textContent = `${ep.city} • ${ep.ready ? `${ep.questionCount} soru` : "Sıradaki grup"}`;
+    sub.textContent = `${ep.city} • ${ep.questionCount} soru`;
 
     meta.append(name, sub);
 
@@ -107,7 +107,6 @@ export function renderMainContent(state, episodeMeta, episodeData, handlers) {
     pills.innerHTML = `
       <span class="stat-pill">Soru: <strong>${episodeData.questions.length}</strong></span>
       <span class="stat-pill">Paylaşılan: <strong>${sharedCount}/${episodeData.questions.length}</strong></span>
-      <span class="stat-pill">Limit: <strong>≤63 / ≤34 kr.</strong></span>
     `;
 
     const unsharedBtn = document.createElement("button");
@@ -141,7 +140,8 @@ export function renderMainContent(state, episodeMeta, episodeData, handlers) {
         const opts = q.options
           .map((o, j) => `${LETTERS[j]}) ${o}${j === q.correctIndex ? " ✓" : ""}`)
           .join("\n");
-        return `Soru ${idx + 1}: ${q.question}\n${opts}`;
+        return `Soru ${idx + 1}: ${q.question}
+${opts}`;
       }).join("\n\n");
       copyText(formatted, copyAllBtn, "20 soru");
     });
