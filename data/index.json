@@ -795,8 +795,8 @@
       "title": "Hanımların Sözcüsü",
       "videoUrl": "https://www.youtube.com/watch?v=9S2YaIjiZEc",
       "duration": "01:12:36",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-061.json"
     },
     {
@@ -808,8 +808,8 @@
       "title": "Şehitlerin Annesi",
       "videoUrl": "https://www.youtube.com/watch?v=d8af5iEICno",
       "duration": "01:10:48",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-062.json"
     },
     {
@@ -821,8 +821,8 @@
       "title": "Asr-ı Saadet’te Bir Anne",
       "videoUrl": "https://www.youtube.com/watch?v=qJTLsG7HCQU",
       "duration": "01:16:04",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-063.json"
     },
     {
@@ -834,8 +834,8 @@
       "title": "Şehitlerin Efendisi",
       "videoUrl": "https://www.youtube.com/watch?v=AQxAK5aLf3s",
       "duration": "01:10:26",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-064.json"
     },
     {
@@ -847,8 +847,8 @@
       "title": "Bedir Şehidi",
       "videoUrl": "https://www.youtube.com/watch?v=eYwb5nJTlYk",
       "duration": "01:04:53",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-065.json"
     },
     {
@@ -860,8 +860,8 @@
       "title": "Âlimlerin İmamı",
       "videoUrl": "https://www.youtube.com/watch?v=47dMjvgekLQ",
       "duration": "01:05:50",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-066.json"
     },
     {
@@ -873,8 +873,8 @@
       "title": "İkinci Halid",
       "videoUrl": "https://www.youtube.com/watch?v=PYu_AJolcJI",
       "duration": "01:07:47",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-067.json"
     },
     {
@@ -886,8 +886,8 @@
       "title": "Allah’ın Seçtiği Muallim",
       "videoUrl": "https://www.youtube.com/watch?v=Rdb_7LF1t1A",
       "duration": "01:05:27",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-068.json"
     },
     {
@@ -899,8 +899,8 @@
       "title": "Takva Mescidi’nin Sahibi",
       "videoUrl": "https://www.youtube.com/watch?v=uZpvJ3whpMU",
       "duration": "01:14:39",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-069.json"
     },
     {
@@ -912,8 +912,8 @@
       "title": "Müezzinlerin Efendisi",
       "videoUrl": "https://www.youtube.com/watch?v=kMQqGvpIzKc",
       "duration": "01:21:54",
-      "ready": false,
-      "questionCount": 0,
+      "ready": true,
+      "questionCount": 20,
       "dataFile": "data/episodes/sahabi-070.json"
     },
     {
