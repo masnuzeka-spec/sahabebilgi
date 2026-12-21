@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-066",
+  "episodeNumber": 66,
+  "plateCode": "13",
+  "city": "Bitlis",
+  "sahabiName": "Hz. Muâz b. Cebel (r.a)",
+  "title": "Âlimlerin İmamı",
+  "videoUrl": "https://www.youtube.com/watch?v=47dMjvgekLQ",
+  "questions": [
+    {
+      "question": "Bitlis’in Ahlat ilçesinde kabri nispet edilen oğlu kimdir?",
+      "options": [
+        "Abdurrahman b. Muâz",
+        "Abdullah b. Muâz",
+        "Sâib b. Muâz",
+        "Enes b. Muâz"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muâz b. Cebel (r.a) kaç yaşında iman edip şehit oldu?",
+      "options": [
+        "15’te iman, 60’ta vefat",
+        "18’de iman, 35’te şehit",
+        "25’te iman, 50’de şehit",
+        "20’de iman, 70’te vefat"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muâz b. Cebel (r.a) nerede ve hangi salgında şehit oldu?",
+      "options": [
+        "Mısır’da kıtlıkta",
+        "Yemen’de savaşta",
+        "Ürdün’de Amvâs Tâunu’nda",
+        "Medine’de humma hastalığında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "35 yıllık ömrünü bereketlendiren 5 temel kavramdan üçü nedir?",
+      "options": [
+        "Şiir, ticaret ve hitabet",
+        "Hilafet, fetih ve şûra",
+        "Tefsir, siyer ve zühd",
+        "İman, ihsan ve istikamet"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Putunu helaya atarak imanına vesile olduğu sahabî kimdir?",
+      "options": [
+        "Hz. Amr b. Cemûh (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Üseyd b. Hudayr (r.a)",
+        "Hz. Ebû Eyyûb (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Arkadaşlarına imanı takviye etmek için hangi sözü söylerdi?",
+      "options": [
+        "Gelin şiir okuyalım",
+        "Gelin bir saat oturup iman edelim",
+        "Gelin ticarete çıkalım",
+        "Gelin yarın buluşalım"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Oğluna ihsan şuuruyla ilgili hangi öğüdü vermiştir?",
+      "options": [
+        "Çok konuş, az dinle",
+        "Mal biriktir, rahat yaşa",
+        "Dilini az, kalbini çok çalıştır",
+        "Sadece kitap oku, sus"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Muâz’ın (r.a) ellerini neden öptü?",
+      "options": [
+        "Güzel yazı yazdığı için",
+        "Savaşta yaralandığı için",
+        "Kılıç ustası olduğu için",
+        "Tarlada çalışıp nasırlaştığı için"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onu ümmet içinde hangi yönüyle övdü?",
+      "options": [
+        "Helali ve haramı en iyi bilen",
+        "En gür sesli müezzin",
+        "En hızlı kâtip",
+        "En zengin tüccar"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kıyamet günü âlimlerin neresinde yürüyeceği müjdelenmiştir?",
+      "options": [
+        "En arkalarında",
+        "Bir ok atımı önde",
+        "Yan yana saf halinde",
+        "Şehitlerle birlikte"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muâz b. Cebel (r.a) kaç hadis rivayet etmiştir?",
+      "options": [
+        "42 hadis",
+        "95 hadis",
+        "157 hadis",
+        "310 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Ona öğretilen hadiste dinin zirvesi olarak ne gösterilir?",
+      "options": [
+        "Hac ibadeti",
+        "Zekât vermek",
+        "Oruç tutmak",
+        "Allah yolunda cihat"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Binek terkisinde Allah’ın kulları üzerindeki hakkı ne dendi?",
+      "options": [
+        "O’na kulluk edip şirk koşmamak",
+        "Günde beş vakit sadaka",
+        "Her yıl hacca gitmek",
+        "Sürekli gece namazı kılmak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muâz (r.a) kaç yaşında ve nereye kadı gönderildi?",
+      "options": [
+        "20 yaşında Şam’a",
+        "28 yaşında Yemen’e",
+        "32 yaşında Mısır’a",
+        "25 yaşında Bahreyn’e"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yemen’de hüküm verirken izleyeceği üç kaynak sırası nedir?",
+      "options": [
+        "Örf, kıyas, icmâ",
+        "İçtihat, şûra, sünnet",
+        "Kitap, sünnet, içtihat",
+        "Sünnet, örf, kitap"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) o cihada giderken arkasından ne dedi?",
+      "options": [
+        "Yemen’e geri dön",
+        "Bizi unutma ey Muâz",
+        "Kısa sürede dön",
+        "Gidişinle Medine’yi kararttın"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ömer (r.a) yaralıyken o sağ olsaydı ne yapacağını söyledi?",
+      "options": [
+        "Onu halife tayin edeceğini",
+        "Onu Şam valisi yapacağını",
+        "Onu Yemen’e göndereceğini",
+        "Onu başkumandan yapacağını"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Medine’de hangi büyük âlim sahabî ile kardeş kılınmıştır?",
+      "options": [
+        "Hz. Ebû Hüreyre (r.a)",
+        "Hz. Abdullah b. Mes‘ûd (r.a)",
+        "Hz. İbn Abbâs (r.a)",
+        "Hz. Zeyd b. Sâbit (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Amr (r.a) onu kiminle birlikte Akîleyn saydı?",
+      "options": [
+        "Hz. Ali (r.a) ile",
+        "Hz. Ömer (r.a) ile",
+        "Hz. Ebü’d-Derdâ (r.a) ile",
+        "Hz. Bilâl (r.a) ile"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Ölüm döşeğinde son duasında Allah’tan ne dilemiştir?",
+      "options": [
+        "Uzun bir ömür daha",
+        "Medine’ye dönmeyi",
+        "Oğlunun vali olmasını",
+        "Yalnızca affı ve mağfiretini"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

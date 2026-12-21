@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-065",
+  "episodeNumber": 65,
+  "plateCode": "17",
+  "city": "Çanakkale",
+  "sahabiName": "Hz. Ubeyde b. Hâris (r.a)",
+  "title": "Bedir Şehidi",
+  "videoUrl": "https://www.youtube.com/watch?v=eYwb5nJTlYk",
+  "questions": [
+    {
+      "question": "Hz. Ubeyde b. Hâris’in (r.a) Çanakkale’de anılma sebebi nedir?",
+      "options": [
+        "Âkif’in Çanakkale-Bedir kıyası",
+        "Çanakkale’ye sefer yapması",
+        "Ailesinin orada yaşaması",
+        "Kabrinin orada bulunması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Babası Hâris, Abdülmuttalib ile neyi kazarken hazine buldu?",
+      "options": [
+        "Hicr duvarını",
+        "Zemzem kuyusunu",
+        "Safa tepesini",
+        "Mina yolunu"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ubeyde (r.a) Hz. Muhammed’den (s.a.v) kaç yaş büyüktür?",
+      "options": [
+        "2 yaş büyük",
+        "5 yaş büyük",
+        "10 yaş büyük",
+        "15 yaş büyük"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ubeyde b. Hâris (r.a) kaç yaşında iman edip şehit oldu?",
+      "options": [
+        "20’de iman, 33’te şehit",
+        "30’da iman, 43’te şehit",
+        "40’ta iman, 53’te şehit",
+        "50’de iman, 63’te şehit"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ubeyde b. Hâris (r.a) Mekke’de kiminle kardeş kılındı?",
+      "options": [
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Zeyd b. Hârise (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Ali (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hicret yolunda yılan sokan hangi dostunu sırtında taşıdılar?",
+      "options": [
+        "Hz. Ammâr b. Yâsir’i (r.a)",
+        "Mistah b. Üsâse’yi",
+        "Hz. Suheyb-i Rûmî’yi (r.a)",
+        "Hz. Habbâb b. Eret’i (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Medine’de Ensar’dan hangi sahabî ile kardeş kılınmıştır?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Ebû Eyyûb el-Ensârî (r.a)",
+        "Hz. Umeyr b. Hümâm (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "60 kişilik birlikle komuta ettiği seriyye hangisidir?",
+      "options": [
+        "Seyfü’l-Bahr Seriyyesi",
+        "Harrâr Seriyyesi",
+        "Batn-ı Nahle Seriyyesi",
+        "Râbiğ Seriyyesi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Râbiğ Seriyyesi’nde İslam’ın ikinci sancağını kime vermiştir?",
+      "options": [
+        "Mistah b. Üsâse’ye",
+        "Hz. Hamza’ya (r.a)",
+        "Hz. Ali’ye (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs’a (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Râbiğ Seriyyesi’nde askeri tarihte hangi ilk yaşanmıştır?",
+      "options": [
+        "İlk kale fethedildi",
+        "İslam adına ilk ok atıldı",
+        "İlk deniz seferi yapıldı",
+        "İlk hendek kazıldı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Bedir istişaresinde Ensar adına söz alan sahabî kimdir?",
+      "options": [
+        "Hz. Mikdâd b. Amr (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir mübarezesinde kimlerle birlikte öne çıkmıştır?",
+      "options": [
+        "Ebû Bekir ve Ömer ile",
+        "Avf ve Muâz ile",
+        "Sa‘d ve Zübeyr ile",
+        "Hz. Hamza ve Hz. Ali ile"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir mübarezesinde kiminle çarpışırken ayağından yaralandı?",
+      "options": [
+        "Şeybe b. Rebîa ile",
+        "Utbe b. Rebîa ile",
+        "Velîd b. Utbe ile",
+        "Ebû Cehil ile"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Yaralı halde Hz. Muhammed’e (s.a.v) hangi soruyu sormuştur?",
+      "options": [
+        "Savaşı kazandık mı?",
+        "Burada ölürsem şehit miyim?",
+        "Medine’ye ne zaman döneriz?",
+        "Ganimetten payım olacak mı?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Bedir’de elindeki hurmaları atıp şehit olan kardeşi kimdir?",
+      "options": [
+        "Hz. Avf b. Hâris (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Umeyr b. Hümâm (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ubeyde b. Hâris (r.a) dönüş yolunda nerede vefat etti?",
+      "options": [
+        "Kuba’da",
+        "Uhud’da",
+        "Râbiğ’de",
+        "Safrâ mevkiinde"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed’in (s.a.v) kabrine ilk bizzat indiği kişi kimdir?",
+      "options": [
+        "Hz. Ubeyde b. Hâris (r.a)",
+        "Hz. Hamza (r.a)",
+        "Hz. Osman b. Maz‘ûn (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Yıllar sonra Safrâ’da konaklayan askerler ne fark etmiştir?",
+      "options": [
+        "Bir su kaynağı çıktığını",
+        "Kabrinden gelen güzel kokuyu",
+        "Bir ışık parladığını",
+        "Eski bir sancak direğini"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kur’an’da Bedir Günü hangi isimle anılmıştır?",
+      "options": [
+        "Yevmü’l-Feth",
+        "Yevmü’l-Hicre",
+        "Yevmü’l-Furkan",
+        "Yevmü’l-Biat"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İslam kardeşliğinin beş temel kavramından biri hangisidir?",
+      "options": [
+        "Rekabet",
+        "Üstünlük",
+        "Şöhret",
+        "Beklentisizlik"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

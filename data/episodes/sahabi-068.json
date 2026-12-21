@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-068",
+  "episodeNumber": 68,
+  "plateCode": "66",
+  "city": "Yozgat",
+  "sahabiName": "Hz. Übey b. Ka‘b (r.a)",
+  "title": "Allah’ın Seçtiği Muallim",
+  "videoUrl": "https://www.youtube.com/watch?v=Rdb_7LF1t1A",
+  "questions": [
+    {
+      "question": "Allah’ın adını anarak ona okunmasını emrettiği sûre nedir?",
+      "options": [
+        "Beyyine Sûresi",
+        "Yâsîn Sûresi",
+        "Fetih Sûresi",
+        "Kehf Sûresi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Hz. Übey b. Ka‘b’ı (r.a) nasıl andı?",
+      "options": [
+        "Seyfullah",
+        "Seyyidü’l-Kurrâ",
+        "Emînü’l-Ümme",
+        "Tercümânü’l-Kur’ân"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kur’an’ın en muazzam ayeti sorusuna ne cevap vermiştir?",
+      "options": [
+        "Fâtiha Sûresi",
+        "İhlâs Sûresi",
+        "Âyetü’l-Kürsî",
+        "Amenerrasûlü"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Mescid-i Nebevî’de nafile ibadet ederken kimin sesini duydu?",
+      "options": [
+        "Hz. Bilâl’in (r.a)",
+        "Hz. Ömer’in (r.a)",
+        "Hz. Ali’nin (r.a)",
+        "Cebrail’in (a.s)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Übey b. Ka‘b’ın (r.a) ünlü talebelerinden biri kimdir?",
+      "options": [
+        "Hz. Abdullah b. Abbâs (r.a)",
+        "Hz. Hamza (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İslam öncesi Medine’de hangi özelliğiyle öne çıkıyordu?",
+      "options": [
+        "En büyük kervan sahibiydi",
+        "Okuryazar 12 kişiden biriydi",
+        "Mekke elçisiydi",
+        "Savaş komutanıydı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Übey b. Ka‘b (r.a) kimin vesilesiyle iman etmiştir?",
+      "options": [
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Ensar-Muhacir kardeşliğinde kiminle kardeş kılınmıştır?",
+      "options": [
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Talha b. Ubeydullah (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "40 vahiy kâtibi arasında ona verilen özel görev neydi?",
+      "options": [
+        "Özel mektupları yazıp okumak",
+        "Sadece ganimetleri saymak",
+        "Ordu listelerini tutmak",
+        "Ticaret sözleşmesi yazmak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Sabah namazında bir ayet atlanınca Hz. Muhammed’e ne sordu?",
+      "options": [
+        "Namazı tekrar kılalım mı?",
+        "Bu ayet neshedildi mi?",
+        "Sûre değişti mi?",
+        "Cemaate duyuralım mı?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kur’an’ın toplanması ve çoğaltılmasında nasıl görev aldı?",
+      "options": [
+        "Sadece şahitlik yaptı",
+        "Medine dışından kitap getirdi",
+        "İki heyetin de içinde yer aldı",
+        "Sadece hat yazısını denetledi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer (r.a) teravih imamlığı teklif edince ne şart koştu?",
+      "options": [
+        "Sadece Cuma geceleri kıldırmak",
+        "Yalnızca 10 gün kıldırmak",
+        "Kuba’da imamlık yapmak",
+        "Son 10 gün itikafa çekilmek"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Suffa talebesinin hediye ettiği yayı neden geri vermiştir?",
+      "options": [
+        "Hz. Muhammed (s.a.v) uyardı diye",
+        "Yayın kırık olması yüzünden",
+        "Savaşa gitmeyeceği için",
+        "Talebe geri istediği için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Zekât memurluğunda mal sahibinin en iyi devesini neden almadı?",
+      "options": [
+        "Deve çok yaşlı olduğu için",
+        "Adaletle ne fazla ne eksik diye",
+        "Yolda taşıyamayacağı için",
+        "Başka kabileye gideceği için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Talebelerine adaleti tesis etmenin yolu olarak ne öğütledi?",
+      "options": [
+        "Çok mal biriktirmek",
+        "Sadece susmak",
+        "Boş şeylerden yüz çevirmek",
+        "Şehirden uzaklaşmak"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Sıtma nöbetinde hastalığın alınmamasını neden dilemiştir?",
+      "options": [
+        "İlaç bulunmadığı için",
+        "Evde istirahat etmek için",
+        "İnsanları denemek için",
+        "Günahlara kefaret olsun diye"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Übey b. Ka‘b (r.a) kaç hadis rivayet etmiştir?",
+      "options": [
+        "164 hadis",
+        "44 hadis",
+        "82 hadis",
+        "312 hadis"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hicri 35’te hangi güne kadar yaşayıp ders vermeyi diledi?",
+      "options": [
+        "Pazartesi gününe kadar",
+        "Cuma gününe kadar",
+        "Bayram gününe kadar",
+        "Ramazan ayına kadar"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Übey b. Ka‘b’ın (r.a) cenaze namazını kim kıldırmıştır?",
+      "options": [
+        "Hz. Ömer (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Zeyd b. Sâbit (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bir muallimin yedi vasfından biri olarak hangisi sayılır?",
+      "options": [
+        "Zenginlik",
+        "Şöhret",
+        "Sertlik",
+        "Liyakat"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

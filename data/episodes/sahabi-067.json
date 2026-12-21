@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-067",
+  "episodeNumber": 67,
+  "plateCode": "73",
+  "city": "Şırnak",
+  "sahabiName": "Hz. Ka‘kâ‘ b. Amr (r.a)",
+  "title": "İkinci Halid",
+  "videoUrl": "https://www.youtube.com/watch?v=PYu_AJolcJI",
+  "questions": [
+    {
+      "question": "Hz. Ka‘kâ b. Amr (r.a) hangi unvanla anılmaktadır?",
+      "options": [
+        "İkinci Hâlid",
+        "Seyyidü’l-Kurrâ",
+        "Emînü’l-Ümme",
+        "Zinnûreyn"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ka‘kâ b. Amr (r.a) hangi Arap kabilesine mensuptur?",
+      "options": [
+        "Kureyş",
+        "Temîmoğulları",
+        "Neccâroğulları",
+        "Gıfâr"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Cihat için ne hazırladın sorusuna Hz. Muhammed’e ne dedi?",
+      "options": [
+        "Çokça altın ve zırh",
+        "Yüz kişilik birlik",
+        "Allah ve Resûlüne itaat ve bir at",
+        "Sadece bir kılıç ve kalkan"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ka‘kâ b. Amr (r.a) hicri kaç yılında vefat etmiştir?",
+      "options": [
+        "Hicri 15",
+        "Hicri 23",
+        "Hicri 30",
+        "Hicri 40"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) Yermük’te onun için Hâlid’e ne yazdı?",
+      "options": [
+        "Sesi olan yenilmez, 1000’e bedel",
+        "Sadece geride nöbet tutsun",
+        "Mektupları ona yazdır",
+        "Ordunun mali işlerine baksın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Yermük Savaşı’nda Hz. Hâlid (r.a) ona hangi görevi verdi?",
+      "options": [
+        "Okçu birliği komutanlığı",
+        "Süvari birliği komutanlığı",
+        "İstihbarat başkanlığı",
+        "Ganimet muhafızlığı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kadisiye öncesi Yezdicerd’e giden heyetteki kardeşi kimdir?",
+      "options": [
+        "Nu‘mân b. Mukarrin",
+        "Muğîre b. Şu‘be",
+        "Âsım b. Amr",
+        "Sa‘d b. Ebî Vakkâs"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Kardeşi Âsım b. Amr sırtına konan Pers toprağını ne yaptı?",
+      "options": [
+        "Yolda hemen yere döktü",
+        "Sarayın kapısında bıraktı",
+        "Nehre atıp kurtuldu",
+        "Kadisiye’ye taşıyıp müjde verdi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kadisiye raporunda Hz. Sa‘d (r.a) onun için ne yazmıştır?",
+      "options": [
+        "30 kez dalıp 30 komutanı devirdi",
+        "Sadece kale kuşatmasını yönetti",
+        "Yaralı olduğu için savaşa girmedi",
+        "Yalnızca elçilik görevini yürüttü"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İslam’da cihadın temel tanımı aşağıdakilerden hangisidir?",
+      "options": [
+        "Toprak ve servet toplamak",
+        "İnsan-İslam arası engeli kaldırmak",
+        "Sadece savunma savaşı yapmak",
+        "Diğer kültürleri yok etmek"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Osman’ın (r.a) evi kuşatılınca Hz. Ka‘kâ (r.a) ne önerdi?",
+      "options": [
+        "Şam’a hicret etmesini",
+        "Görevi hemen bırakmasını",
+        "Asileri Medine’den sürüp çıkarmayı",
+        "Mekke’ye mektup yazılmasını"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Osman (r.a) bu teklifine ne cevap vermiştir?",
+      "options": [
+        "Hemen saldırıya geçin",
+        "Gece olmasını bekleyin",
+        "Önce orduyu büyütün",
+        "Savaş mı, asla; kan dökülmesin"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Cemel Vakası’nda Hz. Ali (r.a) onu hangi görevle gönderdi?",
+      "options": [
+        "Barış elçisi olarak",
+        "Öncü süvari olarak",
+        "Sancaktar olarak",
+        "Ganimet memuru olarak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Cemel’de Hz. Âişe (r.a) tarafını neye ikna etmeyi başardı?",
+      "options": [
+        "Medine’ye geri dönmeye",
+        "Sabah namazında birleşip sulha",
+        "Savaşı üç gün ertelemeye",
+        "Hakem heyeti kurmaya"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Cemel’de kurulan barış ortamını kimler bozmuştur?",
+      "options": [
+        "Bizans askerleri",
+        "Medine valisi",
+        "Gece iki yana saldıran fitneciler",
+        "Kervan muhafızları"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Cemel sonrası Hz. Ali (r.a) savaşın galibi için ne dedi?",
+      "options": [
+        "Ordumuz kesin zafer kazandı",
+        "Süvarilerimiz üstün geldi",
+        "Kimse zarar görmedi",
+        "Galip biz değil, komplo kuranlar"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "El-Cezire fetihleri ne zaman ve kimin komutasında yapıldı?",
+      "options": [
+        "Hicri 17’de İyâz b. Ganem ile",
+        "Hicri 10’da Hz. Hamza ile",
+        "Hicri 25’te Amr b. Âs ile",
+        "Hicri 35’te Muâviye ile"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "El-Cezire’ye gelen 6.000 kişilik ordunun kaçta kaçı sahabîydi?",
+      "options": [
+        "Onda biri",
+        "Beşte biri",
+        "Yarısı",
+        "Üçte ikisi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Dil bilmeden bölge halkının İslam’a ısınmasını ne sağladı?",
+      "options": [
+        "Zorla vergi alınması",
+        "Sadece yazılı fermanlar",
+        "Ahlak, emniyet ve adalet duruşu",
+        "Ticaret yollarının kapatılması"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Galibiyet elde edilince zihne, kalbe ve dile ne konulmalıdır?",
+      "options": [
+        "Övünç, gurur ve şöhret",
+        "Korku, şüphe ve sessizlik",
+        "Hırs, rekabet ve hız",
+        "Tesbih, haşyet ve istiğfar"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

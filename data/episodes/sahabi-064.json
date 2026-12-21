@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-064",
+  "episodeNumber": 64,
+  "plateCode": "52",
+  "city": "Ordu",
+  "sahabiName": "Hz. Hamza b. Abdülmuttalib (r.a)",
+  "title": "Şehitlerin Efendisi",
+  "videoUrl": "https://www.youtube.com/watch?v=AQxAK5aLf3s",
+  "questions": [
+    {
+      "question": "Hz. Hamza’yı (r.a) tanımlayan beş temel sıfattan biri nedir?",
+      "options": [
+        "Seyyidü’ş-Şühedâ",
+        "Zinnûreyn",
+        "Emînü’l-Ümme",
+        "Seyfullah"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hamza (r.a) Hz. Muhammed’in (s.a.v) neden süt kardeşidir?",
+      "options": [
+        "Aynı gün doğdukları için",
+        "Süveybe’den süt emdikleri için",
+        "Aynı evde büyüdükleri için",
+        "Amca çocukları oldukları için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hamza’nın (r.a) annesi Hâle tarafından akrabalığı nedir?",
+      "options": [
+        "Hala oğludur",
+        "Dayı oğludur",
+        "Teyze oğludur",
+        "Eniştesidir"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hamza (r.a) diğer amcalar arasında hangi ilk ile anılır?",
+      "options": [
+        "En yaşlı amcası olmasıyla",
+        "Mekke valisi olmasıyla",
+        "Kâbe anahtarını tutmasıyla",
+        "İlk iman eden amca olmasıyla"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Gençliğinde içindeki sıkıntıyı gidermek için neye yöneldi?",
+      "options": [
+        "Ava ve çöllere",
+        "Şiir meclislerine",
+        "Deniz ticaretine",
+        "Mekke meclisine"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hamza (r.a) nübüvvetin kaçıncı yılında iman etmiştir?",
+      "options": [
+        "3. yılında",
+        "6. yılında",
+        "10. yılında",
+        "1. yılında"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hamza’nın (r.a) imanına vesile olan olay nedir?",
+      "options": [
+        "Rüya görmesi",
+        "Bedir’e katılması",
+        "Ebû Cehil’e yayıyla vurması",
+        "Habeşistan’a gitmesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hamza (r.a) Dârülerkam’a girince neye dönüşmüştür?",
+      "options": [
+        "Kervan liderine",
+        "Şair ve hatibe",
+        "Mekke hakemine",
+        "Hakikat avcısına"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ömer (r.a) kılıçla Dârülerkam’a gelince ne demiştir?",
+      "options": [
+        "Şerre geldiyse ben Hamza’yım",
+        "Kapıyı kesinlikle açmayın",
+        "Arka kapıdan çıkalım",
+        "Mekke büyüklerini çağırın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hamza (r.a) hicret ederken Mekke’de kimleri bıraktı?",
+      "options": [
+        "Anne ve babasını",
+        "Eşi Selmâ ve kızı Ümâme’yi",
+        "Üç erkek oğlunu",
+        "Sadece ticaret malını"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hamza’nın (r.a) Mekke ve Medine’deki kardeşleri kimdir?",
+      "options": [
+        "Bilâl / Sa‘d b. Muâz",
+        "Ebû Bekir / Enes b. Mâlik",
+        "Zeyd b. Hârise / Külsûm b. Hidm",
+        "Ali / Ebû Eyyûb el-Ensârî"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hamza (r.a) ilk askeri birlikle nereye komuta etmiştir?",
+      "options": [
+        "Tebük’e",
+        "Mûte’ye",
+        "Hayber’e",
+        "Seyfü’l-Bahr’a"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir’de miğferine nişane olarak ne takmıştır?",
+      "options": [
+        "Deve kuşu tüyü",
+        "Kırmızı sarık",
+        "Beyaz şerit",
+        "Yeşil yaprak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir’de mübarezede kimin karşısına çıkmıştır?",
+      "options": [
+        "Velîd b. Utbe’nin",
+        "Utbe b. Rebîa’nın",
+        "Ebû Cehil’in",
+        "Ümeyye b. Halef’in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hamza (r.a) Uhud meydanına hangi ibadetle çıkmıştır?",
+      "options": [
+        "İtikafta olarak",
+        "Hac ihramıyla",
+        "Oruçlu olarak",
+        "Gece nöbetiyle"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Uhud’da kimi öldürüp tekbir alırken mızrakla şehit oldu?",
+      "options": [
+        "Ebû Süfyân’ı",
+        "Hâlid b. Velîd’i",
+        "İkrime’yi",
+        "Sibâ b. Abdüluzzâ’yı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Vahşî’yi Hz. Hamza’yı (r.a) şehit etmesi için kim tuttu?",
+      "options": [
+        "Hind bint Utbe",
+        "Ebû Leheb",
+        "Safvân b. Ümeyye",
+        "Amr b. Âs"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Uhud’da Hz. Hamza’nın (r.a) cenaze namazı kaç kez kılındı?",
+      "options": [
+        "1 kez",
+        "71 kez",
+        "14 kez",
+        "30 kez"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Uhud’da Hz. Hamza (r.a) kiminle aynı kabre defnedildi?",
+      "options": [
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Sa‘d b. Rebî (r.a)",
+        "Hz. Abdullah b. Cahş (r.a)",
+        "Hz. Hanzala (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Rivayet ettiği tek hadis olan duada Allah’tan ne istenir?",
+      "options": [
+        "Dünya zenginliği",
+        "Uzun ömür",
+        "Savaş ganimeti",
+        "İsm-i Âzam ile en büyük rıza"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

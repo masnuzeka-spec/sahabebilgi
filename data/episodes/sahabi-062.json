@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-062",
+  "episodeNumber": 62,
+  "plateCode": "59",
+  "city": "Tekirdağ",
+  "sahabiName": "Hz. Sümeyrâ bint Kays (r.a)",
+  "title": "Şehitlerin Annesi",
+  "videoUrl": "https://www.youtube.com/watch?v=d8af5iEICno",
+  "questions": [
+    {
+      "question": "Hz. Sümeyra’nın (r.a) kaynaklarda geçen asıl adı nedir?",
+      "options": [
+        "Afrâ bint Ubeyd",
+        "Havle bint Hakîm",
+        "Ümmü Süleym",
+        "Nesîbe bint Ka‘b"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Sümeyra (r.a) Medine’nin hangi ailesine mensuptur?",
+      "options": [
+        "Evs kabilesi",
+        "Neccâroğulları",
+        "Hâşimoğulları",
+        "Benî Selime"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sümeyra’nın (r.a) ilk evliliğinden üç oğlu kimlerdir?",
+      "options": [
+        "Hasan, Hüseyin, Muhsin",
+        "Zeyd, Ca‘fer, Abdullah",
+        "Avf, Muâz, Muavviz",
+        "Enes, Berâ, Sâbit"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sümeyra’nın (r.a) ilk eşi kimdir?",
+      "options": [
+        "Ubeyd b. Sa‘lebe",
+        "Es‘ad b. Zürâre",
+        "Bükeyr b. Yâlîl",
+        "Hâris b. Rifâa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Medine’ye İslam’ı ulaştıran Neccâroğulları sahabîsi kimdir?",
+      "options": [
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Evlerde Suffa’nın bir şubesi olarak neresi gösterilir?",
+      "options": [
+        "Misafir odası",
+        "Evlerin sofraları",
+        "Evlerin avluları",
+        "Kitap köşeleri"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sümeyra (r.a) 13 yıllık Mekke hayatını nasıl öğrendi?",
+      "options": [
+        "Mekke’ye giderek",
+        "Mektup yazışarak",
+        "Muhacir hanımlara hizmet ederek",
+        "Sadece hutbeleri dinleyerek"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sümeyra (r.a) öğrendiklerini oğullarına nasıl aktardı?",
+      "options": [
+        "Uzun vaazlar vererek",
+        "Ezber ödevi vererek",
+        "Komşulara anlattırarak",
+        "Sofrada eşiyle konuşarak"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir’e giderken oğullarına ne tembihlemiştir?",
+      "options": [
+        "Hz. Muhammed’e (s.a.v) iyi bakın",
+        "Kendinize çok dikkat edin",
+        "Ganimet toplamaya çalışın",
+        "Ön saflarda durmayın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir’de mübareze için öne çıkan üç kardeşten hangisi alındı?",
+      "options": [
+        "Avf geri çekildi",
+        "Muavviz küçüklüğünden ayrıldı",
+        "Muâz geri çekildi",
+        "Üçü de savaştı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Bedir’de Muavviz’in yerine mübarezeye kim çıktı?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Abdullah b. Revâha (r.a)",
+        "Hz. Enes b. Mâlik (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir’de iki genç Ebû Cehil’i kime sormuştur?",
+      "options": [
+        "Hz. Ebû Bekir’e (r.a)",
+        "Hz. Ömer’e (r.a)",
+        "Hz. Hamza’ya (r.a)",
+        "Hz. Abdurrahman b. Avf’a (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir’de şehit olan büyük oğlu kimdir?",
+      "options": [
+        "Hz. Avf (r.a)",
+        "Hz. Muâz (r.a)",
+        "Hz. Muavviz (r.a)",
+        "Hz. Âkil (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir dönüşü oğulları annelerine hangi iki müjdeyi verdi?",
+      "options": [
+        "Ganimet ve esir alındığını",
+        "Avf’ın şehadeti ve Ebû Cehil’i",
+        "Mekke’nin fethedildiğini",
+        "Savaşın hiç yapılmadığını"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sümeyra (r.a) Uhud’a evinden kaç kişi uğurlamıştır?",
+      "options": [
+        "2 kişi",
+        "3 kişi",
+        "4 kişi",
+        "5 kişi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Uhud’da şehit haberlerini duyunca ilk neyi sordu?",
+      "options": [
+        "Savaşı kimin kazandığını",
+        "Ganimetlerin ne olduğunu",
+        "Şehitlerin nereye gömüldüğünü",
+        "Hz. Muhammed’in (s.a.v) halini"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Uhud’da Hz. Muhammed’i (s.a.v) sağ görünce ne dedi?",
+      "options": [
+        "Sen sağsın, her dert hafif gelir",
+        "Artık Medine’ye dönelim",
+        "Bütün ailemi kaybettim",
+        "İntikam almadan dönmem"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Uhud sonrası ikinci evliliğini kiminle yapmıştır?",
+      "options": [
+        "Hâris b. Rifâa ile",
+        "Bükeyr b. Yâlîl ile",
+        "Sa‘d b. Muâz ile",
+        "Ebû Talha ile"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sümeyra (r.a) tarihe kaç şehit annesi olarak geçmiştir?",
+      "options": [
+        "3 şehit annesi",
+        "5 şehit annesi",
+        "7 şehit annesi",
+        "4 şehit annesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sümeyra’nın (r.a) örneklediği beş ideal rolden biri nedir?",
+      "options": [
+        "İdeal tüccar",
+        "İdeal kumandan",
+        "İdeal kadı",
+        "İdeal Müslüman muallime"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

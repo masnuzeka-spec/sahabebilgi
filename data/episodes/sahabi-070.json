@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-070",
+  "episodeNumber": 70,
+  "plateCode": "20",
+  "city": "Denizli",
+  "sahabiName": "Hz. Bilâl-i Habeşî (r.a)",
+  "title": "Müezzinlerin Efendisi",
+  "videoUrl": "https://www.youtube.com/watch?v=kMQqGvpIzKc",
+  "questions": [
+    {
+      "question": "Hz. Bilâl-i Habeşî (r.a) kaç yaşında iman edip vefat etti?",
+      "options": [
+        "30’da iman, 60’ta vefat",
+        "20’de iman, 50’de vefat",
+        "25’te iman, 70’te vefat",
+        "40’ta iman, 65’te vefat"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Bilâl’in (r.a) babası ve annesinin adları nelerdir?",
+      "options": [
+        "Yâsir ve Sümeyye",
+        "Rebâh ve Hamâme",
+        "Hâris ve Selmâ",
+        "Ubeyd ve Havle"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Bilâl (r.a) Mekke’de kimin kölesi olarak yaşadı?",
+      "options": [
+        "Ebû Cehil’in",
+        "Ebû Leheb’in",
+        "Ümeyye b. Halef’in",
+        "Velîd b. Muğîre’nin"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İslam’ını ilk günlerde açığa vuran kaç kişiden biridir?",
+      "options": [
+        "3 kişiden",
+        "5 kişiden",
+        "12 kişiden",
+        "7 kişiden"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kızgın taşların altında işkence görürken hangi sözü söyledi?",
+      "options": [
+        "Ehad, Ehad!",
+        "Allahu Ekber!",
+        "Elhamdülillah!",
+        "Sübhanallah!"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) Hz. Bilâl’i (r.a) kaç ukiyyeye azat etti?",
+      "options": [
+        "2 ukiyye",
+        "7 ukiyye",
+        "20 ukiyye",
+        "40 ukiyye"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ömer (r.a) Hz. Ebû Bekir (r.a) ve Hz. Bilâl’i nasıl andı?",
+      "options": [
+        "İki büyük komutan",
+        "İki yakın komşu",
+        "Efendimiz, efendimizi azat etti",
+        "Mekke’nin iki tüccarı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Bilâl’in (r.a) Mekke’deki kardeşi (muâhât) kimdir?",
+      "options": [
+        "Hz. Hamza (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Ammâr (r.a)",
+        "Hz. Ubeyde b. Hâris (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir Savaşı’nın parolası olarak hangi kelime belirlendi?",
+      "options": [
+        "Ehad, Ehad",
+        "Feth, Feth",
+        "Nasr, Nasr",
+        "Hakk, Hakk"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir meydanında Ümeyye b. Halef’e ne olmuştur?",
+      "options": [
+        "Fidye ile serbest kaldı",
+        "Hz. Bilâl (r.a) eliyle öldürüldü",
+        "Mekke’ye kaçmayı başardı",
+        "Medine’de Müslüman oldu"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Zer (r.a) onu kırınca özür için ne yapmıştır?",
+      "options": [
+        "Mektup yazdı",
+        "Deve hediye etti",
+        "Başını kapı eşiğine koydu",
+        "Şam’a yolculuk etti"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İlk ezanın Hz. Bilâl’e (r.a) okutulma sebebi nedir?",
+      "options": [
+        "En gür sese sahip olması",
+        "Arapçasının en fasih olması",
+        "Medine’nin yerlisi olması",
+        "Mekke’de ödediği bedele vefa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Ezanı “eshedü” diye okuması şikâyet edilince ne buyuruldu?",
+      "options": [
+        "Eshedüsü katımızda eşhedüdür",
+        "Başka müezzin seçilsin",
+        "Sadece kamet getirsin",
+        "Önce ders alsın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mekke fethinde Hz. Bilâl (r.a) nerede ezan okumuştur?",
+      "options": [
+        "Safa tepesinde",
+        "Kâbe’nin damında",
+        "Mescid-i Nebevî’de",
+        "Hira mağarasında"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Bilâl (r.a), Hz. Muhammed’den (s.a.v) kaç hadis aktardı?",
+      "options": [
+        "12 hadis",
+        "100 hadis",
+        "44 hadis",
+        "164 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hicri 17’de Hz. Ömer’in (r.a) ricasıyla nerede ilk ezanı okudu?",
+      "options": [
+        "Şam’da",
+        "Mısır’da",
+        "Kûfe’de",
+        "Kudüs’te"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Medine’deki son ezanını kimlerin ricasıyla okumuştur?",
+      "options": [
+        "Hz. Hasan ve Hz. Hüseyin’in (r.a)",
+        "Hz. Ebû Bekir’in (r.a)",
+        "Hz. Osman’ın (r.a)",
+        "Hz. Enes b. Mâlik’in (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Şam’da vefat ederken hanımına ölümü nasıl tanımlamıştır?",
+      "options": [
+        "Ayrılık çok ağır",
+        "Kavuşmak ne tatlı",
+        "Yolculuk çok uzun",
+        "Keşke Medine’de olsaydım"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Cennette ayak seslerinin duyulmasına vesile olan ameli nedir?",
+      "options": [
+        "Her gün oruç tutması",
+        "Yüzlerce köle azat etmesi",
+        "Hep abdestli olup 2 rekât kılması",
+        "Geceleri hiç uyumaması"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Kız istemeye gittiğinde sergilediği temel ahlak nedir?",
+      "options": [
+        "Makamını öne çıkarmak",
+        "Soyuyla övünmek",
+        "Zenginliğini saymak",
+        "Tevazu ve mahviyet göstermek"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

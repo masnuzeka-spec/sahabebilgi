@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-063",
+  "episodeNumber": 63,
+  "plateCode": "39",
+  "city": "Kırklareli",
+  "sahabiName": "Hz. Nesîbe bint Ka‘b (r.a)",
+  "title": "Asr-ı Saadet’te Bir Anne",
+  "videoUrl": "https://www.youtube.com/watch?v=qJTLsG7HCQU",
+  "questions": [
+    {
+      "question": "Hz. Nesîbe bint Ka‘b’ın (r.a) meşhur künyesi nedir?",
+      "options": [
+        "Ümmü Umâre",
+        "Ümmü Süleym",
+        "Ümmü Seleme",
+        "Ümmü Harâm"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Arapçada “Nesîbe” isminin anlamı nedir?",
+      "options": [
+        "Sabırlı olan",
+        "Soyca asil olan",
+        "Yol gösteren",
+        "Cömert olan"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "İkinci Akabe Biatı’na katılan kaç hanım sahabîden biridir?",
+      "options": [
+        "5 hanımdan",
+        "10 hanımdan",
+        "2 hanımdan",
+        "12 hanımdan"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Akabe dönüşü Hz. Muhammed’i (s.a.v) görünce ne dua etti?",
+      "options": [
+        "Malımı bereketlendir",
+        "Ömrümü çok uzat",
+        "Beni Mekke’ye yerleştir",
+        "Kalbimde sevgisini ziyadeleştir"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Nesîbe’nin (r.a) ilk eşi Zeyd b. Âsım’dan iki oğlu kimdir?",
+      "options": [
+        "Abdullah ve Habîb",
+        "Avf ve Muâz",
+        "Hasan ve Hüseyin",
+        "Enes ve Berâ"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir’e gönderdiği hangi oğlu yaşı küçük diye geri çevrildi?",
+      "options": [
+        "Abdullah",
+        "Habîb",
+        "Temîm",
+        "Umâre"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Uhud’a su ve bezle giden Hz. Nesîbe (r.a) ne zaman kılıç aldı?",
+      "options": [
+        "Savaş başlamadan önce",
+        "Okçular tepeye çıkınca",
+        "Hz. Mus‘ab (r.a) şehit olunca",
+        "Savaş bittikten sonra"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Uhud’da Hz. Muhammed’i (s.a.v) korurken kaç yerden yaralandı?",
+      "options": [
+        "3 yerinden",
+        "5 yerinden",
+        "7 yerinden",
+        "13 yerinden"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onun Uhud’daki halini nasıl anlattı?",
+      "options": [
+        "Nereye döndümse Nesîbe oradaydı",
+        "Sadece geride su dağıttı",
+        "Çadırın önünde bekledi",
+        "İlk safta tek başına durdu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Uhud’da Hz. Muhammed’den (s.a.v) tek isteği ne olmuştur?",
+      "options": [
+        "Medine’de bir ev",
+        "Cennette kendisine komşuluk",
+        "Yaralarının hemen iyileşmesi",
+        "Ganimetten pay verilmesi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "“Kur’an hep erkeklerden bahsediyor” sorusuyla hangi ayet indi?",
+      "options": [
+        "Bakara 255. ayet",
+        "Tevbe 109. ayet",
+        "Ahzâb 35. ayet",
+        "Nahl 90. ayet"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hudeybiye’ye katılan dört kadından biri olarak ne sakladı?",
+      "options": [
+        "Bir ok çantası",
+        "Bir kalkan",
+        "Bir zırh",
+        "Evdeki en büyük bıçağı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Müseyleme’ye elçi giden oğlu Habîb (r.a) nasıl şehit edildi?",
+      "options": [
+        "Uzuvları diri diri kesilerek",
+        "Zehir verilerek",
+        "Zindanda aç bırakılarak",
+        "Ok yağmuruna tutularak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Oğlu Habîb’in (r.a) şehadetini duyunca ne demiştir?",
+      "options": [
+        "Keşke elçi gitmeseydi",
+        "Oğlum bu çağın Yahyâ’sı oldu",
+        "Artık savaşa katılmam",
+        "Medine’den ayrılacağım"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yemâme Savaşı’nda yalancı peygamber Müseyleme’yi kim öldürdü?",
+      "options": [
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Abdullah b. Zeyd (r.a)",
+        "Hz. Vahşî (r.a)",
+        "Hz. Ebû Bekir (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer (r.a) altın işlemeli elbiseyi ona neden gönderdi?",
+      "options": [
+        "En yaşlı hanım olduğu için",
+        "Akrabası olduğu için",
+        "Kur’an muallimesi olduğu için",
+        "Uhud’daki vefasına karşılık"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Nesîbe (r.a) ne zaman ve nereye defnedilmiştir?",
+      "options": [
+        "Hicri 13’te Cennetü’l-Bakî’ye",
+        "Hicri 5’te Uhud’a",
+        "Hicri 25’te Şam’a",
+        "Hicri 40’ta Kûfe’ye"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Nafile oruçluyken yanında yemek yenirse ne müjdelenmiştir?",
+      "options": [
+        "Oruç bozulmuş sayılır",
+        "Melekler ona rahmet okur",
+        "İki gün daha oruç tutar",
+        "Yemekten tatması gerekir"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Çocuk terbiyesinde babanın sorumluluğu hangi ayete dayanır?",
+      "options": [
+        "Alak 1. ayet",
+        "Fetih 1. ayet",
+        "Tahrîm 6. ayet",
+        "İhlâs 1. ayet"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Nesîbe (r.a) hangi Medine ailesine mensuptur?",
+      "options": [
+        "Evs kabilesi",
+        "Abdüleşheloğulları",
+        "Benî Selime",
+        "Neccâroğulları"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

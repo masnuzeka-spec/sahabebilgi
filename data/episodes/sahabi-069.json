@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-069",
+  "episodeNumber": 69,
+  "plateCode": "71",
+  "city": "Kırıkkale",
+  "sahabiName": "Hz. Külsûm b. Hidm (r.a)",
+  "title": "Takva Mescidi’nin Sahibi",
+  "videoUrl": "https://www.youtube.com/watch?v=uZpvJ3whpMU",
+  "questions": [
+    {
+      "question": "Hz. Külsûm b. Hidm (r.a) yaklaşık kaç yaşında iman etti?",
+      "options": [
+        "100 yaşında",
+        "40 yaşında",
+        "60 yaşında",
+        "25 yaşında"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Külsûm b. Hidm (r.a) iman ettikten sonra ne kadar yaşadı?",
+      "options": [
+        "10 yıl",
+        "3–4 ay",
+        "5 yıl",
+        "2 yıl"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Külsûm b. Hidm (r.a) Ensar’ın hangi kolundandır?",
+      "options": [
+        "Neccâroğulları",
+        "Benî Selime",
+        "Evs / Avf b. Amr oğulları",
+        "Benî Züreyk"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Külsûm b. Hidm (r.a) kimin vesilesiyle Müslüman oldu?",
+      "options": [
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Bilâl (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) gelmeden önce evini kimlere açmıştır?",
+      "options": [
+        "Muhacir Müslümanlara",
+        "Mekke kervanlarına",
+        "Yemen tüccarlarına",
+        "Kureyş elçilerine"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İbn Hişâm’a göre Hz. Muhammed (s.a.v) evinde kaç gün kaldı?",
+      "options": [
+        "1 gün 1 gece",
+        "4 gün 4 gece",
+        "10 gün 10 gece",
+        "1 ay"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kuba Mescidi için evinin önündeki hangi arsayı bağışladı?",
+      "options": [
+        "Üzüm bağını",
+        "Su kuyusu alanını",
+        "Hurma kuruttukları arsayı",
+        "Deve ahırını"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Kuba Mescidi Tevbe Sûresi 109. ayette nasıl anılır?",
+      "options": [
+        "Nur mescidi",
+        "Hicret mescidi",
+        "Barış mescidi",
+        "Takva üzere kurulan mescit"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kuba Mescidi’nin temeline ilk üç taşı kimler koymuştur?",
+      "options": [
+        "Peygamberimiz, Ebû Bekir, Ömer",
+        "Külsûm, Hamza, Ali",
+        "Ebû Eyyûb, Sa‘d, Muâz",
+        "Bilâl, Zeyd, Sâlim"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kuba Mescidi’nde iki rekât namaz kılmanın sevabı nedir?",
+      "options": [
+        "Bir sadaka sevabı",
+        "Bir umre sevabı",
+        "Bir aylık oruç sevabı",
+        "Bir kurban sevabı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yahudiler evini taşlayınca Hz. Külsûm b. Hidm (r.a) ne yaptı?",
+      "options": [
+        "Evi terk etti",
+        "Medine’ye haber saldı",
+        "Hz. Muhammed’e (s.a.v) kalkan oldu",
+        "Kapıları kilitledi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Bekir’i (r.a) emanet ettiği kölesinin adı nedir?",
+      "options": [
+        "Zeyd",
+        "Sâlim",
+        "Bilâl",
+        "Necîh"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Evinde gözü ağrıyan hangi sahabîye taze hurma ikram etti?",
+      "options": [
+        "Hz. Suheyb-i Rûmî’ye (r.a)",
+        "Hz. Ammâr b. Yâsir’e (r.a)",
+        "Hz. Selmân-ı Fârisî’ye (r.a)",
+        "Hz. Habbâb b. Eret’e (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Cuma sabahı 350 metreyi kaç saatte yürüdü?",
+      "options": [
+        "1 saatte",
+        "4 saatte",
+        "Yarım saatte",
+        "2 saatte"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed’in (s.a.v) ilk Cuma hutbesinin ana konusu nedir?",
+      "options": [
+        "Savaş hazırlığı",
+        "Ticaret kuralları",
+        "Selim niyet ve ahiret",
+        "Mekke’ye dönüş"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Mescid-i Nebevî’nin arsasını 10 dinara kim satın almıştır?",
+      "options": [
+        "Hz. Osman (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Ebû Bekir (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Muâhâtta Hz. Külsûm b. Hidm (r.a) kiminle kardeş kılındı?",
+      "options": [
+        "Hz. Hamza (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kız kardeşi Üneys’in oğlu olan Bedir sahabîsi kimdir?",
+      "options": [
+        "Hz. Sa‘d b. Hayseme (r.a)",
+        "Hz. Hilâl b. Ümeyye (r.a)",
+        "Hz. Abdullah b. Cübeyr (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kıyamete kadar amel defterini açık tutan üç şeyden biri nedir?",
+      "options": [
+        "Çok servet bırakmak",
+        "Büyük bir ev yapmak",
+        "Faydalı ilim ve sadaka-i câriye",
+        "Uzun ömür yaşamak"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Külsûm’ün (r.a) hayatından çıkan temel ilke hangisidir?",
+      "options": [
+        "Karşılık beklemek",
+        "Sayı çokluğuna bakmak",
+        "Sadece sözle yetinmek",
+        "Beklentisiz tohum ekmek"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
