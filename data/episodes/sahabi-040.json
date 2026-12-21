@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-040",
+  "episodeNumber": 40,
+  "plateCode": "45",
+  "city": "Manisa",
+  "sahabiName": "Hz. Sa‘d b. Muâz (r.a)",
+  "title": "Arşı Titreten Adam",
+  "videoUrl": "https://www.youtube.com/watch?v=BCLyMumzs5M",
+  "questions": [
+    {
+      "question": "Manisa ile Hz. Sa‘d b. Muâz (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Şehzadeler şehri, Yesrib Şehzadesi",
+        "Manisa’da kabrinin bulunması",
+        "Manisa fethine katılması",
+        "Adına cami yapılması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İbn Kayyim, Hz. Sa‘d b. Muâz’ı (r.a) hangi unvanla niteledi?",
+      "options": [
+        "Ensar’ın Ömer’i",
+        "Ensar’ın Ebû Bekir’i / Sıddıkı",
+        "Ensar’ın Hâlid’i",
+        "Ensar’ın Bilâl’i"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sa‘d b. Muâz (r.a) Medine’de hangi kabilenin lideriydi?",
+      "options": [
+        "Hazrec kabilesinin",
+        "Kureyş kabilesinin",
+        "Evs (Abdüleşhel) kabilesinin",
+        "Gatafân kabilesinin"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Mus‘ab’ı (r.a) kovmak için gittiği bahçede nasıl iman etti?",
+      "options": [
+        "Kılıç mübarezesini kaybedince",
+        "Mektup okuyunca",
+        "Rüya görünce",
+        "Kur’an tilavetini dinleyince"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "İman edince kavmi Abdüleşheloğullarına ne ilan etti?",
+      "options": [
+        "İman edene dek sizinle konuşmam",
+        "Medine’den ayrılacağım",
+        "Liderliği bırakıyorum",
+        "Ticareti durduruyorum"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Zehebî’nin tercihine göre muhacir kardeşi hangi sahabîdir?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Osman (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Mekke’de Ümeyye b. Halef’e ne söyleyerek onu korkuttu?",
+      "options": [
+        "Kervanına el konulacağını",
+        "Mekke’nin kuşatılacağını",
+        "İlk savaşta öldürüleceğini",
+        "Kâbe’ye alınmayacağını"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir’de Ensar adına kalkıp hangi tarihî sözü söylemiştir?",
+      "options": [
+        "Yalnızca Medine’yi savunuruz",
+        "Mekke’ye kadar yürümeyiz",
+        "Önce anlaşma yapalım",
+        "Kızıldeniz’e dal desen dalarız"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Uhud’da kardeşi Amr şehit olunca haberi kimin vermesini istedi?",
+      "options": [
+        "Hz. Muhammed’in (s.a.v)",
+        "Hz. Ebû Bekir’in (r.a)",
+        "Hz. Ömer’in (r.a)",
+        "Hz. Üseyd b. Hudayr’ın (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Sa‘d b. Muâz (r.a) kaç yıllık iman hayatında arşı titretti?",
+      "options": [
+        "23 yıllık",
+        "6 yıllık",
+        "15 yıllık",
+        "10 yıllık"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hendek’te kol damarından yaralanmasına ne sebep oldu?",
+      "options": [
+        "Kalkanını unutması",
+        "Atından düşmesi",
+        "Acele giydiği zırhın kolu kısa",
+        "Kılıcının kırılması"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Benî Kurayza ihanetini Hz. Muhammed’e (s.a.v) nasıl şifreledi?",
+      "options": [
+        "“Bedir ve Uhud” diyerek",
+        "“Evs ve Hazrec” diyerek",
+        "“Hayber ve Fedek” diyerek",
+        "“Adal ve Kâre” diyerek"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Gatafân’a hurma verme fikri vahiy değil deyince ne söyledi?",
+      "options": [
+        "Onlarla ancak kılıçla konuşuruz",
+        "Yarısını verip anlaşalım",
+        "Kışa kadar bekleyelim",
+        "Kureyş’e elçi gönderelim"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Yaralanınca hangi duayı yaparak canının alınmasını istedi?",
+      "options": [
+        "Mekke’yi görmeden ölmemeyi",
+        "Kurayza cezasını görmeden ölmeme",
+        "Hac yapmadan ölmemeyi",
+        "Şam’ı fethetmeden ölmemeyi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Mescid-i Nebevî kenarında kimin kurduğu çadırda tedavi edildi?",
+      "options": [
+        "Hz. Ümmü Seleme’nin (r.a)",
+        "Hz. Safiyye’nin (r.a)",
+        "Hz. Rufeyde’nin (r.a)",
+        "Hz. Esmâ’nın (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hakem seçilip gelirken Hz. Muhammed (s.a.v) ne buyurdu?",
+      "options": [
+        "Sessizce yerinizde oturun",
+        "Silahlarınızı kuşanıp bekleyin",
+        "Mescide girip dua edin",
+        "Efendiniz için ayağa kalkın"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Benî Kurayza hakkında hangi kitabın hükmüyle karar verdi?",
+      "options": [
+        "Kendi kitapları Tevrat’ın",
+        "Cahiliye örfünün",
+        "Kureyş anlaşmasının",
+        "Bizans kanununun"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Sa‘d b. Muâz’ın (r.a) cenazesine kaç melek iştirak etti?",
+      "options": [
+        "1.000 melek",
+        "70.000 melek",
+        "10.000 melek",
+        "5.000 melek"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kabrini kazarken cennet kokusu duyan sahabî kimdir?",
+      "options": [
+        "Hz. Enes b. Mâlik (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Ebû Saîd el-Hudrî (r.a)",
+        "Hz. Câbir b. Abdullah (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İpek kumaşa hayran olanlara Hz. Muhammed (s.a.v) ne buyurdu?",
+      "options": [
+        "İpek giymek erkeklere helaldir",
+        "Bu kumaş Medine’nin en iyisi",
+        "Kumaşı fakirlere dağıtın",
+        "Sa‘d’ın cennet mendili daha güzel"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

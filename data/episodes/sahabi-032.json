@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-032",
+  "episodeNumber": 32,
+  "plateCode": "40",
+  "city": "Kırşehir",
+  "sahabiName": "Hz. Zeyd b. Hattâb (r.a)",
+  "title": "Ömerce Bir Yiğitlik",
+  "videoUrl": "https://www.youtube.com/watch?v=r3jhK8K7W5c",
+  "questions": [
+    {
+      "question": "Kırşehir ile Hz. Zeyd b. Hattâb (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Gül şehri ve Zeyd’in kokusu",
+        "Kırşehir’de kabrinin bulunması",
+        "Kırşehir fethine katılması",
+        "Kırşehir’de mescit yaptırması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Zeyd b. Hattâb (r.a) Hz. Ömer’in (r.a) nesidir?",
+      "options": [
+        "Amcaoğludur",
+        "İki yaş büyük ağabeyidir",
+        "İki yaş küçük kardeşidir",
+        "Dayıoğludur"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Mensubu olduğu Adîoğullarının Dârünnedve görevi neydi?",
+      "options": [
+        "Kâbe anahtarlığını tutmak",
+        "Hacılara su dağıtmak",
+        "Sefaret (elçilik) görevi",
+        "Savaş sancağını taşımak"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Zeyd b. Hattâb (r.a) kaç yılında dünyaya gelmiştir?",
+      "options": [
+        "571 yılında",
+        "591 yılında",
+        "575 yılında",
+        "582 yılında"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Babası Hattâb ona kimin adından esinlenerek Zeyd adını verdi?",
+      "options": [
+        "Hanîf Zeyd b. Amr b. Nüfeyl’in",
+        "Hz. Zeyd b. Hârise’nin (r.a)",
+        "Hz. Zeyd b. Sâbit’in (r.a)",
+        "Hz. Zeyd b. Erkam’ın (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) iman ettiğinde onu ilk tebrik eden kim oldu?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Ağabeyi Hz. Zeyd b. Hattâb (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Hamza (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ömer (r.a) “Neden önce söylemedin?” deyince ne cevap verdi?",
+      "options": [
+        "Unuttuğum için söylemedim",
+        "Medine’de olduğum için",
+        "Söylesem beni yaşatır mıydın?",
+        "Kureyş’ten çekindiğim için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Zeyd b. Hattâb’ın (r.a) Medine’deki Ensar kardeşi kimdir?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Ebû Eyyûb el-Ensârî (r.a)",
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Ma‘n b. Adî (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Zeyd (r.a) ve kardeşi Hz. Ma‘n (r.a) nasıl vefat etti?",
+      "options": [
+        "Aynı gün Yemâme’de şehit oldu",
+        "Medine’de aynı yıl vefat etti",
+        "Uhud’da birlikte şehit oldu",
+        "Şam’da taun salgınında öldü"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir ganimeti verilince Hz. Zeyd (r.a) ve Hz. Ma‘n ne düşündü?",
+      "options": [
+        "Ganimetin az olduğunu",
+        "Ahiret payımızdan mı eksiliyor?",
+        "Ticarete başlamaları gerektiğini",
+        "Ganimeti Mekke’ye göndermeyi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Uhud’da zırhı parçalanınca Hz. Ömer (r.a) ona ne teklif etti?",
+      "options": [
+        "Geri çekilmesini istedi",
+        "Kendi atını ona verdi",
+        "Kendi zırhını çıkarıp verdi",
+        "Kalkanını ona uzattı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer’in (r.a) zırhını neden giyip hemen geri iade etti?",
+      "options": [
+        "Zırh bedenine dar geldiği için",
+        "Zırh çok ağır olduğu için",
+        "Savaş bittiği için",
+        "Şehadeti daha çok arzuladığı için"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) mecliste kimin akıbetine işaret etmişti?",
+      "options": [
+        "İrtidat eden Reccâl b. Unfuve’nin",
+        "Ebû Cehil’in",
+        "Ümeyye b. Halef’in",
+        "Ebû Leheb’in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) Yemâme komutanlığını teklif edince ne dedi?",
+      "options": [
+        "Ordunun sayısını yetersiz buldu",
+        "Şehadet ahdim var, komutan olmam",
+        "Görevi memnuniyetle kabul etti",
+        "Yalnızca süvari birliğini istedi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yemâme Savaşı’nda Hz. Hâlid b. Velîd (r.a) ona ne görev verdi?",
+      "options": [
+        "Okçuların komutanlığını",
+        "İstihbarat sorumluluğunu",
+        "Muhacirlerin sancağını taşıma",
+        "Ordunun ikmal sorumluluğunu"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Yemâme’de ordu dağılınca Hz. Zeyd (r.a) hangi yeminle saldırdı?",
+      "options": [
+        "Ganimet almadan dönmem",
+        "Akşama kadar su içmem",
+        "Medine’ye haber salmam",
+        "Elebaşını devirmeden konuşmam"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Yemâme’de şehit düşerken sancağı kime emanet etmiştir?",
+      "options": [
+        "Hz. Sâlim’e (r.a)",
+        "Hz. Hâlid b. Velîd’e (r.a)",
+        "Hz. Abdullah b. Ömer’e (r.a)",
+        "Hz. Berâ b. Mâlik’e (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) “İki güzellikte beni geçti” sözüyle neyi dedi?",
+      "options": [
+        "Hicret ve ilimde",
+        "İman ve şehadette",
+        "Zenginlik ve cömertlikte",
+        "Kıraat ve hitabette"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yemâme’de onu şehit edip sonra Müslüman olan kişi kimdir?",
+      "options": [
+        "Hz. Vahşî b. Harb (r.a)",
+        "Hz. İkrime b. Ebû Cehil (r.a)",
+        "Hz. Ebû Meryem (r.a)",
+        "Hz. Süheyl b. Amr (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer (r.a) kimin sözüyle artık Zeyd’e ağlamayacağını dedi?",
+      "options": [
+        "Hz. Ali’nin (r.a)",
+        "Hz. Ebû Bekir’in (r.a)",
+        "Hz. Hassân b. Sâbit’in (r.a)",
+        "Şair Mütemmim b. Nüveyre’nin"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

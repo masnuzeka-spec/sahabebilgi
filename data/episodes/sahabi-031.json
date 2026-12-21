@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-031",
+  "episodeNumber": 31,
+  "plateCode": "64",
+  "city": "Uşak",
+  "sahabiName": "Hz. Mikdâd b. Amr (r.a)",
+  "title": "İslam’ın Süvarisi",
+  "videoUrl": "https://www.youtube.com/watch?v=seG8S1DdYTg",
+  "questions": [
+    {
+      "question": "Uşak ile Hz. Mikdâd b. Amr (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Âşıklar Diyarı ve dava aşkı",
+        "Uşak’ta kabrinin bulunması",
+        "Uşak fethine katılması",
+        "Uşak’ta mescit yaptırması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Mikdâd b. Amr (r.a) tarihte hangi unvanla tanınır?",
+      "options": [
+        "Seyfullah",
+        "İslam’ın Süvarisi",
+        "Emînü’l-Ümme",
+        "Sırru Resûlillah"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Allah’ın sevdiği 4 sahabî hadisinde onunla birlikte kimler var?",
+      "options": [
+        "Ebû Bekir, Ömer ve Osman (r.a)",
+        "Talha, Zübeyr ve Sa‘d (r.a)",
+        "Ali, Selmân ve Ebû Zer (r.a)",
+        "Bilâl, Ammâr ve Suheyb (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Mikdâd b. Amr (r.a) kaç yılında dünyaya gelmiştir?",
+      "options": [
+        "571 yılında",
+        "575 yılında",
+        "595 yılında",
+        "585 yılında"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Mikdâd b. Amr (r.a) aslen hangi kabileden gelmektedir?",
+      "options": [
+        "Behrâ kabilesinden",
+        "Kureyş kabilesinden",
+        "Evs kabilesinden",
+        "Hazrec kabilesinden"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mekke’de onu evlat edinen Esved b. Abdüyağûs kimdir?",
+      "options": [
+        "Ebû Leheb’in kardeşi",
+        "Hz. Muhammed’in (s.a.v) dayıoğlu",
+        "Hz. Ebû Bekir’in (r.a) amcası",
+        "Kâbe’nin anahtar muhafızı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kızı Kerîme’nin nakline göre Hz. Mikdâd (r.a) kaçıncı Müslüman?",
+      "options": [
+        "3. Müslüman",
+        "5. Müslüman",
+        "7. Müslüman",
+        "12. Müslüman"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Mikdâd (r.a) nübüvvetin 6. yılında nereye hicret etti?",
+      "options": [
+        "Medine’ye",
+        "Tâif’e",
+        "Yemen’e",
+        "Habeşistan’a"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Medine’ye hicret ederken hangi sahabî ile kervana katıldı?",
+      "options": [
+        "Hz. Utbe b. Gazvân (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Suheyb-i Rûmî (r.a)",
+        "Hz. Ammâr b. Yâsir (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Mikdâd b. Amr’ın (r.a) ticaret parasıyla aldığı atın adı?",
+      "options": [
+        "Düldül",
+        "Sehbâ",
+        "Kasvâ",
+        "Burak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Mikdâd (r.a) ilk beyaz sancaklardan birini nerede taşıdı?",
+      "options": [
+        "Uhud Savaşı’nda",
+        "Hendek Savaşı’nda",
+        "Harrâr Seriyyesi’nde",
+        "Hayber Fethi’nde"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir öncesi “Sen ve Rabbin git savaş demeyiz” diyen kimdir?",
+      "options": [
+        "Hz. Ömer (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Mikdâd b. Amr (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir Savaşı’ndaki iki Müslüman süvari hangi sahabîlerdir?",
+      "options": [
+        "Hz. Zübeyr ve Hz. Mikdâd (r.a)",
+        "Hz. Ali ve Hz. Hamza (r.a)",
+        "Hz. Ömer ve Hz. Talha (r.a)",
+        "Hz. Hâlid ve Hz. Amr (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onu hangi amcakızı ile evlendirmiştir?",
+      "options": [
+        "Hz. Zeyneb bint Cahş (r.a)",
+        "Hz. Dubâa bint Zübeyr (r.a)",
+        "Hz. Ümmü Hânî (r.a)",
+        "Hz. Fâtıma bint Esed (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Mikdâd’ın (r.a) fakih ve muhaddis olan kızının adı nedir?",
+      "options": [
+        "Ümmü Gülsüm",
+        "Safiyye",
+        "Kerîme",
+        "Âtike"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İdarecilik görevinden dönünce Hz. Muhammed’e (s.a.v) ne dedi?",
+      "options": [
+        "Daha büyük bir bölge istedi",
+        "Görevi ömür boyu sürdürmek istedi",
+        "Maaşının artırılmasını istedi",
+        "Beni bir daha idareci tayin etme"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Erken ödeme karşılığı 10 dinar indirim yapması neden uyarıldı?",
+      "options": [
+        "Faiz hükmüne girdiği için",
+        "Şahit bulundurmadığı için",
+        "Yazılı senet almadığı için",
+        "Borçlu Medineli olmadığı için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) onu hangi fethe 1.000 kişiye bedel komutan attı?",
+      "options": [
+        "Şam fethine",
+        "Mısır fethine",
+        "Kudüs fethine",
+        "İran fethine"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Mikdâd b. Amr (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "12 hadis",
+        "24 hadis",
+        "42 hadis",
+        "84 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hicri 33’te 69 yaşında vefat edince cenazesini kim kıldırdı?",
+      "options": [
+        "Hz. Ali (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Osman (r.a)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-033",
+  "episodeNumber": 33,
+  "plateCode": "50",
+  "city": "Nevşehir",
+  "sahabiName": "Hz. Âtike bint Zeyd (r.a)",
+  "title": "Şehitlerin Hanımı",
+  "videoUrl": "https://www.youtube.com/watch?v=sLtxf4x1CBI",
+  "questions": [
+    {
+      "question": "Nevşehir ile Hz. Âtike bint Zeyd (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Nevşehir-i Dilârâ ve gönül çelen",
+        "Nevşehir’de makamının bulunması",
+        "Nevşehir’e hicret etmesi",
+        "Adına medrese yapılması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Âtike bint Zeyd (r.a) tarihte hangi unvanla anılmaktadır?",
+      "options": [
+        "Zâtü’n-Nitâkayn",
+        "Şehitlerin hanımı",
+        "İslam’ın kalesi",
+        "Müminlerin annesi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Âtike bint Zeyd’in (r.a) hanîf babasının adı nedir?",
+      "options": [
+        "Hattâb b. Nüfeyl",
+        "Varaka b. Nevfel",
+        "Zeyd b. Amr b. Nüfeyl",
+        "Kus b. Sâide"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Âtike bint Zeyd’in (r.a) Aşere-i Mübeşşere’den ağabeyi kim?",
+      "options": [
+        "Hz. Ömer b. Hattâb (r.a)",
+        "Hz. Talha b. Ubeydullah (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Saîd b. Zeyd (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "“Âtike” isminin Arapça anlamı aşağıdakilerden hangisidir?",
+      "options": [
+        "Pâk, iffetli ve cemal sahibi",
+        "Cesur ve cömert hanım",
+        "Sabırlı ve şair hanım",
+        "Bilge ve merhametli anne"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Âtike (r.a) ilk evliliğini hangi sahabî ile yapmıştır?",
+      "options": [
+        "Hz. Zeyd b. Hattâb (r.a)",
+        "Hz. Abdullah b. Ebû Bekir (r.a)",
+        "Hz. Ömer b. Hattâb (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) oğlunun onunla boşanmasını neden istedi?",
+      "options": [
+        "Mehirde anlaşılamadığı için",
+        "Medine dışına taşındığı için",
+        "Cihadı ve cemaati aksattığı için",
+        "Ticareti bıraktığı için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) yeniden evlenmelerine nasıl izin verdi?",
+      "options": [
+        "Şam’a hicret etmeleri şartıyla",
+        "Ticarete dönmesi şartıyla",
+        "Kâtip olması şartıyla",
+        "Cihad ve cemaat sözü vermesiyle"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah b. Ebû Bekir (r.a) hangi kuşatmada yaralanıp öldü?",
+      "options": [
+        "Tâif Kuşatması’nda",
+        "Bedir Savaşı’nda",
+        "Uhud Savaşı’nda",
+        "Hayber Fethi’nde"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "İlk eşi şehit olurken ona bahçe verip hangi sözü almıştır?",
+      "options": [
+        "Medine’den ayrılmaması sözünü",
+        "Kendisinden sonra evlenmeme sözü",
+        "Şiir yazmayı bırakması sözünü",
+        "Ticareti sürdürmesi sözünü"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Evlenmeme sözünde hangi sahabî “Malı iade edip evlen” dedi?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Muâz b. Cebel (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Âtike bint Zeyd’in (r.a) ikinci eşi hangi sahabî olmuştur?",
+      "options": [
+        "Hz. Ömer b. Hattâb (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Hüseyin (r.a)",
+        "Hz. Zeyd b. Hattâb (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ömer (r.a) ile evlenirken öne sürdüğü iki şart neydi?",
+      "options": [
+        "Şiddet yok ve mescit engeli yok",
+        "Mekke’de oturmak ve hacca gitmek",
+        "Yüksek mehir ve ayrı ev",
+        "Ticarete devam ve seyahat izni"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) hançerlendiğinde Hz. Âtike (r.a) neredeydi?",
+      "options": [
+        "Mekke’de hac görevindeydi",
+        "Mescid-i Nebevî’de arka saftaydı",
+        "Evinde hasta yatıyordu",
+        "Şam yolculuğundaydı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Âtike (r.a) dördüncü evliliğini hangi sahabî ile yapmıştır?",
+      "options": [
+        "Hz. Talha b. Ubeydullah (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah b. Ömer (r.a) halası Âtike (r.a) için ne demiştir?",
+      "options": [
+        "Medine’nin en büyük fakihidir",
+        "Ensar’ın en cömert hanımıdır",
+        "En çok hadis aktaran hanımdır",
+        "Şehadet isteyen halamla evlensin"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Âtike bint Zeyd’in (r.a) beşinci ve son eşi kim olmuştur?",
+      "options": [
+        "Hz. Hüseyin (r.a)",
+        "Hz. Hasan (r.a)",
+        "Hz. Muhammed b. Ebû Bekir (r.a)",
+        "Hz. Abdullah b. Zübeyr (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Âtike (r.a) her şehit eşinin ardından neyle tanınmıştır?",
+      "options": [
+        "Sefere bizzat katılmasıyla",
+        "İçli mersiye ve şiirler yazmasıyla",
+        "Mescit inşa ettirmesiyle",
+        "Hadis kitapları yazdırmasıyla"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kadınların mescit hakkı hadisini ondan hangi sahabî aktardı?",
+      "options": [
+        "Hz. Enes b. Mâlik (r.a)",
+        "Hz. Ebû Hüreyre (r.a)",
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Câbir b. Abdullah (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Âtike (r.a) ne zaman vefat edip nereye defnedilmiştir?",
+      "options": [
+        "Yemâme sonrası Şam’a",
+        "Cemel sonrası Basra’ya",
+        "Uhud sonrası Mekke’ye",
+        "Kerbelâ yılı Medine Bakî’ye"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

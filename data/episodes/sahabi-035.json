@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-035",
+  "episodeNumber": 35,
+  "plateCode": "28",
+  "city": "Giresun",
+  "sahabiName": "Hz. Safiyye bint Abdülmuttalib (r.a)",
+  "title": "İslam’ın Kalesi",
+  "videoUrl": "https://www.youtube.com/watch?v=5M_GuFh7QRY",
+  "questions": [
+    {
+      "question": "Hz. Safiyye bint Abdülmuttalib (r.a) hangi unvanla anılır?",
+      "options": [
+        "İslam’ın kalesi",
+        "Şehitlerin hanımı",
+        "Zâtü’n-Nitâkayn",
+        "Sırdaş hanım"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Safiyye (r.a) Hz. Muhammed’in (s.a.v) neyidir?",
+      "options": [
+        "Teyzesidir",
+        "Halasıdır",
+        "Yengesidir",
+        "Sütannesidir"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Safiyye’nin (r.a) annesi Hâle bint Vüheyb kimin akrabası?",
+      "options": [
+        "Hz. Hatice’nin (r.a) kız kardeşi",
+        "Hz. Ebû Bekir’in (r.a) halası",
+        "Hz. Âmine’nin amcakızı",
+        "Hz. Ömer’in (r.a) teyzesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Safiyye’nin (r.a) aynı yıl (567) doğan öz kardeşi kimdir?",
+      "options": [
+        "Ebû Tâlib",
+        "Hz. Abbâs (r.a)",
+        "Ebû Leheb",
+        "Hz. Hamza (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Safiyye (r.a) ikinci evliliğini kimin kardeşiyle yapmıştır?",
+      "options": [
+        "Hz. Hatice’nin (r.a) kardeşi Avvâm",
+        "Hz. Ebû Bekir’in (r.a) kardeşi",
+        "Hz. Ömer’in (r.a) kardeşi",
+        "Hz. Osman’ın (r.a) kardeşi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Safiyye’nin (r.a) Aşere-i Mübeşşere’den olan oğlu kimdir?",
+      "options": [
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Talha b. Ubeydullah (r.a)",
+        "Hz. Abdurrahman b. Avf (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Safiyye’nin (r.a) Yemâme’de şehit olan diğer oğlu kimdir?",
+      "options": [
+        "Abdülkâbe b. Avvâm",
+        "Abdullah b. Zübeyr",
+        "Hz. Sâib b. Avvâm (r.a)",
+        "Urve b. Zübeyr"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Safiyye (r.a) çocuklarını neden zorlu işlere alıştırırdı?",
+      "options": [
+        "Ticareti erken öğrenmeleri için",
+        "Kervan yolculuğuna çıkmaları için",
+        "Akrabalarına yardım etmeleri için",
+        "Büyüyünce zor işlerin adamı olsun"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Safâ Tepesi’nde Hz. Muhammed (s.a.v) adını anıp ne uyardı?",
+      "options": [
+        "Nefsinizi Allah’tan satın alın",
+        "Mekke’den hemen hicret edin",
+        "Ticareti tamamen bırakın",
+        "Kureyş meclisine katılmayın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Safâ davetinde Ebû Leheb’in karşısında kale gibi kim durdu?",
+      "options": [
+        "Hz. Hatice (r.a)",
+        "Hz. Safiyye (r.a)",
+        "Hz. Fâtıma (r.a)",
+        "Hz. Ümmü Eymen (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Safiyye (r.a) oğlu Zübeyr’e (r.a) hangi hanımı istemiştir?",
+      "options": [
+        "Hz. Âtike bint Zeyd’i (r.a)",
+        "Hz. Hafsa bint Ömer’i (r.a)",
+        "Hz. Esmâ bint Ebû Bekir’i (r.a)",
+        "Hz. Ümmü Gülsüm’ü (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Uhud’da şehadet haberi gelince yanına ne alıp cepheye koştu?",
+      "options": [
+        "Su kırbası ve ok",
+        "Kalkan ve zırh",
+        "İlaç ve sargı bezi",
+        "Kefen için iki parça kumaş"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Uhud’da Hz. Hamza’yı (r.a) görmemesi için onu kim durdurdu?",
+      "options": [
+        "Oğlu Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Ömer (r.a)",
+        "Hz. Ebû Bekir (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hamza’nın (r.a) parçalanmış naaşı başında ilk ne dedi?",
+      "options": [
+        "İntikamını mutlaka alacağız",
+        "İnnâ lillâhi ve innâ ileyhi râciûn",
+        "Keşke savaşa gelmeseydin",
+        "Mekke’ye bir daha dönmeyelim"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hendek’te kadınlar ve çocuklar hangi sahabînin evindeydi?",
+      "options": [
+        "Hz. Ebû Eyyûb’un (r.a)",
+        "Hz. Sa‘d b. Muâz’ın (r.a)",
+        "Hz. Hassân b. Sâbit’in (r.a)",
+        "Hz. Enes b. Mâlik’in (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hendek’te kaleye sızan Yahudi casusu neyle etkisiz kıldı?",
+      "options": [
+        "Kılıçla",
+        "Mızrakla",
+        "Ok ve yayla",
+        "Çadır direğiyle"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Casusu surdan aşağı atmasının stratejik amacı neydi?",
+      "options": [
+        "İçeride asker var sanmaları için",
+        "Ganimeti paylaşmak için",
+        "Cepheye işaret vermek için",
+        "Hendeği doldurmak için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "“Yaşlılar cennete giremez” latifesinde ne kastedilmiştir?",
+      "options": [
+        "Sadece gençlerin iman edeceği",
+        "Cennete genç olarak girileceği",
+        "Yaşlıların daha çok dua edeceği",
+        "Cennetin kapılarının dar olduğu"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Safiyye (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "10 hadis",
+        "20 hadis",
+        "3 hadis",
+        "40 hadis"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hicri 20’de 73 yaşında vefat edince cenazesini kim kıldırdı?",
+      "options": [
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

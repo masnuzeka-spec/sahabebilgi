@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-039",
+  "episodeNumber": 39,
+  "plateCode": "19",
+  "city": "Çorum",
+  "sahabiName": "Hz. Amr b. Ma‘dîkerib (r.a)",
+  "title": "Bin Kişiye Bedel Asker",
+  "videoUrl": "https://www.youtube.com/watch?v=0m_Z8eWmEV4",
+  "questions": [
+    {
+      "question": "Hz. Amr b. Ma‘dîkerib (r.a) Çorum’da hangi isimle anılır?",
+      "options": [
+        "Kerebî Gazi",
+        "Süvari Gazi",
+        "Yemenî Baba",
+        "Seyfullah Gazi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Amr b. Ma‘dîkerib’in (r.a) künyesi aşağıdakilerden hangisi?",
+      "options": [
+        "Ebü’l-Heysem",
+        "Ebû Sevr",
+        "Ebû Hafs",
+        "Ebû Eyyûb"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Amr b. Ma‘dîkerib (r.a) aslen nereli ve hangi kabiledendir?",
+      "options": [
+        "Mekkeli, Kureyş kabilesi",
+        "Medineli, Evs kabilesi",
+        "Yemenli, Zübeyd kabilesi",
+        "Tâifli, Sakîf kabilesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Yemen’de hangi iki sahabîyi görüp İslam’ı araştırmaya başladı?",
+      "options": [
+        "Hz. Ömer ve Hz. Hamza (r.a)",
+        "Hz. Zübeyr ve Hz. Talha (r.a)",
+        "Hz. Ebû Bekir ve Hz. Osman (r.a)",
+        "Hz. Hâlid b. Saîd ve Hz. Ali (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "10 kişilik heyetle Medine’ye gelince kimin evinde misafir oldu?",
+      "options": [
+        "Hz. Sa‘d b. Ubâde’nin (r.a)",
+        "Hz. Ebû Eyyûb’un (r.a)",
+        "Hz. Ömer’in (r.a)",
+        "Hz. Abdurrahman b. Avf’ın (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) onunla konuşurken hangi özelliğine şükretti?",
+      "options": [
+        "Çok güzel şiir okumasına",
+        "Kendisinden bile uzun boyuna",
+        "Çok hızlı at sürmesine",
+        "Çok yüksek sesine"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Amr’ın (r.a) rivayet ettiği hadis hangi konuyla ilgilidir?",
+      "options": [
+        "Zekât nisabı hakkında",
+        "Oruç kefareti hakkında",
+        "Hac ve telbiye hakkında",
+        "Miras paylaşımı hakkında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Liderlik zaafıyla hangi yalancı peygamberin tarafında yer aldı?",
+      "options": [
+        "Müseylimetü’l-Kezzâb’ın",
+        "Secâh’ın",
+        "Tuleyha’nın",
+        "Esvedü’l-Ansî’nin"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Esir düşüp pişman olunca meşhur hangi kılıcını hediye etti?",
+      "options": [
+        "Samsâme kılıcını",
+        "Zülfikâr kılıcını",
+        "Bettâr kılıcını",
+        "Hatf kılıcını"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Bekir’in (r.a) huzurunda tövbe ederken kaç yaşındaydı?",
+      "options": [
+        "40-50 yaşlarında",
+        "90-100 yaşlarında",
+        "60-70 yaşlarında",
+        "25-30 yaşlarında"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hatasının kefareti olarak kaç yıl at sırtından inmedi?",
+      "options": [
+        "3 yıl",
+        "5 yıl",
+        "11 yıl",
+        "20 yıl"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bizans’a karşı hangi savaşta bir gözünü kaybedip gazi oldu?",
+      "options": [
+        "Mûte Savaşı’nda",
+        "Tebük Seferi’nde",
+        "Ecnâdeyn Savaşı’nda",
+        "Yermük Savaşı’nda"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kâdisiye’de Hz. Ömer (r.a) onu kiminle bin kişiye bedel saydı?",
+      "options": [
+        "Tuleyha b. Huveylid ile",
+        "Hz. Hâlid b. Velîd (r.a) ile",
+        "Hz. Mikdâd b. Amr (r.a) ile",
+        "Hz. Zübeyr b. Avvâm (r.a) ile"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kâdisiye’de Rüstem alayla toprak atınca ne yapmıştır?",
+      "options": [
+        "Toprağı geri fırlattı",
+        "Cübbesine toplayıp fetih dedi",
+        "Çadırına çekilip dua etti",
+        "Ordusunu geri çekti"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kâdisiye Savaşı’nda Tuleyha ile birlikte hangi görevi üstlendi?",
+      "options": [
+        "Okçuları yönetmeyi",
+        "Köprüleri korumayı",
+        "Sâsânî fillerini etkisiz kılmayı",
+        "İkmal kolunu yönetmeyi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Konuşma yaparken önüne ok düşünce ne tepki vermiştir?",
+      "options": [
+        "Konuşmasını yarıda bıraktı",
+        "Siperin arkasına geçti",
+        "Okçulara karşılık verdirtti",
+        "Atına atlayıp atanı etkisiz kıldı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Amr (r.a), Hz. Sa‘d’ı (r.a) Hz. Ömer’e (r.a) nasıl anlattı?",
+      "options": [
+        "Ana gibi şefkatli, karınca gibi",
+        "Sert mizaçlı ve mesafeli",
+        "Sadece masa başında komutan",
+        "Ganimete çok düşkün biri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Nihâvend’de komutan Nu‘mân (r.a) şehit olunca ne dedi?",
+      "options": [
+        "Ordunun geri çekilmesini istedi",
+        "Dava şahıslara bağlı değil dedi",
+        "Barış elçisi gönderilmesini istedi",
+        "Savaşı yarına erteleyelim dedi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Nihâvend’de yaralanan Hz. Amr (r.a) nerede defnedildi?",
+      "options": [
+        "Çorum merkezde",
+        "Medine Bakî Kabristanı’nda",
+        "İran Rey’e bağlı Rûze köyünde",
+        "Şam Bâbüssağîr’de"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bir beldede vefat eden sahabî kıyamette o beldeye ne olur?",
+      "options": [
+        "Yalnızca şahit olur",
+        "Sadece uzaktan selam verir",
+        "Başka beldeye geçer",
+        "Komutan ve kandil olur"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-036",
+  "episodeNumber": 36,
+  "plateCode": "32",
+  "city": "Isparta",
+  "sahabiName": "Hz. Hafsa bint Ömer (r.a)",
+  "title": "Peygamber’in Nazlı Gülü",
+  "videoUrl": "https://www.youtube.com/watch?v=7a8APUyUWjw",
+  "questions": [
+    {
+      "question": "Isparta ile Hz. Hafsa bint Ömer (r.a) arasındaki bağ nedir?",
+      "options": [
+        "Güller şehri ve Nazlı Gül unvanı",
+        "Isparta’da makamının bulunması",
+        "Isparta’ya hicret etmesi",
+        "Adına medrese yapılması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Âişe (r.a) Hz. Hafsa (r.a) için hangi ifadeyi kullandı?",
+      "options": [
+        "Ümmü’l-Mesâkîn",
+        "Bintü ebîhâ (babasının kızı)",
+        "Zâtü’n-Nitâkayn",
+        "İslam’ın kalesi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hafsa bint Ömer’in (r.a) annesinin adı nedir?",
+      "options": [
+        "Hz. Âtike bint Zeyd (r.a)",
+        "Hz. Fâtıma bint Hattâb (r.a)",
+        "Hz. Zeyneb bint Maz‘ûn (r.a)",
+        "Hz. Ümmü Külsûm (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hafsa’nın (r.a) Medine’de ilk ölen muhacir dayısı kimdir?",
+      "options": [
+        "Hz. Zeyd b. Hattâb (r.a)",
+        "Hz. Saîd b. Zeyd (r.a)",
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Osman b. Maz‘ûn (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Hafsa (r.a) babasıyla birlikte kaç yaşında iman etti?",
+      "options": [
+        "11 yaşında",
+        "7 yaşında",
+        "15 yaşında",
+        "18 yaşında"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hafsa bint Ömer’in (r.a) ilk eşi hangi sahabî olmuştur?",
+      "options": [
+        "Hz. Zeyd b. Hârise (r.a)",
+        "Hz. Huneys b. Huzâfe (r.a)",
+        "Hz. Abdullah b. Cahş (r.a)",
+        "Hz. Ebû Seleme (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "İlk eşi Hz. Huneys (r.a) hangi savaşta yaralanıp vefat etti?",
+      "options": [
+        "Uhud Savaşı’nda",
+        "Hendek Savaşı’nda",
+        "Bedir Savaşı’nda",
+        "Hayber Fethi’nde"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer (r.a) dul kalan kızı Hafsa’yı ilk kime teklif etti?",
+      "options": [
+        "Hz. Ali’ye (r.a)",
+        "Hz. Talha’ya (r.a)",
+        "Hz. Ebû Bekir’e (r.a)",
+        "Hz. Osman’a (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ebû Bekir (r.a) Hz. Ömer’in teklifine neden sükût etti?",
+      "options": [
+        "Peygamber’in (s.a.v) sırrı için",
+        "Medine dışında olduğu için",
+        "Teklifi duymadığı için",
+        "Hz. Hafsa’yı tanımadığı için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hafsa (r.a) Hücre-i Saadet’e kaçıncı eş olarak girmiştir?",
+      "options": [
+        "2. eş olarak",
+        "3. eş olarak",
+        "4. eş olarak",
+        "5. eş olarak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Talak hadisesinde Hz. Cebrail (a.s) onu hangi sıfatla övdü?",
+      "options": [
+        "Çok sadaka veren hanım",
+        "Çok şiir söyleyen hanım",
+        "Çok oruç tutan, çok namaz kılan",
+        "Çok sefere katılan hanım"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bal şerbeti hadisesi üzerine hangi sûrenin ilk ayetleri indi?",
+      "options": [
+        "Nûr Sûresi’nin",
+        "Ahzâb Sûresi’nin",
+        "Mücâdele Sûresi’nin",
+        "Tahrîm Sûresi’nin"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Îlâ hadisesinde kaç gün ayrı kaldı?",
+      "options": [
+        "29 gün",
+        "7 gün",
+        "15 gün",
+        "40 gün"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ömer (r.a) ona hürmeten hangi ifadeyle hitap ederdi?",
+      "options": [
+        "Bintü’l-Fârûk",
+        "Ümmü ebîhâ (babasının anası)",
+        "Seyyidetü’n-Nisâ",
+        "Hârisetü’l-Kur’ân"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Askerlerin cephede kalma süresi için kaç ay işareti verdi?",
+      "options": [
+        "1-2 ay",
+        "6-7 ay",
+        "3-4 ay",
+        "1 yıl"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Bekir döneminde cem edilen Mushaf neden onda kaldı?",
+      "options": [
+        "Mushafı bizzat yazdığı için",
+        "En yaşlı eş olduğu için",
+        "Mekke’de yaşadığı için",
+        "Hz. Ömer’in şehadeti sonrası"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Hafsa’nın (r.a) en meşhur talebesi olan kardeşi kimdir?",
+      "options": [
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Âsım b. Ömer (r.a)",
+        "Hz. Ubeydullah b. Ömer (r.a)",
+        "Hz. Zeyd b. Ömer (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Hafsa bint Ömer (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "30 hadis",
+        "60 hadis",
+        "90 hadis",
+        "120 hadis"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Hafsa bint Ömer (r.a) hangi hicri yılda vefat etmiştir?",
+      "options": [
+        "Hicri 25’te",
+        "Hicri 35’te",
+        "Hicri 45’te",
+        "Hicri 58’de"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Hafsa bint Ömer’in (r.a) cenaze namazını kim kıldırdı?",
+      "options": [
+        "Hz. Ali (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Ebû Hüreyre (r.a)",
+        "Mervân b. Hakem"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

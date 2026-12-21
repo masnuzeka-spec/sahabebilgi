@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-038",
+  "episodeNumber": 38,
+  "plateCode": "29",
+  "city": "Gümüşhane",
+  "sahabiName": "Hz. Abdullah b. Revâha (r.a)",
+  "title": "Peygamber’in Şairi",
+  "videoUrl": "https://www.youtube.com/watch?v=mTVBD5cxw5Q",
+  "questions": [
+    {
+      "question": "Hz. Abdullah b. Revâha (r.a) tarihte hangi unvanla tanınır?",
+      "options": [
+        "Peygamber’in (s.a.v) Şairi",
+        "İslam’ın Süvarisi",
+        "Ensar’ın Sıddıkı",
+        "Arabın Pehlivanı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Revâha (r.a) Medine’de hangi kabiledendir?",
+      "options": [
+        "Evs kabilesinden",
+        "Hazrec kabilesinden",
+        "Kureyş kabilesinden",
+        "Zübeyd kabilesinden"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kimin tilavetini dinleyip “Bu beşer sözü değil” dedi?",
+      "options": [
+        "Hz. Ebû Bekir’in (r.a)",
+        "Hz. Bilâl-i Habeşî’nin (r.a)",
+        "Hz. Mus‘ab b. Umeyr’in (r.a)",
+        "Hz. Abdullah b. Mes‘ûd’un (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "2. Akabe’de “Karşılığında bize ne var?” sorusuna ne cevap aldı?",
+      "options": [
+        "Medine’de bereket",
+        "Şam’ın fethi",
+        "Ganimet payı",
+        "Cennet"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Abdullah b. Revâha’nın (r.a) muhacir kardeşi kimdir?",
+      "options": [
+        "Hz. Mikdâd b. Amr (r.a)",
+        "Hz. Osman b. Maz‘ûn (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)",
+        "Hz. Selmân-ı Fârisî (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Bedir mübarezesinde Ensar’dan öne çıkan 3 kişiden biri miydi?",
+      "options": [
+        "Hayır, Bedir’e katılmadı",
+        "Evet, Utbe’nin itirazıyla döndü",
+        "Sadece sancaktarlık yaptı",
+        "Okçu birliğinde bekledi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Bedir esirleri istişaresinde 3. isim olarak ne teklif etti?",
+      "options": [
+        "Fidyesiz serbest bırakmayı",
+        "Medine’de hapis tutmayı",
+        "Öfkeyle yakalım deyip geri aldı",
+        "Mekke’ye sürgün etmeyi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir zaferini Medine’ye hangi sahabî ile birlikte müjdeledi?",
+      "options": [
+        "Hz. Ebû Bekir (r.a) ile",
+        "Hz. Ömer (r.a) ile",
+        "Hz. Ali (r.a) ile",
+        "Hz. Zeyd b. Hârise (r.a) ile"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Ashaptan birini görünce yaptığı meşhur iman daveti neydi?",
+      "options": [
+        "Gel oturup bir saat iman edelim",
+        "Gel birlikte şiir okuyalım",
+        "Gel pazara çıkıp ticaret yapalım",
+        "Gel kılıç talimi yapalım"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hayber mahsulünü paylaştırırken Yahudilere nasıl adil davrandı?",
+      "options": [
+        "Üçte birini onlara bıraktı",
+        "İkiye bölüp önce onlara seçtirdi",
+        "Kura çekerek paylaştırdı",
+        "Ürünü Medine’de tarttırdı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hayber Yahudileri rüşvet olarak çuval altın verince ne dedi?",
+      "options": [
+        "Altını fakirlere dağıttı",
+        "Beytülmale teslim etti",
+        "Adalete gölge düşürmem dedi",
+        "Miktarı az bulduğunu söyledi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Umretü’l-Kazâ’da şiir okuyunca Hz. Muhammed (s.a.v) ne buyurdu?",
+      "options": [
+        "Mekke’de şiir okuma",
+        "Sadece tekbir getir",
+        "Daha kısık sesle oku",
+        "Bırak, sözleri kılıçtan keskindir"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Mûte ordusunda kaçıncı komutan olarak görevlendirilmiştir?",
+      "options": [
+        "3. komutan olarak",
+        "1. komutan olarak",
+        "2. komutan olarak",
+        "4. komutan olarak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mûte öncesi Cuma için ordudan geri kalınca neyle uyarıldı?",
+      "options": [
+        "Ordudan çıkarıldığıyla",
+        "Vadiler dolusu sevabı kaçırdın",
+        "Komutanlıktan alındığıyla",
+        "Sadece dua etmesi gerektiğiyle"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed’in (s.a.v) ona Mûte öncesi son vasiyeti neydi?",
+      "options": [
+        "Çok ganimet topla",
+        "Şiirlerini kitaplaştır",
+        "Secdelerini çoğalt, Allah’ı an",
+        "Ordunun gerisinde kal"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Mûte’ye vedalaşırken ağlamasının gerçek sebebi neydi?",
+      "options": [
+        "Ailesinden ayrılmak",
+        "Yolun uzun olması",
+        "Düşmanın kalabalık olması",
+        "Cehenneme uğrama ayeti ve akıbet"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Mûte’de 200.000 kişilik orduya iki parmağını kaldırıp ne dedi?",
+      "options": [
+        "İki hayatımız var: gazi ya şehit",
+        "İki gün içinde döneriz",
+        "İki ordu daha yolda",
+        "İki taraf barış yapacak"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mûte’de yaralanan parmağı için nasıl bir cesaret gösterdi?",
+      "options": [
+        "Savaştan çekilip çadıra döndü",
+        "Atından inip kopardı, savaştı",
+        "Sancağı hemen başkasına verdi",
+        "Geri safa geçip dinlendi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onun cennet makamını nasıl haber verdi?",
+      "options": [
+        "Diğer iki komutandan yukarıda",
+        "Hiç şehit olmadığını bildirdi",
+        "Zeyd ve Ca‘fer’den biraz aşağıda",
+        "Mekke’de defnedileceğini"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Uhud’da şehit olan Hz. Hamza (r.a) mersiyesinde neyi haykırdı?",
+      "options": [
+        "Sadece derin üzüntüyü",
+        "Medine’den ayrılmayı",
+        "Savaştan vazgeçmeyi",
+        "Bedir zaferi ve İslam’ın izzetini"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
