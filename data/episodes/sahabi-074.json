@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-074",
+  "episodeNumber": 74,
+  "plateCode": "04",
+  "city": "Ağrı",
+  "sahabiName": "Hz. Cebele b. Hârise (r.a)",
+  "title": "Saadet Asrından Bir Dağ",
+  "videoUrl": "https://www.youtube.com/watch?v=O3ipDrHSTDc",
+  "questions": [
+    {
+      "question": "Araplar Ağrı Dağı’na hangi isimle hitap etmektedir?",
+      "options": [
+        "Cebelü’l-Hâris",
+        "Cebelü’n-Nûr",
+        "Cebelü’r-Rahme",
+        "Cebelü’l-Cûdî"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kur’an’da dağlar yeryüzünün neyi olarak isimlendirilir?",
+      "options": [
+        "Sütunları",
+        "Kazıkları (Evtâd)",
+        "Surları",
+        "Kubbeleri"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Cebele b. Hârise (r.a) hangi meşhur sahabînin abisidir?",
+      "options": [
+        "Hz. Üsâme b. Zeyd’in (r.a)",
+        "Hz. Hâlid b. Velîd’in (r.a)",
+        "Hz. Zeyd b. Hârise’nin (r.a)",
+        "Hz. Bilâl-i Habeşî’nin (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Cebele’nin (r.a) babası ve annesi hangi kabilelerdendir?",
+      "options": [
+        "Kureyş ve Evs",
+        "Temîm ve Hazrec",
+        "Sakîf ve Hevâzin",
+        "Kudâa ve Tayy"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Zeyd (r.a) esir edilince onu köle pazarında kim satın aldı?",
+      "options": [
+        "Hakîm b. Hizâm (r.a)",
+        "Ebû Cehil",
+        "Ümeyye b. Halef",
+        "Velîd b. Mugîre"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Zeyd’i (r.a) Hz. Muhammed’e (s.a.v) kim hediye etmiştir?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Hatice (r.a)",
+        "Hz. Abbâs (r.a)",
+        "Hz. Hamza (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Babası fidye ile gelince Hz. Zeyd (r.a) kimi tercih etti?",
+      "options": [
+        "Yemen’e dönmeyi",
+        "Amcasıyla gitmeyi",
+        "Hz. Muhammed’i (s.a.v)",
+        "Mekke’de ticaret yapmayı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Zeyd’in (r.a) evlatlık nispeti hangi ayetle değişti?",
+      "options": [
+        "Bakara 185. ayetle",
+        "Nisâ 3. ayetle",
+        "Enfâl 1. ayetle",
+        "Ahzâb 5. ayetle"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Zeyd b. Hârise (r.a) hangi grubun ilk Müslümanıdır?",
+      "options": [
+        "Kölelerin ilk Müslümanı",
+        "Çocukların ilk Müslümanı",
+        "Ensarın ilk Müslümanı",
+        "Hür erkeklerin ilk Müslümanı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Cebele’nin (r.a) adını tarihte ilk nereden öğreniriz?",
+      "options": [
+        "Mekke antlaşmasından",
+        "Babası Hârise’nin şiirinden",
+        "Bedir listesinden",
+        "Şam mektubundan"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Medine’de Hz. Zeyd’in (r.a) Ensar kardeşi kim olmuştur?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Üseyd b. Hudayr (r.a)",
+        "Hz. Sa‘d b. Hayseme (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Cebele (r.a) Medine’ye ilk olarak ne amaçla gelmişti?",
+      "options": [
+        "Ticaret kervanıyla",
+        "Hac ibadeti için",
+        "Elçilik göreviyle",
+        "Kardeşi Zeyd’i Yemen’e götürmeye"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "“Sen mi büyüksün, Zeyd mi?” sorusuna cevabı ne oldu?",
+      "options": [
+        "Ben önce doğdum ama o büyük",
+        "Ben ondan 6 yaş büyüğüm",
+        "İkimiz de eşit yaşta sayılırız",
+        "Bunu babam daha iyi bilir"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Cebele’nin (r.a) el-İsâbe’deki tek hadis rivayeti nedir?",
+      "options": [
+        "Sabah namazı fazileti",
+        "Gece yatarken Kâfirûn Suresi",
+        "Oruç ve zekatın önemi",
+        "Hicret yolunun adabı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Kâfirûn Suresi’ni ne olarak niteledi?",
+      "options": [
+        "Rızık duası olarak",
+        "Yolculuk zikri olarak",
+        "Şirkten beraat (tevhid andı)",
+        "Savaş parolası olarak"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Mûte Savaşı’nda art arda şehit olan 3 komutan kimlerdir?",
+      "options": [
+        "Hamza, Mus‘ab ve Sa‘d (r.a)",
+        "Hâlid, Ömer ve Ali (r.a)",
+        "Bilâl, Sâlim ve Ammâr (r.a)",
+        "Zeyd, Ca‘fer ve İbn Revâha (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Mûte sonrası ağlayan Hz. Cebele (r.a) neden gözyaşı döktü?",
+      "options": [
+        "Ailemizin şerefi gitti diye",
+        "Savaşa katılamadığı için",
+        "Yemen’e dönemediği için",
+        "Yaralandığı için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Oğlu İbrâhim vefat edince Efendimiz hangi dağı sırdaş edindi?",
+      "options": [
+        "Hira Dağı’nı",
+        "Uhud Dağı’nı",
+        "Sevr Dağı’nı",
+        "Safa Tepesi’ni"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hira’nın kelime anlamı nedir?",
+      "options": [
+        "Yükseklik",
+        "Sükûnet",
+        "Arayış",
+        "Zafer"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Cebele’nin (r.a) hayatı hangi kader ilkesinin örneğidir?",
+      "options": [
+        "Her zorluk sadece imtihandır",
+        "Sabır yalnızca sessizliktir",
+        "Güç her zaman üstündür",
+        "Beşer zulmeder, kader adalet eder"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

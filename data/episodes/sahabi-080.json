@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-080",
+  "episodeNumber": 80,
+  "plateCode": "08",
+  "city": "Artvin",
+  "sahabiName": "Hz. Ebû Mihcen es-Sekafî (r.a)",
+  "title": "Kadisiye’nin Kahramanı",
+  "videoUrl": "https://www.youtube.com/watch?v=ZXzhTlFgzyQ",
+  "questions": [
+    {
+      "question": "Hz. Ebû Mihcen es-Sekafî (r.a) hangi şehrin yerlisidir?",
+      "options": [
+        "Taif",
+        "Mekke",
+        "Medine",
+        "Yemen"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Mihcen’in (r.a) en güçlü rivayette asıl adı nedir?",
+      "options": [
+        "Zeyd",
+        "Amr",
+        "Sa‘d",
+        "Hâlid"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Mihcen (r.a) Hz. Muhammed (s.a.v) ile ne kadar kaldı?",
+      "options": [
+        "5 yıl",
+        "3 yıl",
+        "Sadece 1 yıl",
+        "10 yıl"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Taif kuşatmasında kale burcundan kiminle atışma yaptı?",
+      "options": [
+        "Hz. Ali (r.a) ile",
+        "Hz. Hâlid b. Velîd (r.a) ile",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a) ile",
+        "Hz. Ömer (r.a) ile"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Taif kuşatmasını neden kaldırdı?",
+      "options": [
+        "İleride hidayete ermeleri için",
+        "Kış mevsimi geldiği için",
+        "Erzak tükendiği için",
+        "Mekke’ye dönmek için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Sahabe beddua isteyince Efendimiz Sakîfliler için ne dua etti?",
+      "options": [
+        "Malları azalsın diye",
+        "Allah’ım Sakîflilere hidayet ver",
+        "Kaleleri yıkılsın diye",
+        "Sürgün edilsinler diye"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ebû Mihcen (r.a) Medine’ye ilk ne zaman ve niçin geldi?",
+      "options": [
+        "Hicri 8’de ticaret için",
+        "Hicri 7’de savaş için",
+        "Hicri 9 Ramazan’da eman almak için",
+        "Hicri 10’da hac için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Müşrik olarak gelen 6 kişilik heyeti Efendimiz nerede ağırladı?",
+      "options": [
+        "Mugîre b. Şu‘be’nin evinde",
+        "Kubâ Mescidi’nde",
+        "Çarşı hanında",
+        "Mescid-i Nebevî’de kurulan çadırda"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Bilâl (r.a) onlara müşrikken kaç gün yemek taşıdı?",
+      "options": [
+        "15 gün",
+        "3 gün",
+        "7 gün",
+        "30 gün"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Mihcen’in (r.a) mücadele ettiği en büyük zaafı neydi?",
+      "options": [
+        "Aşırı öfke",
+        "İçki bağımlılığı",
+        "Uyku düşkünlüğü",
+        "Cimrilik"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ömer (r.a) döneminde ona kaç kez had cezası uygulandı?",
+      "options": [
+        "2 kez",
+        "4 kez",
+        "7 kez",
+        "10 kez"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer (r.a) onu ıslah etmek için hangi cepheye gönderdi?",
+      "options": [
+        "Şam cephesine",
+        "Mısır cephesine",
+        "Yemen cephesine",
+        "Irak cephesine (Sa‘d’ın yanına)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kâdisiye öncesi zincire vurulunca kimden izin isteyip savaştı?",
+      "options": [
+        "Sa‘d’ın hanımı Selmâ’dan",
+        "Hz. Ömer’den (r.a)",
+        "Reb‘î b. Âmir’den",
+        "Nu‘mân b. Mukarrin’den"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kâdisiye’de Hz. Sa‘d’ın (r.a) hangi atına binip savaştı?",
+      "options": [
+        "Düldül",
+        "Belkâ",
+        "Kasvâ",
+        "Burak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Savaş kazanılınca Hz. Ebû Mihcen (r.a) ne yaptı?",
+      "options": [
+        "Medine’ye döndü",
+        "Ganimet topladı",
+        "Dönüp kendini yine zincirletti",
+        "İran’a ilerledi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sa‘d ‘Had uygulamayacağım’ deyince ne cevap verdi?",
+      "options": [
+        "Çok sevindim dedi",
+        "Ödül olarak atı istedi",
+        "Beni serbest bırak dedi",
+        "Kefaret olsun diye haddi uygula"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kâdisiye’deki o günden sonra kaç yıl daha cihatta yaşadı?",
+      "options": [
+        "17 yıl",
+        "5 yıl",
+        "10 yıl",
+        "25 yıl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Mihcen (r.a) Hicri 30’da nerede vefat etti?",
+      "options": [
+        "Medine’de",
+        "Azerbaycan’da",
+        "Kûfe’de",
+        "Taif’te"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kâdisiye öncesi Rüstem-i Zâl’e gönderilen meşhur elçi kimdi?",
+      "options": [
+        "Hz. Hâlid b. Velîd (r.a)",
+        "Hz. Ebû Ubeyde (r.a)",
+        "Hz. Reb‘î b. Âmir (r.a)",
+        "Hz. Amr b. Âs (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Rivayet ettiği hadiste ümmet için korkulan 3 şeyden biri nedir?",
+      "options": [
+        "Ticaretin azalması",
+        "Kuraklık yaşanması",
+        "Yolculuğun zorlaşması",
+        "Kaderi inkâr ve burçlara inanmak"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

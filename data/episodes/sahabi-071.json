@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-071",
+  "episodeNumber": 71,
+  "plateCode": "37",
+  "city": "Kastamonu",
+  "sahabiName": "Hz. Abdullah b. Selâm (r.a)",
+  "title": "Pazarlıksız İman",
+  "videoUrl": "https://www.youtube.com/watch?v=4itQqXx0qZE",
+  "questions": [
+    {
+      "question": "Hz. Abdullah b. Selâm’ın (r.a) İslam’dan önceki adı neydi?",
+      "options": [
+        "Husayn b. Selâm",
+        "Hâris b. Selâm",
+        "Kays b. Selâm",
+        "Yûsuf b. Selâm"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) neden onun Husayn adını değiştirdi?",
+      "options": [
+        "Söylemesi zor olduğu için",
+        "Anlamında kibir barındırdığı için",
+        "Kabile adı olduğu için",
+        "Arapça olmadığı için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Selâm (r.a) hangi Yahudi kabilesindendi?",
+      "options": [
+        "Benî Nadîr",
+        "Benî Kurayza",
+        "Benî Kaynukâ",
+        "Benî Mustalik"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdullah b. Selâm’ın (r.a) doğum yılı kaçtır?",
+      "options": [
+        "Miladi 570",
+        "Miladi 580",
+        "Miladi 595",
+        "Miladi 589"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) ona hangi iki sıfatla hitap etmiştir?",
+      "options": [
+        "Benî İsrâil’in mümini ve şahidi",
+        "Medine’nin bilgesi ve hatibi",
+        "Ehl-i kitabın elçisi ve imamı",
+        "Ensârın hocası ve sancaktarı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hicret haberini duyup tekbir getirince halası ne dedi?",
+      "options": [
+        "Hemen Kubâ’ya koş",
+        "Sanki Mûsâ (a.s) gelmiş gibi!",
+        "Tevrat’ı yanına al",
+        "Babanı da çağır"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Kubâ’da Hz. Muhammed’i (s.a.v) görünce ilk sözü ne oldu?",
+      "options": [
+        "Üç soruma cevap ver",
+        "Tevrat’taki işaret bu mu?",
+        "Bu yüz yalancı yüzü değil!",
+        "Kabileme haber vereyim"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Yahudiler imanını öğrenmeden onu nasıl tanıttılar?",
+      "options": [
+        "Genç bir tüccar olarak",
+        "Sadece bir şair olarak",
+        "Sıradan bir komşu olarak",
+        "Efendimiz ve en âlimimiz"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onu kaç kez cennetle müjdelemiştir?",
+      "options": [
+        "Üç kez",
+        "Bir kez",
+        "Beş kez",
+        "Yedi kez"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Abdullah b. Amr’a (r.a) cennetlik sırrını ne diye açıkladı?",
+      "options": [
+        "Her gece hatim indirmesi",
+        "Hiçbir mümine kin ve haset etmemek",
+        "Her gün oruç tutması",
+        "Tüm malını dağıtması"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Tefsir kaynaklarında doğrudan kaç ayetin nüzulünde adı geçer?",
+      "options": [
+        "7 ayet",
+        "12 ayet",
+        "21 ayet",
+        "40 ayet"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Âl-i İmrân 75. ayeti hangi emaneti iadesi üzerine inmiştir?",
+      "options": [
+        "Bir kese gümüş dirhem",
+        "Yüz deve kervanı",
+        "Beş yüz dinar altın",
+        "12.000 ukiye altın"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Akrabaları ticareti kesince inen Mâide 55-56. ayeti ne der?",
+      "options": [
+        "Dostun Allah, Resulü ve müminler",
+        "Hemen Mekke’ye hicret et",
+        "Ticaretini Şam’a taşı",
+        "Kabilenden özür dile"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "“Allah en çok hangi ameli sever?” sorusuna hangi sure indi?",
+      "options": [
+        "Enfâl Suresi",
+        "Saf Suresi’nin ilk 4 ayeti",
+        "Bakara Suresi",
+        "Tevbe Suresi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Selâm’ın (r.a) soyu hangi peygambere dayanır?",
+      "options": [
+        "Hz. Dâvûd (a.s)",
+        "Hz. Süleyman (a.s)",
+        "Hz. Yûsuf (a.s)",
+        "Hz. İlyâs (a.s)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onun ilk oğluna hangi adı koymuştur?",
+      "options": [
+        "İbrâhim",
+        "Ya‘kûb",
+        "İshâk",
+        "Yûsuf"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ali (r.a), onun aleyhinde konuşanlara ne demiştir?",
+      "options": [
+        "Vallahi o benden daha hayırlı",
+        "Onu Kûfe’ye davet edin",
+        "Şam’a mektup yazsın",
+        "Sadece ilimle uğraşsın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Rüyasındaki bahçe, direk ve kulp sırasıyla neye yoruldu?",
+      "options": [
+        "Medine, mescit ve minber",
+        "İslam, tevhid ve iman",
+        "Kur’an, namaz ve zekat",
+        "Hicret, cihat ve sabır"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hicri 43’te vefat edince vasiyetiyle kimin yanına defnedildi?",
+      "options": [
+        "Hz. Ebû Bekir’in (r.a)",
+        "Hz. Ömer’in (r.a)",
+        "Hz. Osman’ın (r.a)",
+        "Hz. Hamza’nın (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muhammed’den (s.a.v) ilk duyduğu hadis neyi emreder?",
+      "options": [
+        "Sadece oruç tutmayı",
+        "Yalnızca ticaret yapmayı",
+        "Şiir ve hitabet öğrenmeyi",
+        "Selam, yemek, sıla ve gece namazı"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

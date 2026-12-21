@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-073",
+  "episodeNumber": 73,
+  "plateCode": "65",
+  "city": "Van",
+  "sahabiName": "Hz. Sâlim Mevla Ebû Huzeyfe (r.a)",
+  "title": "Kur’an’ın Yücelttiği Sahabî",
+  "videoUrl": "https://www.youtube.com/watch?v=VE5Nl4R5Ge8",
+  "questions": [
+    {
+      "question": "Hz. Sâlim b. Ubeyd (r.a) İran’ın hangi şehrinde doğmuştur?",
+      "options": [
+        "İstahr",
+        "Tebriz",
+        "Rey",
+        "Nişabur"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Kur’an’la yücelme hadisini Hz. Ömer (r.a) ne üzerine andı?",
+      "options": [
+        "Kûfe valisinin mektubu üzerine",
+        "Azatlı İbn Ebzâ’nın Mekke vekaleti",
+        "Bedir ganimetinin bölüşümü üzerine",
+        "Mescid-i Nebevî inşası üzerine"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ömer (r.a) “Oda dolusu” hangi üç sahabî gibi adam istedi?",
+      "options": [
+        "Bilâl, Ammâr ve Habbâb (r.a)",
+        "Ali, Osman ve Talha (r.a)",
+        "Sâlim, Muâz ve Ebû Ubeyde (r.a)",
+        "Hamza, Mus‘ab ve Zeyd (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sâlim’i (r.a) özetleyen beş Kur’an vasfından üçü nedir?",
+      "options": [
+        "Tâcir, şâir ve kâtip",
+        "Vâli, kadı ve elçi",
+        "Müfessir, fakih ve tabip",
+        "Hâmil, hâdim ve hâris"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Ahzâb Suresi evlatlık ayeti inince nasıl anılmayı seçti?",
+      "options": [
+        "Sâlim Mevlâ Ebî Huzeyfe",
+        "Sâlim el-Fârisî",
+        "Sâlim el-Mekkî",
+        "Sâlim el-Kubâî"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Mekke’de Hz. Muhammed (s.a.v) onu kiminle kardeş kıldı?",
+      "options": [
+        "Hz. Abdurrahman b. Avf (r.a)",
+        "Hz. Ebû Ubeyde b. Cerrâh (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hicrette Kubâ’da Hz. Muhammed (s.a.v) ona hangi lakabı verdi?",
+      "options": [
+        "Seyyidü’l-Kurrâ",
+        "Emînü’l-Ümme",
+        "İmâmü’l-Muhâcirîn",
+        "Hatîbü’l-Ensâr"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Medine’de Ensar-Muhacir kardeşliğinde kardeşi kim oldu?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Übey b. Ka‘b (r.a)",
+        "Hz. Muâz b. Mâis (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Âişe (r.a) bir gece odaya neden geç kalmıştır?",
+      "options": [
+        "Hz. Sâlim’in kıraatini dinlemek",
+        "Kubâ Mescidi’ne gittiği için",
+        "Komşusunu ziyaret ettiği için",
+        "Hasta bir sahabîye baktığı için"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) Kur’an’ı kaç kişiden almayı tavsiye etti?",
+      "options": [
+        "İki kişiden",
+        "Dört kişiden",
+        "Yedi kişiden",
+        "On kişiden"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Yemâme’de şehit olunca Müslümanlar ne dediler?",
+      "options": [
+        "Gitti Medine’nin sancağı",
+        "Gitti Suffa’nın ışığı",
+        "Gitti Kur’an’ın dörtte biri",
+        "Gitti Bedir’in son yiğidi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Yemâme’de sancağı alırken ettiği meşhur yemin nedir?",
+      "options": [
+        "Mekke’ye bir daha dönmeyeyim",
+        "Kılıcım elimden düşsün",
+        "Adım tarihten silinsin",
+        "Kötü bir Kur’an hâmili olayım"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Yemâme’de iki eli de kesilince hangi sahabîye benzetildi?",
+      "options": [
+        "Uhud’daki Hz. Mus‘ab’a (r.a)",
+        "Bedir’deki Hz. Hamza’ya (r.a)",
+        "Hendek’teki Hz. Selmân’a (r.a)",
+        "Hayber’deki Hz. Ali’ye (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Sâlim (r.a) Efendimizin kaç gazvesine katılmıştır?",
+      "options": [
+        "Sadece 5 gazvesine",
+        "28 gazvesinin tamamına",
+        "Yalnızca 12 gazvesine",
+        "Sadece Bedir ve Uhud’a"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Tebük’te korku anında kılıcına yaslanınca ona kim sığındı?",
+      "options": [
+        "Hz. Enes b. Mâlik (r.a)",
+        "Hz. Zeyd b. Sâbit (r.a)",
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Câbir b. Abdullah (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Yemâme’de son nefesinde kiminle birlikte defnedilmeyi istedi?",
+      "options": [
+        "Hz. Zeyd b. Hattâb’la (r.a)",
+        "Hz. Abbâd b. Bişr’le (r.a)",
+        "Hz. Berâ b. Mâlik’le (r.a)",
+        "Hz. Ebû Huzeyfe’yle (r.a)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ömer (r.a) vefat döşeğinde onun için ne demiştir?",
+      "options": [
+        "Hayatta olsaydı onu halife atardım",
+        "Onu Şam’a vali yapardım",
+        "Kur’an heyetine başkan yapardım",
+        "Beytülmâl’i ona verirdim"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed’in (s.a.v) yalnızca ona ettiği eşsiz övgü nedir?",
+      "options": [
+        "En hızlı süvaridir",
+        "Müslüman olmasa da günah işlemezdi",
+        "En zengin muhacirdir",
+        "En çok hadis ezberleyendir"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Rivayetinde Efendimiz iki rekatta hangi 4 sureyi okudu?",
+      "options": [
+        "Yâsîn, Mülk, Nebe ve Fecr",
+        "Kehf, Meryem, Tâhâ ve Enbiyâ",
+        "Bakara, Âl-i İmrân, Nisâ, Mâide",
+        "Enfâl, Tevbe, Yûnus ve Hûd"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "İkinci rivayetinde Tihâme dağı kadar sevabı kimler kaybeder?",
+      "options": [
+        "Hacca gitmeyenler",
+        "Sadece nafile kılmayanlar",
+        "Ticaretle uğraşanlar",
+        "Harama ve kul hakkına girenler"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

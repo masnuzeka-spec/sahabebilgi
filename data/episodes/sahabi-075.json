@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-075",
+  "episodeNumber": 75,
+  "plateCode": "36",
+  "city": "Kars",
+  "sahabiName": "Hz. Sa‘d b. Hayseme (r.a)",
+  "title": "Hayırların Öncüsü",
+  "videoUrl": "https://www.youtube.com/watch?v=b-rEoTWM9gY",
+  "questions": [
+    {
+      "question": "Hz. Sa‘d b. Hayseme’nin (r.a) meşhur lakabı nedir?",
+      "options": [
+        "Sa‘dü’l-Hayr",
+        "Seyfullah",
+        "Emînü’l-Ümme",
+        "Zinnûreyn"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme’nin (r.a) adının karşısına ne yazılır?",
+      "options": [
+        "Kılıç",
+        "Ev (Dâr)",
+        "Kalem",
+        "Sancak"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme’nin (r.a) evi hangi mescide bitişikti?",
+      "options": [
+        "Mescid-i Nebevî’ye",
+        "Mescid-i Kıbleteyn’e",
+        "Kubâ Mescidi’ne",
+        "Mescid-i Cum‘a’ya"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Dârü Sa‘d, Asr-ı Saadet’te neyin ilk örneği kabul edilir?",
+      "options": [
+        "İlk çarşının",
+        "İlk hastanenin",
+        "İlk kütüphanenin",
+        "İlk bekar talebe evinin"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v), Dârü Sa‘d’ın hangi kapısını koruttu?",
+      "options": [
+        "Mescide açılan kapısını",
+        "Çarşıya açılan kapısını",
+        "Kuzey bahçe kapısını",
+        "Misafirhane kapısını"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Şiirlerde ‘Sa‘d min Suûd’ diye kaç öncü Sa‘d anılır?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "12"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Abdullah b. Mes‘ûd (r.a) Medine’nin ilklerine ne dedi?",
+      "options": [
+        "Medine’nin Yıldızları",
+        "Ashâb-ı Suffa",
+        "Ensârın Muhacirleri",
+        "Akabe Yiğitleri"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme (r.a) hangi kabileye mensuptur?",
+      "options": [
+        "Evs",
+        "Kureyş",
+        "Sekîf",
+        "Hazrec"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme (r.a) hangi yıl dünyaya geldi?",
+      "options": [
+        "Miladi 586",
+        "Miladi 571",
+        "Miladi 595",
+        "Miladi 600"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme (r.a) kimin vesilesiyle iman etti?",
+      "options": [
+        "Hz. Mus‘ab b. Umeyr (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Ebû Bekir (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "2. Akabe Biati’nde kaç Müslüman yer almıştı?",
+      "options": [
+        "12",
+        "40",
+        "75",
+        "100"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) 2. Akabe’de kaç temsilci seçtirdi?",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "12"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "2. Akabe’ye katılan iki hanım sahabî kimlerdir?",
+      "options": [
+        "Nesîbe bint Ka‘b ve Esmâ bint Amr",
+        "Hz. Âişe ve Hz. Hafsa (r.a)",
+        "Hz. Fâtıma ve Hz. Zeyneb (r.a)",
+        "Ümmü Seleme ve Ümmü Eymen"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme’nin (r.a) Muhacir kardeşi kimdi?",
+      "options": [
+        "Hz. Hamza (r.a)",
+        "Hz. Ebû Seleme (r.a)",
+        "Hz. Zeyd b. Hârise (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hicrette bekar olan Hz. Sa‘d (r.a) evini kimlere açtı?",
+      "options": [
+        "Yalnızca akrabalarına",
+        "Sadece Kureyş reislerine",
+        "Hz. Hamza ve bekar sahabîlere",
+        "Tüccar kafilelerine"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir’e gitmek için babasıyla anlaşamayınca ne yaptılar?",
+      "options": [
+        "İkisi de geri durdu",
+        "İkisi birden gitti",
+        "Medine’de kaldılar",
+        "Kura çektiler"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme (r.a) hangi savaşta şehit oldu?",
+      "options": [
+        "Bedir Savaşı’nda",
+        "Uhud Savaşı’nda",
+        "Hendek Savaşı’nda",
+        "Hayber Savaşı’nda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Babası Hz. Hayseme (r.a) bir yıl sonra nerede şehit oldu?",
+      "options": [
+        "Bedir’de",
+        "Uhud’da",
+        "Mute’de",
+        "Huneyn’de"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sa‘d b. Hayseme’nin (r.a) şehadetinden sonra doğan oğlu?",
+      "options": [
+        "Abdurrahman",
+        "Muhammed",
+        "Abdullah",
+        "Ömer"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Asr-ı Saadet’in namazla yürek fetheden meşhur evi hangisidir?",
+      "options": [
+        "Dârülerkam",
+        "Dârü Es‘ad",
+        "Dârü Külsûm",
+        "Dârü Ebî Bekir"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

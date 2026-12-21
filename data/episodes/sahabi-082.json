@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-082",
+  "episodeNumber": 82,
+  "plateCode": "11",
+  "city": "Bilecik",
+  "sahabiName": "Hz. Ebû Hüreyre (r.a)",
+  "title": "Nübüvvet Medresesinin Hafızası",
+  "videoUrl": "https://www.youtube.com/watch?v=kCdwcX8UX-4",
+  "questions": [
+    {
+      "question": "Hz. Ebû Hüreyre (r.a) hangi kabileden ve nerelidir?",
+      "options": [
+        "Yemen, Devs Kabilesi",
+        "Mekke, Kureyş",
+        "Medine, Evs",
+        "Taif, Sekîf"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Hüreyre’nin (r.a) İslam öncesi adı neydi?",
+      "options": [
+        "Abdüluzza",
+        "Abduşşems",
+        "Abdülmenâf",
+        "Abdülesed"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) onun adını ne olarak değiştirdi?",
+      "options": [
+        "Abdullah",
+        "Ahmed",
+        "Abdurrahman",
+        "Muhammed"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "‘Ebû Hüreyre’ künyesi hangi ilgisinden dolayı verildi?",
+      "options": [
+        "Atlara sevgisinden",
+        "Kuşlara ilgisinden",
+        "Develere bakmasından",
+        "Kedilere ilgisinden"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ebû Hüreyre’nin (r.a) asıl mesleği neydi?",
+      "options": [
+        "Fırıncılık",
+        "Demircilik",
+        "Marangozluk",
+        "Dokumacılık"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Hüreyre (r.a) kimin vesilesiyle iman etti?",
+      "options": [
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Tufeyl b. Amr (r.a)",
+        "Hz. Ebû Mûsâ (r.a)",
+        "Hz. Mus‘ab (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) ile ilk kez ne zaman ve nerede buluştu?",
+      "options": [
+        "Bedir’de (Hicri 2)",
+        "Uhud’da (Hicri 3)",
+        "Hayber’de (Hicri 7)",
+        "Mekke Fethi’nde (Hicri 8)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Hüreyre (r.a) Efendimizle toplam kaç yıl beraber oldu?",
+      "options": [
+        "1 yıl",
+        "2 yıl",
+        "8 yıl",
+        "4 yıl"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Medine’deki ilk sabah namazında hangi iki sureyi ezberledi?",
+      "options": [
+        "Meryem ve Mutaffifîn",
+        "Yâsîn ve Mülk",
+        "Fetih ve Rahmân",
+        "Kehf ve Tâhâ"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Perde arkasına kâtip saklayıp hafızasını test eden vali kimdi?",
+      "options": [
+        "Muâviye b. Ebî Süfyân",
+        "Mervân b. Hakem",
+        "Amr b. Âs",
+        "Saîd b. Âs"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Efendimiz hırkasını açtırıp dua edince ne dedi?",
+      "options": [
+        "Artık çok yazacağım",
+        "Hicret edeceğim",
+        "O günden sonra unutmayı unuttum",
+        "Artık vali olacağım"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Hüreyre (r.a) tekrarlarıyla kaç hadis rivayet etmiştir?",
+      "options": [
+        "1.579",
+        "2.210",
+        "3.450",
+        "5.374"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Tekrarsız olarak kaç hadis rivayet etmiştir?",
+      "options": [
+        "1.579",
+        "850",
+        "2.630",
+        "4.100"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Çok hadis rivayet eden 7 sahabî grubuna ne ad verilir?",
+      "options": [
+        "Aşere-i Mübeşşere",
+        "Müksirûn",
+        "Ashâb-ı Bedir",
+        "Muhadramûn"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Çok hadis aktarmasına hangi ayet sebep oldu?",
+      "options": [
+        "Bakara 255",
+        "Âl-i İmrân 104",
+        "Bakara 159 (hakikati gizlememe)",
+        "Mâide 3"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Annesi Ümeyme nasıl Müslüman oldu?",
+      "options": [
+        "Yemen’deyken iman etti",
+        "Hac yolculuğunda iman etti",
+        "Rüya görüp iman etti",
+        "Efendimizin duasıyla anında"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Tâbiînin büyük âlimi olan damadı ve talebesi kimdir?",
+      "options": [
+        "Saîd b. Müseyyeb",
+        "Hasan-ı Basrî",
+        "Atâ b. Ebî Rebâh",
+        "İbn Sîrîn"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ebû Hüreyre (r.a) evinde geceyi ibadet için kaça bölerdi?",
+      "options": [
+        "İkiye",
+        "Üçe (kendisi, hanımı, çocukları)",
+        "Dörde",
+        "Sabaha kadar yalnız kılardı"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Medine çarşısında esnafı mescide hangi sözle çağırdı?",
+      "options": [
+        "Ganimet dağıtılıyor",
+        "Yeni ordu toplanıyor",
+        "Peygamber’in mirası dağıtılıyor",
+        "Bayram hutbesi başlıyor"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ebû Hüreyre (r.a) ne zaman ve kaç yaşında vefat etti?",
+      "options": [
+        "Hicri 48, 68 yaşında",
+        "Hicri 52, 72 yaşında",
+        "Hicri 55, 75 yaşında",
+        "Hicri 58, 78 yaşında"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

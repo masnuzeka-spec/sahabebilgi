@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-079",
+  "episodeNumber": 79,
+  "plateCode": "57",
+  "city": "Sinop",
+  "sahabiName": "Hz. Şifâ bint Abdullah (r.a)",
+  "title": "Hz. Ömer Gibi Bir Hanım",
+  "videoUrl": "https://www.youtube.com/watch?v=mmg3qEytaUU",
+  "questions": [
+    {
+      "question": "Hz. Şifâ bint Abdullah’ın (r.a) asıl adı nedir?",
+      "options": [
+        "Leylâ",
+        "Bereke",
+        "Esmâ",
+        "Ümeyme"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Neden ‘Şifâ’ adıyla meşhur olmuştur?",
+      "options": [
+        "Hafız olduğu için",
+        "Rukye ve tedavi maharetinden",
+        "Şair olduğu için",
+        "Tüccar olduğu için"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Şifâ (r.a), Hz. Ömer’in (r.a) nesi olur?",
+      "options": [
+        "Kız kardeşi",
+        "Halası",
+        "4. batından amcasının kızı",
+        "Teyzesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Şifâ bint Abdullah (r.a) nerede ve ne zaman doğdu?",
+      "options": [
+        "Medine, Miladi 570",
+        "Taif, Miladi 575",
+        "Yemen, Miladi 580",
+        "Mekke, Miladi 565"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Şifâ’nın (r.a) Asr-ı Saadet’teki ilklerinden biri nedir?",
+      "options": [
+        "İlk kadın muhtesip (zabıta)",
+        "İlk kadın müezzin",
+        "İlk kadın kadı",
+        "İlk kadın vali"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Şifâ (r.a) ayrıca hangi alanda ilk kadın öncülerdendir?",
+      "options": [
+        "İlk kadın denizci",
+        "İlk kadın hattat ve Suffa muallimi",
+        "İlk kadın mimar",
+        "İlk kadın elçi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Miskin yürüyenlere ‘zahit’ denilince kimi örnek gösterdi?",
+      "options": [
+        "Hz. Ebû Zer’i (r.a)",
+        "Hz. Selmân’ı (r.a)",
+        "Hz. Ömer’i (r.a)",
+        "Hz. Bilâl’i (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer’den (r.a) önce iman ettiğinde kaç yaşındaydı?",
+      "options": [
+        "26 yaşında",
+        "32 yaşında",
+        "38 yaşında",
+        "46 yaşında"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Kocası Ebû Hasme iman etmeyince kaç yıl sabredip hicret etti?",
+      "options": [
+        "13 yıl",
+        "5 yıl",
+        "7 yıl",
+        "10 yıl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) ona ve oğluna Medine’de ne vakfetti?",
+      "options": [
+        "Bir hurma bahçesi",
+        "Bir ev",
+        "Bir deve sürüsü",
+        "Bir dükkan"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Ömer (r.a), oğlu Süleyman’a hangi görevi verdi?",
+      "options": [
+        "Kûfe valiliği",
+        "Ordu komutanlığı",
+        "Kadınlara teravih imamlığı",
+        "Beytülmâl memurluğu"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Kızı çocuğuna söz verip çağırınca Efendimiz ne buyurdu?",
+      "options": [
+        "Çocukları oyalayın",
+        "Sözünü yarın tut",
+        "Hurma yerine su ver",
+        "Aldatan bizden değildir"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v), Hz. Hafsa’ya (r.a) ne öğretmesini istedi?",
+      "options": [
+        "Yazı ve nemle (cilt) rukyesini",
+        "Şiir ve hitabeti",
+        "Okçuluk ve biniciliği",
+        "Ticaret hesabını"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Namaz vaktinde evde görüp kızdığı damadı kimdi?",
+      "options": [
+        "Hz. Âmir b. Rebîa (r.a)",
+        "Hz. Şurahbîl b. Hasene (r.a)",
+        "Hz. Muâz b. Cebel (r.a)",
+        "Hz. Ebû Ubeyde (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Damadı Şurahbîl (r.a) neden o vakitte evde kalmıştı?",
+      "options": [
+        "Hasta olduğu için",
+        "Yolculuktan döndüğü için",
+        "Tek elbisesini Efendimize verdiği",
+        "Nöbet beklediği için"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ömer (r.a) onu neden çarşı-pazar muhtesibi atadı?",
+      "options": [
+        "Tüccar olduğu için",
+        "Medineli olduğu için",
+        "Yaşlı olduğu için",
+        "‘Aynen benim gibisin’ dediği için"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Mehir sınırına hangi ayetle itiraz edilince Ömer döndü?",
+      "options": [
+        "Nisâ 20",
+        "Bakara 185",
+        "Mâide 5",
+        "Nûr 31"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Şifâ (r.a) toplam kaç hadis rivayet etmiştir?",
+      "options": [
+        "5",
+        "12",
+        "24",
+        "40"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Şifâ (r.a) ne zaman ve kaç yaşında vefat etti?",
+      "options": [
+        "Hicri 15, 71 yaşında",
+        "Hicri 18, 74 yaşında",
+        "Hicri 20, 76 yaşında",
+        "Hicri 25, 81 yaşında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Cenaze namazını gözyaşlarıyla kıldıran halife kimdi?",
+      "options": [
+        "Hz. Ebû Bekir (r.a)",
+        "Hz. Osman (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Ömer (r.a)"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

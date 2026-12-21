@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-076",
+  "episodeNumber": 76,
+  "plateCode": "10",
+  "city": "Balıkesir",
+  "sahabiName": "Hz. Sa‘d b. Ebî Vakkas (r.a)",
+  "title": "Arslan Pençesi",
+  "videoUrl": "https://www.youtube.com/watch?v=8oiIz2uDUtg",
+  "questions": [
+    {
+      "question": "Hz. Sa‘d b. Ebî Vakkâs (r.a) hangi kabileye mensuptur?",
+      "options": [
+        "Zühreoğulları",
+        "Hâşimoğulları",
+        "Ümeyyeoğulları",
+        "Adîoğulları"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v), Hz. Sa‘d’ı (r.a) hangi sıfatla anardı?",
+      "options": [
+        "Kardeşim",
+        "Dayım",
+        "Amcam",
+        "Komutanım"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hz. Sa‘d (r.a) nübüvvet geldiğinde kaç yaşındaydı?",
+      "options": [
+        "10 yaşında",
+        "14 yaşında",
+        "17 yaşında",
+        "25 yaşında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sa‘d b. Ebî Vakkâs (r.a) Osmanlı’da neyin pîri sayılır?",
+      "options": [
+        "Hattatların",
+        "Denizcilerin",
+        "Kılıç ustalarının",
+        "Okçuların"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "İman etmeden önce rüyasında göğsüne neyin girdiğini gördü?",
+      "options": [
+        "Bir dolunayın",
+        "Bir yıldızın",
+        "Bir güneşin",
+        "Bir bulutun"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Annesinin açlık grevi tehdidine ne karşılık verdi?",
+      "options": [
+        "Bir süre gizlenirim",
+        "100 canın olsa dinimden dönmem",
+        "Mekke’den ayrılırım",
+        "Ailemle görüşürüm"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Annesiyle yaşadığı hadise üzerine hangi surelerde ayet indi?",
+      "options": [
+        "Bakara ve Âl-i İmrân",
+        "Nisâ ve Mâide",
+        "Ankebût ve Lokmân",
+        "Enfâl ve Tevbe"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Ebû Dub vadisinde deve kemiğiyle vurmasıyla neyin ilki oldu?",
+      "options": [
+        "İlk hicret eden sahabî",
+        "İlk ezan okuyan sahabî",
+        "İlk seriyye komutanı",
+        "İslam yolunda ilk kan akıtan"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Sa‘d b. Ebî Vakkâs’ın (r.a) Medine’deki Ensar kardeşi kim?",
+      "options": [
+        "Hz. Sa‘d b. Muâz (r.a)",
+        "Hz. Sa‘d b. Ubâde (r.a)",
+        "Hz. Es‘ad b. Zürâre (r.a)",
+        "Hz. Ebû Eyyûb (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "‘Salih bir kul nöbet tutsa’ sözü üzerine kapıya kim geldi?",
+      "options": [
+        "Hz. Ömer (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Zübeyr b. Avvâm (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Hangi seriyyede İslam uğrunda ilk ok atan sahabî oldu?",
+      "options": [
+        "Batn-ı Nahle Seriyyesi",
+        "Katan Seriyyesi",
+        "Râbiğ Seriyyesi",
+        "Zâtü’s-Selâsil Seriyyesi"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Bedir’de şehit olan 16 yaşındaki küçük kardeşi kimdi?",
+      "options": [
+        "Âmir b. Ebî Vakkâs",
+        "Utbe b. Ebî Vakkâs",
+        "Mâlik b. Üheyb",
+        "Umeyr b. Ebî Vakkâs"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Bedir’de alıp Enfâl ayetleriyle kendisine verilen kılıcın adı?",
+      "options": [
+        "Zü’l-Ketîfe",
+        "Zülfikar",
+        "Samsâme",
+        "Battâr"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Dualarının kabulü için Efendimiz ona ne tavsiye etti?",
+      "options": [
+        "Çok oruç tutmasını",
+        "Helal lokmaya dikkat etmesini",
+        "Sürekli yolculuk yapmasını",
+        "Kılıç kuşanmasını"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Uhud’da ‘Anam babam sana feda olsun’ sözü kime söylendi?",
+      "options": [
+        "Hz. Hamza’ya (r.a)",
+        "Hz. Talha’ya (r.a)",
+        "Hz. Sa‘d b. Ebî Vakkâs’a (r.a)",
+        "Hz. Ebû Dücâne’ye (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Abdurrahman b. Avf (r.a) Kâdisiye için ona ne dedi?",
+      "options": [
+        "Allah’ın Kılıcı",
+        "İslam’ın Sancağı",
+        "Medine’nin Kalkanı",
+        "Arslan Pençesi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Sa‘d (r.a) hangi büyük savaşın başkomutanıydı?",
+      "options": [
+        "Kâdisiye Savaşı’nın",
+        "Yermük Savaşı’nın",
+        "Nihâvend Savaşı’nın",
+        "Ecnâdeyn Savaşı’nın"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Şi‘b-i Ebî Tâlib ambargosunda açlıktan neyi yıkayıp yedi?",
+      "options": [
+        "Kuru otları",
+        "Topraktan bulduğu deri parçasını",
+        "Hurma çekirdeğini",
+        "Ağaç kabuklarını"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Vasiyetinde hangi kıyafetle kefenlenmek istedi?",
+      "options": [
+        "Yeni bir ihramla",
+        "Kâdisiye zırhıyla",
+        "Bedir’de giydiği eski gömlekle",
+        "Kûfe valilik cübbesiyle"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Sa‘d (r.a) ne zaman ve kaç yaşında vefat etti?",
+      "options": [
+        "Hicri 40, 70 yaşında",
+        "Hicri 45, 75 yaşında",
+        "Hicri 50, 80 yaşında",
+        "Hicri 55, 85 yaşında"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

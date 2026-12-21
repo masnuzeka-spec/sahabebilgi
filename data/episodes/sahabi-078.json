@@ -1,0 +1,211 @@
+{
+  "id": "sahabi-078",
+  "episodeNumber": 78,
+  "plateCode": "14",
+  "city": "Bolu",
+  "sahabiName": "Hz. Ümmü Eymen (r.a)",
+  "title": "Küçük Anne",
+  "videoUrl": "https://www.youtube.com/watch?v=UroTJJ0V2rs",
+  "questions": [
+    {
+      "question": "Hz. Ümmü Eymen’in (r.a) asıl adı nedir?",
+      "options": [
+        "Bereke bint Sa‘lebe",
+        "Leylâ bint Abdullah",
+        "Hind bint Ebî Ümeyye",
+        "Esmâ bint Umeys"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Ümmü Eymen (r.a) nerede ve ne zaman doğdu?",
+      "options": [
+        "Mekke, Miladi 571",
+        "Habeşistan, Miladi 560",
+        "Medine, Miladi 565",
+        "Taif, Miladi 575"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "11 yaşındayken hangi büyük olayın canlı tanığı oldu?",
+      "options": [
+        "Hilfü’l-Fudûl’ün",
+        "Kâbe Hakemliğinin",
+        "Fil Vakası’nın",
+        "Ficâr Savaşlarının"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Fil Vakası sonrası kimin evinde hizmet etmeye başladı?",
+      "options": [
+        "Ebû Tâlib’in",
+        "Hz. Abbas’ın",
+        "Hz. Hamza’nın",
+        "Abdülmuttalib’in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Âmine nerede vefat edince Efendimize o sahip çıktı?",
+      "options": [
+        "Ebvâ’da",
+        "Mekke’de",
+        "Taif’te",
+        "Hudeybiye’de"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Muhammed (s.a.v) ona hangi sevgi lakabıyla hitap ederdi?",
+      "options": [
+        "Büyük Anne",
+        "Ümeyme (Küçük Anne)",
+        "Süt Anne",
+        "Teyzem"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "‘Annemden sonra annem’ sözü Ümmü Eymen dışında kime söylendi?",
+      "options": [
+        "Hz. Halîme’ye (r.a)",
+        "Hz. Safiyye’ye (r.a)",
+        "Fâtıma bint Esed’e (r.a)",
+        "Hz. Hatice’ye (r.a)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Oğlu Eymen hangi savaşta şehit oldu?",
+      "options": [
+        "Bedir’de",
+        "Uhud’da",
+        "Mute’de",
+        "Huneyn’de"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "‘Cennetlik kadın’ övgüsü üzerine ona kim talip oldu?",
+      "options": [
+        "Hz. Zeyd b. Hârise (r.a)",
+        "Hz. Bilâl-i Habeşî (r.a)",
+        "Hz. Ubeyd b. Amr (r.a)",
+        "Hz. Ebû Ubeyde (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Hz. Zeyd (r.a) ile evliliğinden doğan meşhur komutan oğlu kim?",
+      "options": [
+        "Eymen b. Ubeyd",
+        "Hz. Üsâme b. Zeyd (r.a)",
+        "Hz. Abdullah b. Ömer (r.a)",
+        "Hz. Enes b. Mâlik (r.a)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Oğlu Hz. Üsâme (r.a) kaç yaşında ordu komutanı tayin edildi?",
+      "options": [
+        "14 yaşında",
+        "15 yaşında",
+        "17 yaşında",
+        "20 yaşında"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Uhud’da yaklaşık 70 yaşındayken kaçan askerlere ne yaptı?",
+      "options": [
+        "Medine’ye döndü",
+        "Çadırda bekledi",
+        "Mektup yazdı",
+        "‘Yazıklar olsun’ deyip kılıç aldı"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Uhud’da ona ok atan Hibbân b. Arıka’yı kim tek okta vurdu?",
+      "options": [
+        "Hz. Sa‘d b. Ebî Vakkâs (r.a)",
+        "Hz. Hamza (r.a)",
+        "Hz. Ali (r.a)",
+        "Hz. Talha (r.a)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Huneyn sonrası deve isteyince Efendimiz ona nasıl latife yaptı?",
+      "options": [
+        "At vereyim dedi",
+        "Sana deve yavrusu vereyim dedi",
+        "Yürüyerek git dedi",
+        "İki deve vereyim dedi"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Selâm vermekte zorlanınca Efendimiz ona ne söylemesini buyurdu?",
+      "options": [
+        "Sadece Merhaba de",
+        "Sadece Hayırlar olsun de",
+        "Sadece ‘Selâm’ de, tam kabul ettik",
+        "Sadece elini kaldır"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Efendimiz sonrası Hz. Ebû Bekir ve Ömer’e niçin ağladı?",
+      "options": [
+        "Yalnız kaldığı için",
+        "Yaşlandığı için",
+        "Hicret edemediği için",
+        "Semadan vahyin kesilmesine"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Hz. Ümmü Eymen (r.a) 65 yaşından sonra hangi unvanla anılır?",
+      "options": [
+        "Ümmü Ümmet",
+        "Ümmü Nebî",
+        "Ümmü Muhammed",
+        "Ümmü Üsâme"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Müsned’de Hz. Ümmü Eymen’in (r.a) kaç hadisi yer alır?",
+      "options": [
+        "3",
+        "5",
+        "12",
+        "20"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Rivayet ettiği hadiste kasten neyi terk etmemek emredilir?",
+      "options": [
+        "Orucu",
+        "Zekâtı",
+        "Namazı",
+        "Haccı"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Hz. Ümmü Eymen (r.a) ne zaman ve kaç yaşında vefat etti?",
+      "options": [
+        "Hicri 12, 73 yaşında",
+        "Hicri 18, 79 yaşında",
+        "Hicri 21, 82 yaşında",
+        "Hicri 24, 85 yaşında"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
